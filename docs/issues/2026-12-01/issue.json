@@ -1,0 +1,290 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Cabinet approves first pilot of a foreign stabilization force in Gaza",
+        "standfirst": "For the first time, Israel has said yes to a small group of foreign soldiers entering Gaza, with the stated task of disarming Hamas.",
+        "paragraphs": [
+          "Israel's caretaker cabinet on Sunday approved an initial pilot entry of the International Stabilization Force, a US-backed multinational force authorized by UN Security Council Resolution 2803 in November 2025 as part of President Trump's 20-point Gaza plan. According to Al Jazeera, the first contingent is expected to number about 200 soldiers from countries such as Uganda and Morocco, focused on a pilot zone in Rafah, and each further contingent needs separate Israeli approval. National Security Minister Itamar Ben-Gvir was the only minister to vote against, arguing that foreign forces should not enter before Hamas gives up its weapons. US troops will not enter Gaza.",
+          "Israel's Foreign Ministry said the force has one mission, disarming Hamas, and that no reconstruction will begin until that happens. A Hamas spokesperson said the announcement should not distract from what Hamas describes as Israel's own unmet obligations, such as aid entry and lifting the blockade, while saying Hamas remains committed to the ceasefire. Nickolay Mladenov, the Board of Peace's representative for Gaza, welcomed the decision. Israel had approved the force once before, in July, but withdrew that approval within weeks. Mladenov is due to brief congressional leaders in Washington on Tuesday."
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
+          },
+          {
+            "name": "Times of Israel liveblog",
+            "url": "https://www.timesofisrael.com/liveblog-december-1-2026/"
+          }
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "Knesset begins repealing two judicial laws of the outgoing government",
+          "text": "The Knesset passed a first reading 60 to 43 on Monday of a bill to undo the law that gave politicians more control over the committee that picks judges, and early Tuesday passed 53 to 35 a first reading to repeal the July law that would let ministers ignore the attorney general's legal opinions. Supporters, such as The Democrats MK Gilad Kariv, say the original laws politicized the justice system. Both bills need two more readings to become law.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-advances-bill-repealing-legislation-that-weakened-the-attorney-general"
+        },
+        {
+          "headline": "Netanyahu and Eisenkot unity talks end without agreement",
+          "text": "According to AP, a two-hour meeting on Sunday between caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot, who has the mandate to form a government, ended without a deal. Neither has a 61-seat majority, and Eisenkot must form a government by Friday or ask for an extension.",
+          "source": "AP via NewsChannel 20",
+          "url": "https://www.newschannel20.com/news/nation-world/ap-news-summary-at-12-11-a-m-est/article_649426f4-185f-542b-934f-b401e9953cad.html"
+        },
+        {
+          "headline": "Trump says Israel should not strike Iran before a new government forms",
+          "text": "President Trump told Axios that Israel should find out who its government is before any new strike on Iran, and said he had not given Netanyahu a green light. Israeli sources quoted in reports say Netanyahu has been pressing to resume strikes; Eisenkot's Yashar party backed Trump's call to wait.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/trump-says-he-doesnt-support-an-israeli-strike-on-iran-until-new-government-in-place/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Nvidia's Jensen Huang heads to Congress over fears that banned chips reached China",
+          "paragraphs": [
+            "Nvidia CEO Jensen Huang faces questions on Capitol Hill this week: closed sessions with China-focused House committees on Tuesday and public testimony before the Senate Banking Committee on Thursday, according to TechCrunch. The background is a scandal earlier in November over Huang's relationship with a former executive of Megaspeed, a Singapore-linked company, whom US officials reportedly suspect of ties to Chinese intelligence, and a Bloomberg report that Nvidia Blackwell chips, which may not be exported to China, were found at a Megaspeed-linked data center in China.",
+            "A day before the hearings, Nvidia announced new chief compliance and chief security officers and said all its non-US neocloud customers (companies that rent out GPU capacity) must run its Fleet Intelligence monitoring software, which can help verify where chips are. White House economic adviser Kevin Hassett played down the risk but said that if chips got through, that has to be tightened up."
+          ],
+          "why_it_matters": "Export controls on AI chips are a central tool of US policy toward China, and Nvidia is the company they matter most for. What Congress concludes this week could shape rules on how and where chips are tracked after they are sold.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements"
+            },
+            {
+              "name": "AP via NewsChannel 20",
+              "url": "https://www.newschannel20.com/news/nation-world/ap-news-summary-at-12-11-a-m-est/article_649426f4-185f-542b-934f-b401e9953cad.html"
+            }
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Stocks end their worst month since March, as doubts about AI spending linger",
+          "paragraphs": [
+            "The S&P 500 fell 3.1 percent in November and the Nasdaq Composite 3.8 percent, the third straight monthly loss and the steepest since March, according to reports on Monday's close. Investors questioned whether tech companies will earn enough from AI to justify their huge spending and the cost of borrowing to pay for it. LPL Financial estimates Nvidia alone accounted for about 35 percent of the S&P 500's fall from its October high to its November low.",
+            "The month ended on a rebound: the S&P 500 gained 5.7 percent in the final week, and on Monday Alphabet, Google's parent, jumped 7.35 percent to 295.16 dollars after hitting a 52-week low on November 25."
+          ],
+          "why_it_matters": "The AI boom has carried the market for years, so a sustained question mark over whether it pays off affects retirement savings and tech jobs well beyond Silicon Valley.",
+          "sources": [
+            {
+              "name": "ANI (Reuters report)",
+              "url": "https://www.aninews.in/news/business/wall-street-posts-third-straight-monthly-loss-as-doubts-over-ai-boom-deepen20261201083725/"
+            },
+            {
+              "name": "Beloud",
+              "url": "https://www.beloud.com/news/150098649"
+            }
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Anthropic holds back its newest model for at least six weeks",
+          "standfirst": "The company says its safeguards against misuse, especially hacking, are not yet good enough for a model this capable.",
+          "what_happened": "In an essay posted Monday, Anthropic CEO Dario Amodei said the company is pausing public release of its latest frontier model, and limiting its use by employees, for at least six more weeks, and may extend the delay if it is not satisfied with safety and security progress by January. He wrote that the company's misuse classifiers were not yet at the standard more capable models require, and that Anthropic has found and fixed over 18,000 security issues in its own internal systems. Anthropic will also try waiting two weeks after training a model before using it to help train future models. Amodei urged Congress to give the government power to halt development of models too powerful for their makers to contain.",
+          "what_it_means": "A frontier model is a company's newest, most capable AI. Before releasing one, labs wrap it in safeguards; one kind is a classifier, a smaller AI that watches requests and answers and blocks dangerous ones, like a bouncer at a door. Amodei is saying the bouncer is not yet strong enough for this guest, so the guest waits. The 18,000 number shows the flip side: the same skill that lets AI find software bugs for defenders could help attackers.",
+          "why_it_matters": "It is rare for a company to delay its main product on purpose in a fierce race. If others follow, release dates across the industry could start to depend on safety tests rather than competition. For engineers, it is a signal that AI-driven bug hunting is now powerful enough that companies treat it as a security risk in itself.",
+          "terms": [
+            [
+              "Frontier model",
+              "The most advanced AI model a lab has, at the edge of what is currently possible."
+            ],
+            [
+              "Classifier",
+              "A model that sorts inputs into categories, here used to flag and block harmful requests."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "CyberScoop",
+              "url": "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology"
+            }
+          ]
+        },
+        {
+          "headline": "NVIDIA and four partners plan more than 200,000 GPUs in Israel by 2030",
+          "standfirst": "A phased plan for AI data centers in Israel, built on NVIDIA's Blackwell and next-generation Rubin chips.",
+          "what_happened": "NVIDIA announced in Tel Aviv on November 30 that Crusoe, Highrise AI, Nebius and SDS AI will deploy AI factories in Israel with more than 200,000 NVIDIA GPUs, coming online in phases through 2030. Reports on the announcement say the systems use Blackwell and Rubin GPUs with Grace and Vera CPUs, connected by Quantum-X800 InfiniBand and Spectrum-X Ethernet. SDS AI gave the most specific plan: 30,240 Rubin GPUs through 2027 and 100,000 online by 2029. Nebius says it has more than 200 megawatts of contracted capacity in Israel.",
+          "what_it_means": "An AI factory is NVIDIA's name for a data center built mainly to train and run AI models. Think of it as a power plant, but the output is AI answers instead of electricity. The partners are neoclouds: companies that buy GPUs and rent them out by the hour. The 200,000 figure is a target spread over years, not chips already installed, and power supply could set the pace.",
+          "why_it_matters": "These clusters depend on exactly the kind of fast networking NVIDIA's Israeli teams build, including InfiniBand and Spectrum-X. Local GPU capacity also means Israeli startups and researchers could rent large amounts of compute without sending data abroad.",
+          "terms": [
+            [
+              "GPU",
+              "Graphics processing unit: a chip with thousands of small cores, ideal for the matrix math AI uses."
+            ],
+            [
+              "Neocloud",
+              "A cloud company focused on renting out GPUs for AI, rather than general computing."
+            ],
+            [
+              "Megawatt",
+              "A million watts. A large AI data center uses hundreds, roughly the power of a small town."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/company-news/nvidia-and-partners-to-deploy-200000-gpus-in-israel-by-2030-93CH-5056462"
+            },
+            {
+              "name": "NVIDIA press release (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/11/30/3412312/0/en/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.html"
+            }
+          ]
+        },
+        {
+          "headline": "Mistral releases an open model that searches images and video with words",
+          "standfirst": "Clipstral turns pictures, video clips and text in many languages into the same kind of number list, so you can search one with the other.",
+          "what_happened": "Mistral released Mistral Multimodal Embed, nicknamed Clipstral, on November 30. It has 1.24 billion parameters and turns images, 16-frame video clips and text into embeddings of 1,024 numbers each. Mistral says it scores 80.2 percent on its image retrieval benchmarks, the best among open models up to 4 billion parameters, though some models do better on video classification. The weights are free under the Apache 2.0 license and it runs on a single NVIDIA H100 or H200 GPU.",
+          "what_it_means": "An embedding is a list of numbers that captures meaning, like coordinates on a map where similar things sit close together. Clipstral puts a photo of a dog on a beach, a video of a dog running and the words 'dog at the sea' near each other on the same map. To search, you turn your query into coordinates and look for the nearest neighbors. Open weights means anyone can download and run it on their own machines.",
+          "why_it_matters": "Companies with big photo or video archives, like a TV station or a factory with camera footage, could search them by typing a sentence, without sending data to an outside cloud. It also works across languages, so a Hebrew query could find footage described in English.",
+          "terms": [
+            [
+              "Embedding",
+              "A list of numbers that represents the meaning of an item, so similar items get similar numbers."
+            ],
+            [
+              "Parameters",
+              "The adjustable numbers inside a model that are learned in training; a rough measure of its size."
+            ],
+            [
+              "Open weights",
+              "The trained model is published, so anyone can download and run it."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Mistral",
+              "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+            }
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "The Moon needs its own official time, and scientists can't agree on it",
+      "standfirst": "Clocks tick faster on the Moon, and with crewed missions and lunar navigation satellites coming, the world needs to settle on a lunar clock.",
+      "paragraphs": [
+        "Einstein showed that gravity slows time: the stronger the gravity around a clock, the slower it ticks. The Moon has much less mass than Earth, so a clock there runs faster, by about 56 millionths of a second per day. That sounds tiny, but navigation works by timing radio signals that travel 300 kilometres every thousandth of a second, so small clock errors become big position errors. Ignoring the effect could put a lunar position off by as much as 17 kilometres, Nature reports.",
+        "NASA and the European Space Agency plan Moon-orbiting navigation satellites by 2029, and they would need a lunar time. In October, governments at the General Conference on Weights and Measures voted on a resolution offering two options and urging agreement soon. Space agencies prefer a reference clock on the Moon's surface, close to what astronauts' clocks would read. Metrologists, the scientists of measurement, prefer a clock imagined at the Moon's center, which is mathematically neater and matches Lunar Coordinate Time, defined by astronomers in 2024."
+      ],
+      "key_points": [
+        "What they found: a clock on the Moon gains about 56 microseconds a day compared with one on Earth, enough to throw navigation off by up to 17 kilometres if ignored.",
+        "How: it follows from Einstein's general relativity, which says weaker gravity means faster time; the disagreement now is about where to place the official reference clock.",
+        "Why it matters: crewed missions and lunar navigation satellites need a shared clock, and if agencies pick different definitions their systems may not agree."
+      ],
+      "terms": [
+        [
+          "General relativity",
+          "Einstein's theory that gravity bends space and time, so clocks in weaker gravity tick faster."
+        ],
+        [
+          "Microsecond",
+          "One millionth of a second."
+        ],
+        [
+          "Metrology",
+          "The science of measurement and of keeping units like the second consistent."
+        ],
+        [
+          "UTC",
+          "Coordinated Universal Time, the official world clock used on Earth."
+        ]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Tuesday track: TCP in depth",
+      "title": "Flow control and the receive window: how TCP avoids drowning the receiver",
+      "big_idea": "The receiver tells the sender, in every ACK, how much free space is left in its receive buffer. The sender never sends more unacknowledged data than that number, so a slow reader can never be flooded.",
+      "background": [
+        "Recap. TCP gives each byte a sequence number. The receiver sends ACKs saying which bytes it has, and anything not acknowledged in time is sent again. That makes delivery reliable, but it says nothing about speed. A fast sender could still push data faster than the receiving program reads it.",
+        "Where does arriving data wait? In the kernel's receive buffer, one per socket. The network card delivers packets, the kernel puts their bytes into this buffer in order, and the data sits there until the application calls recv() and copies it out. If the application is busy, the buffer fills. If more data arrives when it is full, the kernel must drop it, and the sender wastes time retransmitting.",
+        "Think of a water tank with a tap feeding it and a drain emptying it. The drain is the app reading. If the tap runs faster than the drain, the tank overflows. Flow control is a float gauge that tells the person at the tap exactly how much room is left. Note this is different from congestion control, the topic of the last lesson: congestion control protects the network in the middle, flow control protects the receiver at the end."
+      ],
+      "steps": [
+        "The receiver measures free space. Receive window = buffer size minus bytes waiting for the app. With a 64 KB buffer and 24 KB unread, the window is 40 KB.",
+        "It advertises the window in every segment it sends back. The TCP header has a 16-bit Window field, so on its own it can say at most 65,535 bytes.",
+        "To go beyond that, both sides agree on window scaling in the handshake (RFC 7323). Each side sends a shift count from 0 to 14, and the real window is the field value times 2 to the power of the shift. With shift 14 the maximum is about 1 GB.",
+        "The sender keeps its bytes in flight, sent but not yet acknowledged, at or below the smaller of the receive window and its own congestion window. As ACKs arrive with new window values, the allowed range slides forward. That is why it is called a sliding window.",
+        "If the app stops reading, the window shrinks to zero. The sender stops and starts a persist timer. When it fires, the sender sends a tiny zero-window probe to ask whether space has opened, backing off between probes. This stops both sides waiting forever if the update that reopens the window is lost.",
+        "When the app reads, space frees up and the receiver sends a window update. To avoid silly window syndrome, where windows of a few bytes cause tiny wasteful packets, the receiver waits until a meaningful amount, at least one full segment or a good fraction of the buffer, is free before announcing it.",
+        "Linux sizes the buffer automatically. The setting net.ipv4.tcp_rmem holds three values, minimum, default and maximum, and the kernel grows a socket's buffer toward the maximum as it sees the connection needs it. Setting SO_RCVBUF on a socket turns this auto-tuning off for that socket."
+      ],
+      "example": "A server streams market data at 10 gigabits per second to a client 1 millisecond away. To keep the pipe full, the window must cover one round trip of data: 10 Gb/s times 1 ms is 1.25 MB. If the client's receive buffer is capped at 256 KB, the sender can only have 256 KB in flight per round trip, so throughput tops out near 2 Gb/s no matter how fast the network is. Raising the buffer limit, or letting auto-tuning grow it, fixes it. If instead the client app stalls, you would see the advertised window drop to zero in a packet capture, which points at the application, not the network.",
+      "why_xlio": "XLIO runs the TCP stack in user space, so it manages the receive buffer and advertises the window itself instead of the kernel. XLIO has its own receive buffer setting, and since the app and the stack share a process, a busy app thread that stops polling also stops freeing space, so the window can close fast. When debugging slow XLIO throughput, check whether the receiver advertises a small or zero window.",
+      "numbers": [
+        [
+          "Window field in the TCP header",
+          "16 bits, max 65,535 bytes"
+        ],
+        [
+          "Maximum window scale shift",
+          "14, giving about 1 GB"
+        ],
+        [
+          "Window needed to fill 10 Gb/s at 1 ms round trip",
+          "1.25 MB"
+        ],
+        [
+          "Window needed to fill 100 Gb/s at 10 microseconds round trip",
+          "125 KB"
+        ]
+      ],
+      "pitfall": "Many think a zero window means the network is congested. It doesn't: it means the receiving application isn't reading fast enough. The network could be completely idle. Congestion shows up as loss and retransmissions, while a zero window shows up as the sender pausing with no loss at all.",
+      "terms": [
+        [
+          "Receive buffer",
+          "Kernel memory where arrived data waits until the app reads it."
+        ],
+        [
+          "Receive window",
+          "Free space in the receive buffer, advertised to the sender."
+        ],
+        [
+          "Window scaling",
+          "A handshake option that multiplies the 16-bit window value so it can exceed 64 KB."
+        ],
+        [
+          "Bandwidth-delay product",
+          "Link speed times round-trip time: how much data must be in flight to keep the link busy."
+        ],
+        [
+          "Persist timer",
+          "A timer that makes the sender probe a zero window so the connection doesn't hang."
+        ],
+        [
+          "Silly window syndrome",
+          "Wasteful behaviour where tiny window openings lead to tiny packets."
+        ]
+      ],
+      "question": "A sender has a congestion window of 2 MB, and the receiver advertises a window of 300 KB. How much unacknowledged data can the sender have in flight, and what would you change to send faster?",
+      "answer": "300 KB, because the sender is limited by the smaller of the two windows. The bottleneck is the receiver, so you would make the receiving app read faster or allow a bigger receive buffer. Increasing the congestion window would do nothing.",
+      "reading": [
+        {
+          "name": "RFC 9293: Transmission Control Protocol",
+          "url": "https://www.rfc-editor.org/rfc/rfc9293"
+        },
+        {
+          "name": "RFC 7323: TCP Extensions for High Performance (window scaling)",
+          "url": "https://www.rfc-editor.org/rfc/rfc7323"
+        },
+        {
+          "name": "Linux kernel ip-sysctl documentation (tcp_rmem)",
+          "url": "https://docs.kernel.org/networking/ip-sysctl.html"
+        }
+      ]
+    }
+  }
+}
