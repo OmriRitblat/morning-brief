@@ -1,0 +1,188 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot signs coalition deals and moves to tell Herzog he has a government",
+        "standfirst": "His bloc holds only 48 of 120 seats, so a new government would depend on outside support from Ra'am and possibly United Torah Judaism.",
+        "paragraphs": [
+          "Gadi Eisenkot, the former army chief who leads the Yashar party, signed a coalition agreement with Naftali Bennett's B'Yachad on Tuesday, completing deals with all the parties in his bloc: Yisrael Beytenu, the Democrats and B'Yachad. Together with Yashar's 21 seats they hold 48, short of the 61 needed for a majority, according to Al Jazeera's count of the October 27 election results. Israeli broadcaster N12 reported that Eisenkot is expected to tell President Isaac Herzog on Wednesday that he has formed Israel's 38th government. Eisenkot said talks still had \"some way to go.\" He also spoke by phone with President Trump for the first time; his party said they discussed Iran, disarming Hamas and expanding normalization with Arab states.",
+          "The likely result is a minority government: one that survives because parties outside it vote for it or abstain. According to public broadcaster Kan, Ra'am leader Mansour Abbas told bloc leaders his party would vote for the government even without a coalition deal. Talks with the ultra-Orthodox United Torah Judaism continue, and its rabbis are reviewing a draft framework, with military service exemptions the main dispute. Prime Minister Benjamin Netanyahu, whose bloc won 53 seats, told right-wing protesters outside the Knesset that a government backed by Arab parties would end the Jewish state, and has offered Eisenkot a rotating premiership, which Eisenkot declined. Al Jazeera reports the deadline is December 6, with a possible two-week extension."
+        ],
+        "sources": [
+          {"name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916782"},
+          {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"},
+          {"name": "PBS NewsHour (AP)", "url": "https://www.pbs.org/newshour/world/after-key-deal-gadi-eisenkot-says-hes-close-to-forming-new-israeli-government"},
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-1-2026/"}
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "Settlers attack churches and a monastery in the West Bank",
+          "text": "Churches in Taybeh and Aboud and the ancient St. Hariton monastery area were attacked overnight; in Taybeh a church was set on fire and in Aboud a priest's car was burned. The IDF called the attacks a \"national problem for the State of Israel\" and said no arrests had yet been made. President Herzog called them a \"deep moral stain\" and US Ambassador Mike Huckabee called the attackers \"Israeli terrorists\" who must be punished.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/three-west-bank-churches-including-ancient-monastery-attacked-by-settlers-overnight/"
+        },
+        {
+          "headline": "Knesset advances repeal of law that weakened the attorney general",
+          "text": "The Knesset passed in a first reading, 53 to 35, a bill to repeal a July law that let ministers disregard the attorney general's legal opinions. The bill needs two more readings to become law.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/knesset-advances-bill-repealing-legislation-that-weakened-the-attorney-general/"
+        },
+        {
+          "headline": "Gaza: barrier finished along the Yellow Line as Board of Peace envoys brief Trump",
+          "text": "The IDF said it completed a ditch-and-embankment barrier along the Yellow Line in southern Gaza, and said troops there came under fire in what it called a ceasefire violation. In Washington, envoys including Steve Witkoff, Jared Kushner and Tony Blair briefed President Trump on the Board of Peace's work; no decisions were announced.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-completes-construction-of-yellow-line-barrier-in-southern-gaza/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Congress sends a sweeping permitting overhaul to Trump",
+          "paragraphs": [
+            "The House passed a major bill on Tuesday, 249 to 176, to speed up federal approval of big building projects such as power lines, power plants, housing and data centers. The Senate passed it last month and President Trump supports it. It sets enforceable deadlines for environmental reviews, exempts some projects from them and limits lawsuits that can delay construction. It also requires data center operators to pay a bigger share of the power plants and grid lines built to serve them.",
+            "Forty-six Democrats voted yes and eleven Republicans voted no. The White House says the bill will unlock more than one trillion dollars in projects waiting for permits. House Minority Leader Hakeem Jeffries opposed it, saying it goes too far in changing environmental review law, and the Center for Biological Diversity called it a \"golden ticket\" for AI data centers."
+          ],
+          "why_it_matters": "Waiting for a grid connection is now one of the biggest bottlenecks for new AI data centers. Faster permits could speed up the build-out, while the cost rules aim to stop ordinary households from paying for grid upgrades built for data centers.",
+          "sources": [{"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/articles/congress-sends-sweeping-permitting-overhaul-001133465.html"}]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Warren Buffett dies at 96",
+          "paragraphs": [
+            "Berkshire Hathaway announced on Tuesday evening, after the market closed, that Warren Buffett, its chairman emeritus, has died at 96. Over six decades he turned Berkshire into a company worth about 1.2 trillion dollars, with a compounded return of nearly 20 percent a year, about double the S&P 500, CNBC reports. Greg Abel, who succeeded him as CEO at the end of 2025, said history will record him as \"the greatest investor of all time.\"",
+            "The handover was planned years in advance, so investors are not expecting a sudden change in how Berkshire is run. Earlier in the day, stocks rose for a third straight session, led by a rebound in AI and chip shares, with the Nasdaq up 1.3 percent and Nvidia up 2.7 percent; the 10-year Treasury yield stayed above 5 percent."
+          ],
+          "why_it_matters": "Buffett popularized the idea of buying good businesses and holding them for decades, an approach that shaped how millions of ordinary people invest. His death is the end of an era, and Berkshire's first test without him in the background.",
+          "sources": [
+            {"name": "Berkshire Hathaway (Business Wire)", "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"},
+            {"name": "CNBC markets", "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Anthropic publishes an AI-found quantum attack on post-quantum encryption, and says nothing is at risk",
+          "standfirst": "A Claude model found a theoretical way for quantum computers to attack the new encryption standards, but only at sizes far beyond anything used in practice.",
+          "what_happened": "On November 30 Anthropic released four theoretical papers, the main one 283 pages long, plus a machine-checked proof of the results in the Lean language. They describe a quantum algorithm against \"structured lattices\", the math behind ML-KEM and ML-DSA, the encryption and signature standards NIST approved in 2024 to replace today's methods before quantum computers arrive. Anthropic says an internal Claude research model found the results, and that it shared drafts with outside cryptographers and the US government first. Anthropic and the Cryptography Incident Review Group, an independent expert panel, both say the attack is \"galactic\": it only wins at key sizes far larger than real ones, and at real sizes it is much slower than known attacks. The release followed a week of online rumors that AI had broken RSA, which the papers do not do.",
+          "what_it_means": "Encryption rests on math puzzles that are easy to set and practically impossible to solve. RSA uses factoring big numbers, which a large quantum computer could do, so the world is moving to lattice puzzles: imagine finding the nearest point in a huge, many-dimensional grid. This paper shows a quantum shortcut for a special, more regular kind of grid that the new standards use. But it is like proving you could cross an ocean faster by walking, once the ocean is wider than the galaxy: true in principle, useless in practice today.",
+          "why_it_matters": "This is the first time an AI system has been credited with a serious new result against modern cryptography, which is why experts are watching closely: future refinements could make such attacks cheaper. The practical advice from both Anthropic and the review group is unchanged: keep moving to post-quantum encryption, preferably in hybrid mode that combines old and new methods, and design systems so the algorithm can be swapped later.",
+          "terms": [
+            ["Post-quantum cryptography", "Encryption designed to stay secure even against future quantum computers."],
+            ["Lattice", "A regular grid of points in many dimensions; some problems about it, like finding the nearest point, are extremely hard."],
+            ["ML-KEM and ML-DSA", "The US government's new standard methods for exchanging keys and signing data, both based on lattices."],
+            ["Galactic algorithm", "An algorithm that is faster only for inputs so huge they will never occur in practice."],
+            ["Hybrid mode", "Using an old and a new encryption method together, so an attacker must break both."]
+          ],
+          "sources": [
+            {"name": "Anthropic papers (GitHub)", "url": "https://github.com/anthropics/formal-math/tree/main/lattices"},
+            {"name": "Quantum Computing Report", "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"},
+            {"name": "Nature", "url": "https://www.nature.com/articles/d41586-026-03913-3"}
+          ]
+        },
+        {
+          "headline": "Amazon releases Ergo, an open model for coding agents, and a new inference chip pairing",
+          "standfirst": "Amazon is betting that companies want an American open model they can download, as Washington weighs limits on Chinese ones.",
+          "what_happened": "At its re:Invent conference in Las Vegas, Amazon Web Services released Ergo, an open-weights model built for software engineering and AI agents. Developers can download it from Hugging Face, modify it and use it commercially at no cost, or rent it on Amazon's Bedrock service for 1 dollar per million input tokens and 3 dollars per million output tokens. Amazon says it runs at over 400 output tokens per second on its own Trainium3 chips. AWS also announced Trainium3SR, a system that pairs Trainium3 with a chip built around SRAM to make inference faster and more power efficient. Amazon did not publish Ergo's size or benchmark scores.",
+          "what_it_means": "Open weights means the model's trained numbers are published, so a company can run it on its own machines instead of sending data to someone else. Until now many of the cheapest good open models came from Chinese labs. SRAM is the very fast memory used for CPU caches. Generating text is mostly limited by how fast the chip can read the model's numbers from memory, so putting more of them in SRAM instead of slower external memory is like keeping your tools on the workbench instead of in the garage.",
+          "why_it_matters": "Amazon's AI chief Peter DeSantis said customers are asking whether they will still be allowed to use non-US open models in a few months, after reports that the administration considered restricting them. An American open model gives such companies a fallback. A team could, for example, run Ergo inside its own network as a coding agent on private code that may not leave the building.",
+          "terms": [
+            ["Open weights", "The model's trained numbers are published, so anyone can download and run it."],
+            ["Token", "A chunk of text, roughly three quarters of a word, that models read and write."],
+            ["Inference", "Running a trained model to answer requests, as opposed to training it."],
+            ["SRAM", "Very fast, small on-chip memory, the kind used for CPU caches."]
+          ],
+          "sources": [
+            {"name": "About Amazon", "url": "https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"},
+            {"name": "CNBC", "url": "https://cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"}
+          ]
+        },
+        {
+          "headline": "NVIDIA previews Nemotron 4, its next family of open models for agents",
+          "standfirst": "NVIDIA wants to be a model maker, not just a chip maker, and says the new design serves more users per GPU.",
+          "what_happened": "At its GTC conference in Washington, NVIDIA announced the Nemotron 4 family of open models, built for long-running coding and knowledge-work agents. The first, Nemotron 4 Super, is due in early 2027, followed by a larger Ultra and a lighter, faster Lightning. NVIDIA says Super achieves up to 5 times higher throughput across coding, math and multilingual benchmarks, without naming the comparison, and that the family uses a new architecture meant to fit more users on each GPU and stay fast as conversations get long. It is being built with partners including Mistral, Perplexity and Nous Research. NVIDIA also released CodonFM 5B, an open 5-billion-parameter model for studying RNA, and said Nemotron 3.5 Decision, a small model that picks among fixed options and hands off anything else, arrives in mid-December.",
+          "what_it_means": "Throughput is how much text a system can produce per second across all its users, like how many customers a restaurant serves per hour rather than how fast one dish comes out. Agents are especially demanding because they run for a long time and keep growing their context, the text the model must remember. A model designed so that long context costs less memory lets one GPU serve more agents at once.",
+          "why_it_matters": "When NVIDIA designs the models, it can shape them around its own hardware and show customers how to get the most out of each GPU. For anyone building agents, a strong open model that runs efficiently on NVIDIA hardware is an alternative to paying per request to a closed provider. Until Super ships, the 5x figure is only NVIDIA's claim.",
+          "terms": [
+            ["Throughput", "How much total work a system completes per second across all users."],
+            ["Context", "Everything the model is currently looking at: the conversation, documents and tool results."],
+            ["Parameters", "The adjustable numbers inside a model; more parameters usually means a bigger, more capable model."]
+          ],
+          "sources": [
+            {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/"},
+            {"name": "Decrypt", "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "A tobacco relative is engineered to make a major cancer drug",
+      "standfirst": "Scientists rebuilt the yew tree's recipe for paclitaxel inside a fast-growing plant, a step toward making the drug without stripping bark from slow-growing trees.",
+      "paragraphs": [
+        "Paclitaxel, sold as Taxol, is one of the most widely used chemotherapy drugs, given for ovarian, breast and lung cancers. It was first found in the bark of the Pacific yew, a tree that grows slowly, makes only small amounts, and can die when its bark is stripped. The molecule is so complicated that scientists were still testing competing ideas about some steps of the tree's recipe, the chain of enzyme steps that builds it.",
+        "A team from the University of Copenhagen and the National and Kapodistrian University of Athens, led by Sotirios Kampranis, moved more than 20 yew genes into Nicotiana benthamiana, a fast-growing relative of tobacco that scientists use as a living factory. Their paper in Nature Chemical Biology reports that the leaves made complete paclitaxel, and that after tuning the process they made hundreds of times more than at first, reaching levels comparable to yew bark. One finding was that the steps happen in four different compartments inside the cell, and moving enzymes to the wrong compartment stopped production. It is a proof of concept: the plants only carry the genes temporarily, and it is not yet clear whether this can compete on cost with current production."
+      ],
+      "key_points": [
+        "What they found: a fast-growing plant can be engineered to make paclitaxel from start to finish, at levels comparable to yew bark.",
+        "How: they inserted more than 20 yew genes, tested competing guesses about each step in plants and yeast, and placed each enzyme in the right part of the cell.",
+        "Why it matters: a reliable biological factory could make a key cancer drug cheaper and more sustainable, and the same blueprint could be moved into yeast in fermentation tanks."
+      ],
+      "terms": [
+        ["Paclitaxel", "A chemotherapy drug that stops cancer cells from dividing, originally found in yew bark."],
+        ["Enzyme", "A protein that speeds up one specific chemical step inside a living cell."],
+        ["Biosynthetic pathway", "The chain of enzyme steps a living thing uses to build a molecule, like an assembly line."],
+        ["Proof of concept", "An experiment showing something can work, before anyone has shown it can work at scale."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03801-w",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Wednesday track: computer architecture and performance",
+      "title": "Cache lines, false sharing and cache coherence",
+      "big_idea": "Each core has its own cache, and hardware keeps all those copies in agreement by letting only one core write a given 64-byte cache line at a time. If two threads write different variables that happen to share one line, the line bounces between cores and both slow down, even though they never touch the same data.",
+      "background": [
+        "Caches never store single bytes. They store cache lines, fixed 64-byte blocks on x86 servers. When a core reads one byte, the whole 64-byte line around it is copied into that core's private L1 and L2 caches. Two variables declared next to each other in a struct almost always land in the same line.",
+        "On a multi-core chip every core has its own private L1 and L2, so the same line can be cached in several places at once. If one core changes its copy, the others now hold stale data. Cache coherence is the hardware's guarantee that this never becomes visible: every core always sees the latest value of every address, without the program doing anything.",
+        "The usual way to provide this is a protocol called MESI. Each cached line is in one of four states: Modified (only I have it and I changed it), Exclusive (only I have it, unchanged), Shared (several cores have read-only copies) or Invalid (my copy is useless). The rule is simple: many readers, or one writer, never both."
+      ],
+      "steps": [
+        "Core 0 reads variable A. The line holding A is copied into core 0's cache in the Exclusive state, because no one else has it.",
+        "Core 1 reads variable B, which sits in the same 64-byte line. Now both cores hold a copy, and both copies are marked Shared.",
+        "Core 0 writes A. Before it may write, it must own the line, so it sends an invalidation request; core 1's copy becomes Invalid and core 0's becomes Modified. On Intel server chips this request is tracked by a directory, called a snoop filter, at the shared L3.",
+        "Core 1 now writes B. Its copy is Invalid, so it misses and must fetch the line. The current data is in core 0's cache, so it is transferred core to core, and core 0's copy is invalidated in turn.",
+        "If both threads keep writing in a loop, the line ping-pongs between the two cores. Every write becomes a cross-core transfer costing tens of nanoseconds on the same chip, and more across sockets, instead of an L1 hit of about a nanosecond. This is false sharing: the threads share no data, only a cache line.",
+        "The fix is layout. Put data that different threads write into separate lines, usually by aligning each per-thread struct to 64 bytes or padding between fields. In C you can write alignas(64); in the Linux kernel the macro is ____cacheline_aligned_in_smp.",
+        "To find it, Linux has perf c2c, short for cache-to-cache. It samples memory accesses and reports cache lines that are frequently found Modified in another core's cache, along with the offsets within the line that each thread touches."
+      ],
+      "example": "Picture a server with 8 worker threads, each counting its packets in a global array: uint64_t counters[8]. That array is exactly 64 bytes, one cache line, so every increment by any thread steals the line from the others. Each thread thinks it owns its counter, but the hardware sees eight writers fighting over one line, and adding threads can actually make the program slower. Giving each thread its own counter inside a struct aligned to 64 bytes turns every increment back into a local L1 hit. The total memory cost is 512 bytes instead of 64, which is trivial.",
+      "why_xlio": "XLIO is designed so that each thread or ring works mostly on its own data: its own completion queue, its own buffers, its own statistics, so the hot cache lines stay in one core's cache. The NIC is part of the coherence picture too. When the card writes a 64-byte completion entry by DMA, any cached copy of that line is invalidated or updated, so the polling core sees the new entry on its next read. That is also why a completion entry is sized as exactly one cache line: one DMA write, one line for the CPU to pull.",
+      "numbers": [
+        ["Cache line size, x86 servers", "64 bytes"],
+        ["L1 hit, modern x86 core", "about 1 to 2 ns (about 4 to 5 cycles)"],
+        ["MESI states", "4: Modified, Exclusive, Shared, Invalid"],
+        ["Cache line size, Apple M-series", "128 bytes"],
+        ["mlx5 completion queue entry", "64 bytes, one cache line"]
+      ],
+      "pitfall": "A common belief is that if threads never touch the same variable, they cannot interfere, so no locks or care are needed. That is true for correctness but not for speed: coherence works on whole cache lines, not on variables. Two threads writing neighbouring fields are, as far as the hardware is concerned, fighting over the same object. The tradeoff of the fix is memory: padding everything to 64 bytes wastes space and can push useful data out of cache, so pad only data that different threads write often.",
+      "terms": [
+        ["Cache line", "The 64-byte block that caches load, store and track as one unit."],
+        ["Cache coherence", "The hardware guarantee that all cores see the same, latest value for every memory address."],
+        ["MESI", "A coherence protocol in which each cached line is Modified, Exclusive, Shared or Invalid."],
+        ["Invalidation", "A message telling other cores their copy of a line is out of date and must be dropped."],
+        ["False sharing", "Slowdown caused when threads write different variables that sit in the same cache line."],
+        ["Padding", "Unused bytes added on purpose so that two pieces of data land in different cache lines."]
+      ],
+      "question": "Two threads only read a shared 64-byte configuration struct millions of times per second, and never write it. Will they suffer from false sharing?",
+      "answer": "No. Reading is allowed in the Shared state, so both cores keep a valid copy and every read is a local cache hit. Coherence traffic only starts when someone writes. The problem appears if a frequently written field, such as a counter, is placed in the same line as that read-mostly data: every write would then invalidate the readers' copies.",
+      "reading": [
+        {"name": "Ulrich Drepper: What Every Programmer Should Know About Memory", "url": "https://people.freebsd.org/~lstewart/articles/cpumemory.pdf"},
+        {"name": "perf-c2c manual page", "url": "https://man7.org/linux/man-pages/man1/perf-c2c.1.html"}
+      ]
+    }
+  }
+}
