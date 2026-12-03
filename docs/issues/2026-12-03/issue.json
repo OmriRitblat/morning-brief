@@ -1,0 +1,158 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Bennett rules out a government that relies on the Joint List, narrowing Eisenkot's path days before his deadline",
+        "standfirst": "Gadi Eisenkot has until Sunday to form a government, and one of his own partners has just closed off the quickest route.",
+        "paragraphs": [
+          "Naftali Bennett, who leads the B'Yachad party, said on Wednesday that he would not back a minority government sworn in with outside support from the Arab Joint List party. In a video statement he said he would not support \"a 48-seat government\" that depends on the Joint List and said such a government \"would fall quickly\". He added that Arab citizens are not the enemy, and he set conditions on military enlistment for the ultra-Orthodox that the United Torah Judaism (UTJ) party opposes. Eisenkot, whose Yashar party won the most seats in the October election, has until Sunday, December 6 to present a government to President Isaac Herzog.",
+          "Reactions split along predictable lines. Eisenkot called for \"patience and composure\" and said \"change and reform are on the way\". Tibi said Bennett's real aim is the premiership, and UTJ's Ya'akov Asher said Bennett was angry over ministerial posts. Prime Minister Benjamin Netanyahu again offered Eisenkot a unity government with a rotating premiership; Eisenkot called the offer \"hollow slogans\". According to the Times of Israel, Eisenkot can now try to close a deal with UTJ, put Bennett's party to a test vote, or ask Herzog for a two-week extension."
+        ],
+        "sources": [
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/"},
+          {"name": "Ynet", "url": "https://www.ynetnews.com/category/3089"}
+        ]
+      },
+      "briefs": [
+        {"headline": "Former Supreme Court justice Yosef Elron elected state comptroller", "text": "The Knesset elected Elron with 106 of 120 votes in a secret ballot on Wednesday, after Likud declined to field a candidate. The post, the state's independent government auditor, had been empty since July, after the High Court annulled an earlier vote in which coalition lawmakers filmed their ballots. Without a comptroller, ten government employees who reported corruption could not receive whistleblower protection.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/knesset-elects-ex-judge-elron-as-state-comptroller-filling-post-after-5-months/"},
+        {"headline": "Arrow 4 missile interceptor completes its first flight test", "text": "The Defense Ministry and Israel Aerospace Industries said the Arrow 4, the newest missile in Israel's system for shooting down ballistic missiles, completed its first flight test. The ministry's research chief, Danny Gold, called it \"a major technological leap\". Arrow 4, in development since 2021, is expected to replace the Arrow 2 over the coming decades.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-02-2026/"},
+        {"headline": "High Court justices criticize the state over settler harassment near Jericho", "text": "At a hearing on Wednesday, justices criticized the army, police and authorities for making no arrests in months of reported theft and vandalism against Palestinian residents of Ein al-Duyuk al-Tahta, despite video evidence. They also called the army's consultations with a nearby settlement farm manager, whom residents accuse of coordinating the harassment, \"troubling\". The state said the manager was authorized to clear land but not to demolish buildings; the court said it would rule shortly.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/high-court-blasts-state-for-failure-to-protect-palestinian-residents-of-jericho-suburb/"}
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Congress sends a second Epstein files bill to Trump, letting victims and states sue the Justice Department",
+          "paragraphs": [
+            "The Senate passed the Epstein Files Transparency Act II by unanimous consent on Wednesday, a day after the House approved it 419 to 4. The bill orders the Justice Department to release the remaining government files on Jeffrey Epstein, and lets members of Congress, state attorneys general and Epstein's victims sue the department if it withholds or improperly redacts records. Federal officials who knowingly hold back documents would face criminal penalties.",
+            "The Justice Department says it complied with last year's law and has published more than 3 million documents; it called the new bill \"deeply flawed\", arguing it could force it to break court orders and reveal victims' names. The White House said it will \"review it as we do every piece of legislation\" and has not said whether Trump will sign it."
+          ],
+          "why_it_matters": "The first law only ordered the files released; this one gives outsiders a way to go to court if they think the government is holding back, which moves the fight from politics into the courts.",
+          "sources": [
+            {"name": "CBS News", "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/"},
+            {"name": "Washington Post", "url": "https://www.washingtonpost.com/politics/2026/12/02/senate-passes-bill-making-it-easier-sue-access-epstein-files/"},
+            {"name": "Democracy Now", "url": "https://www.democracynow.org/2026/12/2/headlines"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Nvidia's legal troubles weigh on tech as money moves into safer stocks",
+          "paragraphs": [
+            "Nvidia shares fell about 3% on Wednesday after reports that the Justice Department has subpoenaed the company as a witness in a criminal investigation into AI chips smuggled to China, linked to the Singapore firm Megaspeed. Attorney General Todd Blanche said Nvidia itself is not a target; Nvidia said it cooperates with all government requests. This came a day after Jensen Huang spent about 11 hours answering questions from House committees behind closed doors. The Nasdaq fell 0.45%, while the Dow rose 0.63% to 51,257, its seventh straight gain.",
+            "Investors moved money out of expensive tech stocks into utilities and healthcare, which tend to hold up when the economy slows. The 10-year Treasury yield reached 5.06%, and markets largely expect the Fed to raise rates by a quarter point on December 9. Higher rates make far-off future profits, which is what tech stocks are priced on, worth less today."
+          ],
+          "why_it_matters": "Nvidia is the single biggest bet on AI in the market, so legal risk around it plus rising interest rates is testing how much investors will keep paying for AI growth.",
+          "sources": [
+            {"name": "Motley Fool", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"},
+            {"name": "Fox Business", "url": "https://www.foxbusiness.com/politics/doj-serves-nvidia-subpoenas-related-alleged-chinese-spys-data-center-company"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Berkeley's FrontierCS 2 tests whether AI agents can beat published research code, and the best pass 58%",
+          "standfirst": "A strict new benchmark asks agents to rebuild a paper's key idea and beat the authors' own code, on every measure.",
+          "what_happened": "Researchers at Berkeley's BAIR lab released FrontierCS 2, a set of 48 tasks across 13 computer science fields, from machine learning systems to databases, cryptography and robotics. Each task is a real paper's code with the paper's main contribution deleted. An AI agent gets five hours to write that part back, and it passes only if its version beats the authors' original on every metric and on hidden test inputs it never saw. Claude Opus 5.5 running in Claude Code passed 28 of 48 tasks (58%), Gemini 4 Carbon and Gemini 4 Argon passed 26 each, Claude Sonnet 5.5 passed 24 and GPT-6 Astra 22. The authors say the top three are statistically tied on their difficulty-adjusted score. A full run of the top agent cost about 1,400 dollars; cheaper models such as GPT-6.1 passed about 40% for about 3 dollars per task. No agent passed the hardest third of the tasks.",
+          "what_it_means": "Most AI coding tests check whether the code works. This one checks whether it is better than what expert researchers published. Imagine taking a famous recipe, removing the secret step, and asking a cook to come up with a step that makes the dish better than the original, judged by a panel on taste, texture and time, with every judge having to agree. Some agents even found new tricks, such as one that cut the data needed per lookup in a privacy system by about 27%.",
+          "why_it_matters": "It is a direct measure of how close AI agents are to doing real research engineering, not just writing routine code. For a team like XLIO, the practical lesson is that agents can now take a well-defined performance target, try many ideas against a benchmark, and sometimes beat expert code, but you still need strict tests, because an agent can be faster on average and still fail on individual cases.",
+          "terms": [
+            ["Benchmark", "A fixed set of tasks with a scoring rule, used to compare systems fairly."],
+            ["Agent", "An AI model that works in a loop: it writes code, runs it, looks at the results and tries again, rather than answering once."],
+            ["Held-out test", "Test inputs kept hidden from the agent, so it cannot tune its answer to the exact cases it will be graded on."]
+          ],
+          "sources": [{"name": "Berkeley BAIR blog", "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"}]
+        },
+        {
+          "headline": "AWS will run Anthropic's Claude inside customers' own data centers",
+          "standfirst": "For the first time, a big closed AI model can sit on a company's own premises, managed by Amazon.",
+          "what_happened": "At its re:Invent conference, AWS announced that enterprises can run Anthropic's Claude models in their own data centers through AWS AI Factories, a fully managed AWS system installed on the customer's site. The customer provides the building space and power; Amazon supplies and runs the hardware, which can be its own Trainium chips, NVIDIA GPUs or both, plus networking and storage. AWS says a new version of its Nitro hardware, Nitro v7, isolates the work so that neither Anthropic nor AWS can see prompts, outputs or uploaded files. A companion service, Claude Managed Agents for Amazon Bedrock, lets companies run Claude-based agents inside their own AWS setup. No pricing or launch date was given.",
+          "what_it_means": "Until now, using a closed model like Claude meant sending your data over the internet to someone else's computers. Banks, hospitals and governments often can't do that. This is like a restaurant agreeing to send its chef and kitchen to cook inside your house, while promising the chef can't read your mail. The model's secret recipe, its weights, stays protected by the hardware, and your data never leaves the building.",
+          "why_it_matters": "It removes one of the main reasons regulated organizations choose open models they can host themselves. It also means more AI inference will run in private data centers, which need the same fast networking, NVIDIA GPUs and efficient software stacks that public clouds use.",
+          "terms": [
+            ["On-premises", "Running on hardware in the customer's own building rather than in a cloud provider's data center."],
+            ["Model weights", "The billions of numbers learned during training that make up the model itself."],
+            ["Isolation", "Hardware and software walls that stop one party from reading another party's data, even on shared machines."]
+          ],
+          "sources": [{"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"}]
+        },
+        {
+          "headline": "In a 50,000-patient trial, AI caught lung nodules on X-rays that radiologists missed",
+          "standfirst": "Early results from a randomized trial suggest an AI 'safety net' finds overlooked spots, including one early cancer.",
+          "what_happened": "Researchers at University Hospitals in Cleveland presented interim results at the RSNA radiology meeting from a randomized trial of nearly 50,000 patients. Over about 10 months, 24,751 patients had their chest X-rays read by a radiologist with an FDA-cleared AI tool (qXR-LN) and 24,770 by a radiologist alone. In the AI group, the software flagged nodules on 370 X-rays that the radiologists hadn't reported. An expert confirmed nodules in 121 of those cases, and 41 patients needed follow-up. By April 30, follow-up scans in 20 patients confirmed 16 nodules, including one stage 1 lung cancer that had been missed. About a third of the extra findings turned out to be harmless, and the final comparison between the two groups is still to come.",
+          "what_it_means": "A lung nodule is a small spot in the lung; most are harmless, but some are early cancer, which is far easier to treat when it's small. They're easy to overlook on an ordinary chest X-ray taken for some other reason. Here, the AI works in the background like a second pair of eyes, and the doctor still makes the decision.",
+          "why_it_matters": "Randomized trials are the strongest kind of medical evidence, and few AI tools have been tested this way at this scale. If the final results hold, hospitals could catch more early cancers using X-rays they already take, though expert review is needed so that harmless spots don't cause unnecessary scans and worry.",
+          "terms": [
+            ["Randomized trial", "A study where patients are assigned by chance to one approach or another, so any difference can be credited to the approach itself."],
+            ["Interim results", "Results reported partway through a study, before all follow-up is complete."],
+            ["Stage 1 cancer", "Cancer found early, while it is small and has not spread."]
+          ],
+          "sources": [{"name": "RSNA Daily Bulletin", "url": "https://dailybulletin.rsna.org/en/2026/wed/wed08"}]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "How an eggshell is strong from outside but easy to break from inside",
+      "standfirst": "Tiny, messy-looking bumps inside the shell act like score lines that help the chick crack its way out.",
+      "paragraphs": [
+        "An eggshell has to do two opposite things. It must hold the weight of a sitting bird for weeks, yet a chick with a tiny beak must be able to break it. A study in Nature, led by Ling Li at the University of Pennsylvania with Mary Caswell Stoddard at Princeton, explains how. The inside surface of the shell is covered in small, irregular bumps called mammillary cones. When you press on an egg from outside, the inner surface gets stretched, and these bumps act like the score line a glazier cuts into glass: they are where cracks start. When the chick pushes from inside, the inner surface is also stretched, so the bumps lower the force the chick needs.",
+        "The thin skin under the shell, the membrane, is the other half of the trick. It is only loosely attached to the cones, so if the shell cracks, the membrane peels away a little and spreads the load instead of tearing at once, which protects the chick. But once the chick nicks it, it tears with 100 to 1,000 times less resistance than animal skin. Across dozens of species, from hummingbirds to emus, the cones are always about 30% of the shell's thickness. Li says the cones are \"a crucial feature, not a bug\"."
+      ],
+      "key_points": [
+        "What they found: the 'flaws' on the inside of an eggshell are deliberate weak points that make the shell crack where needed, while a loosely attached membrane stops a crack from becoming a disaster.",
+        "How: the team bent thin strips of real eggshell, built artificial ceramic eggs with and without the bumps, made a mathematical model and measured shells from dozens of bird species.",
+        "Why it matters: the same design could guide impact-resistant ceramics, armor and structures that break away safely on purpose."
+      ],
+      "terms": [
+        ["Mammillary cones", "Tiny cone-shaped bumps on the inner surface of an eggshell, where the shell first started to grow."],
+        ["Stress concentrator", "A spot where force gathers, like a notch in a plastic bag, so a crack starts there first."],
+        ["Membrane", "The thin, rubbery skin just inside the shell."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03931-1",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Thursday track: AI compute and interconnect",
+      "title": "Data parallelism and all-reduce: keeping many GPUs in sync",
+      "big_idea": "In data-parallel training, every GPU holds a full copy of the model and trains on a different slice of the data. After each step they combine their gradients with an operation called all-reduce, so every GPU ends up with the same average and takes the same update, keeping all copies identical.",
+      "background": [
+        "Training repeats one step millions of times: take a batch of examples, run the forward pass to get predictions, run the backward pass to get a gradient for every parameter (a number saying which way and how much to nudge it), then update the parameters. One GPU can only process so many examples per second, so to train faster we want many GPUs working at once.",
+        "The simplest split is by data. Give each of N GPUs its own copy of the whole model, and give each one a different part of the batch. With 8 GPUs and a batch of 1,024 examples, each GPU processes 128. Each GPU computes gradients from only its own examples, so their gradients differ. If each simply applied its own gradient, the copies would drift apart and you would have 8 different models.",
+        "The fix is to average. The true gradient for the full batch of 1,024 is the average of the 8 per-GPU gradients. So before updating, the GPUs must exchange gradients so that each one holds that average. A reduce operation combines values from many places (here, by summing); all-reduce means every participant receives the combined result, not just one of them."
+      ],
+      "steps": [
+        "Every GPU starts with identical parameters. Frameworks such as PyTorch DistributedDataParallel (DDP) broadcast the starting weights from GPU 0 to all others once, at the beginning.",
+        "A data sampler hands each GPU a different, non-overlapping slice of the batch. Each GPU runs the forward pass and computes its loss on its own slice.",
+        "During the backward pass, gradients are produced layer by layer, starting from the last layer. DDP groups them into buckets, about 25 MB each by default, and as soon as a bucket is ready it starts an all-reduce for it, while the backward pass continues on earlier layers. This overlap hides much of the communication time behind computation.",
+        "The all-reduce is carried out by a library such as NVIDIA's NCCL. It sums each bucket across all GPUs and leaves the sum on every GPU, moving data over NVLink inside a server and over the network, such as InfiniBand or RoCE, between servers. DDP then divides by the number of GPUs to get the average.",
+        "With a well-designed algorithm, each GPU sends and receives about 2 x (N-1)/N times the size of the gradients per step, which approaches twice the gradient size however many GPUs you add. That's why all-reduce scales well: the work per GPU stays about the same as the cluster grows. The next lesson covers how ring and tree algorithms achieve this.",
+        "Every GPU now holds the same averaged gradient and runs the same optimizer update, so all copies remain bit-for-bit consistent, and the next step begins."
+      ],
+      "example": "A 7-billion-parameter model has 7 billion gradients per step. In 16-bit numbers that is about 14 GB. With 8 GPUs, each GPU sends and receives about 2 x 7/8 x 14, or roughly 24.5 GB per step. Over NVLink, at roughly 450 GB per second in each direction on an H100, that takes about a twentieth of a second; over a 400 Gb/s network link, about 50 GB per second, it would take about half a second, ten times longer. That's why the network between servers matters so much, and why overlapping communication with the backward pass is essential.",
+      "why_xlio": "All-reduce traffic is large, regular and has to finish together, so one slow link holds up every GPU. That traffic runs over RDMA through ConnectX NICs, the same hardware XLIO targets. XLIO serves the TCP and UDP side of these clusters, such as storage, data loading and control traffic, using the same kernel-bypass ideas that let collective libraries move gradients without involving the CPU.",
+      "numbers": [
+        ["Data each GPU sends per ring all-reduce", "2 x (N-1)/N x gradient size, close to 2x for large N"],
+        ["PyTorch DDP default bucket size", "25 MB"],
+        ["Gradients for a 7B-parameter model in 16-bit", "about 14 GB per step"],
+        ["400 Gb/s network link", "about 50 GB per second"]
+      ],
+      "pitfall": "A common belief is that data parallelism splits the model across GPUs. It doesn't: every GPU holds the whole model, its gradients and optimizer state. That's why plain data parallelism stops working when the model is too big for one GPU's memory, and why other techniques (sharding the optimizer state, tensor and pipeline parallelism) exist. The tradeoff: adding GPUs makes each step process more data, but the bigger effective batch can change training behavior, and communication eventually becomes the bottleneck.",
+      "terms": [
+        ["Gradient", "For each parameter, a number that says which direction and how much to nudge it to reduce the error."],
+        ["Data parallelism", "Training with a full copy of the model on every GPU, each working on different examples."],
+        ["All-reduce", "An operation where every participant contributes a value and every participant gets back the combined result, such as the sum."],
+        ["NCCL", "NVIDIA Collective Communications Library, pronounced 'nickel': the software that runs all-reduce and similar operations across GPUs."],
+        ["Bucket", "A group of gradients bundled together so they can be sent in one large, efficient transfer."]
+      ],
+      "question": "If you double the number of GPUs in a data-parallel job from 8 to 16, roughly how much more gradient data does each GPU have to send per step, and why?",
+      "answer": "Almost none. Each GPU sends about 2 x (N-1)/N times the gradient size: 1.75x for 8 GPUs and about 1.875x for 16, an increase of only about 7%. The gradient size depends on the model, not on the number of GPUs, and a good all-reduce algorithm spreads the work evenly. What does grow is the number of steps in the algorithm, which adds latency.",
+      "reading": [
+        {"name": "PyTorch: DistributedDataParallel design notes", "url": "https://pytorch.org/docs/stable/notes/ddp.html"},
+        {"name": "NVIDIA NCCL documentation: collective operations", "url": "https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/usage/collectives.html"},
+        {"name": "Li et al., PyTorch Distributed: Experiences on Accelerating Data Parallel Training (VLDB 2020)", "url": "https://arxiv.org/abs/2006.15704"}
+      ]
+    }
+  }
+}
