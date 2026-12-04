@@ -1,0 +1,362 @@
+{
+ "sections": {
+  "israel": {
+   "lead": {
+    "headline": "Six of Bennett's seven lawmakers break away to back Eisenkot, as the deadline to form a government nears",
+    "standfirst": "A day after Naftali Bennett ruled out a government that relies on the Joint List, almost his whole faction walked away from him, and Gadi Eisenkot's coalition bid is alive again.",
+    "paragraphs": [
+     "On Thursday, six of the seven members of Naftali Bennett's faction in the B'Yachad party announced that they would negotiate with Gadi Eisenkot's Yashar party on their own, without Bennett. They include Keren Terner and Eitan Ginzburg. They said they were \"elected with the votes of the public that seeks change\". The night before, Bennett had said he would not support a minority government that depends on outside support from the Arab-led Joint List. After the split, Bennett said \"I'm staying\" in politics, and according to reports he said he would not vote to block an Eisenkot government.",
+     "That evening Eisenkot met Avigdor Liberman, Yair Lapid, Yair Golan and Ginzburg, and said they agreed \"on the next steps needed to form a new and better government for Israel as soon as possible\", but no coalition was announced. Ynet and Channel 12 reported a draft deal between Yashar and United Torah Judaism that includes a new Basic Law on draft exemptions for yeshiva students; UTJ's rabbis must still approve it. Eisenkot's mandate from President Isaac Herzog runs out on Sunday, and reports say he is considering asking for an extension of up to 14 days."
+    ],
+    "sources": [
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/eisenkots-bloc-meets-sans-bennett-agrees-on-next-steps-to-form-new-govt-asap/"
+     },
+     {
+      "name": "Times of Israel liveblog",
+      "url": "https://www.timesofisrael.com/liveblog-december-03-2026/"
+     },
+     {
+      "name": "Ynet",
+      "url": "https://www.ynetnews.com/category/3089"
+     }
+    ]
+   },
+   "briefs": [
+    {
+     "headline": "International force says 500 troops will deploy to Rafah within 60 days",
+     "text": "US Army Maj. Gen. Jasper Jeffers, who commands the International Stabilization Force for Gaza, said the force will start in the Rafah area, which the IDF controls, and will be armed. He said it will eventually \"facilitate demilitarization\" of Hamas but gave no timeline. Troops are expected from Kosovo, Morocco, Albania, Egypt and Jordan.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/"
+    },
+    {
+     "headline": "Security forces dismantle eight West Bank outposts in a crackdown on settler violence",
+     "text": "A joint police, Shin Bet and IDF unit cleared eight unauthorized outposts in the Shiloh Valley and detained eight suspects, according to the IDF, which called the outposts \"focal points of violence\". Honenu, a group that represents the suspects, said 13 activists were arrested. Israeli security data counts about 1,200 settler attacks from January to November, the most in at least five years.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/in-crackdown-on-settler-violence-forces-raid-6-west-bank-outposts-arrest-13/"
+    },
+    {
+     "headline": "Israel can sell government bonds in Europe again",
+     "text": "Germany's financial regulator, BaFin, approved a new prospectus, the legal document that describes a bond and its risks, after Israel's previous approval in Luxembourg expired and sales stopped for about three months. Activists in Ireland and Luxembourg had campaigned to halt the sales over the Gaza war. Israel plans to sell the bonds in Germany, France, Austria and the Netherlands.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/israel-gets-german-regulatory-approval-to-resume-selling-bonds-in-europe/"
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "label": "US news",
+     "headline": "Nvidia's Jensen Huang tells senators that its chips are being smuggled into China",
+     "paragraphs": [
+      "Nvidia CEO Jensen Huang testified for about three hours before the Senate Banking Committee on Thursday, and for the first time said publicly that Nvidia chips are reaching China illegally. \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" he said, blaming a complicated supply chain. Senators from both parties also asked about his relationship with Alice Huang, a woman reported to have ties to Chinese intelligence. Huang called it one of his \"deep personal mistakes\" and said he never gave her sensitive or confidential information.",
+      "Democratic Sen. Elizabeth Warren pressed him on earlier statements that there was no evidence of diversion, and Republican Sen. Bernie Moreno asked why Americans should trust him. The committee authorized a subpoena for Commerce Secretary Howard Lutnick, who has agreed to testify on December 17. President Trump told the New York Times he still stands by Huang."
+     ],
+     "why_it_matters": "US export rules are meant to keep the most advanced AI chips out of China. An admission from the leading maker of AI chips that its products are leaking through gives Congress a stronger case for tougher controls, which Bloomberg reports are now moving forward in defense legislation.",
+     "sources": [
+      {
+       "name": "Good Morning America (ABC News)",
+       "url": "https://www.goodmorningamerica.com/news/live-updates/jensen-huang-testimony-nvidia-138611876"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+      }
+     ]
+    },
+    {
+     "label": "Stock market",
+     "headline": "Bitcoin falls to a two-year low and security stocks jump after the encryption warning",
+     "paragraphs": [
+      "Bitcoin fell from more than 59,000 dollars to about 51,000 on Thursday, a drop of about 14% and its lowest price since 2024, according to CBS News. It later climbed back above 54,000. Shares of crypto companies fell with it: Coinbase lost 9.8% and Strategy, which owns about 4% of all bitcoin, lost 14.7%. At the same time, companies that sell security did well. Palo Alto Networks rose about 14% and Cloudflare about 12%.",
+      "The trigger was the warning from the NSA and eight big tech companies that organizations should move quickly to new encryption (see the AI section). Bitcoin depends on cryptography to prove who owns which coins, so investors worry about the cost and difficulty of upgrading it. Ben Emons of Fed Watch Advisors told CBS that bitcoin is not at immediate risk, but investors may increasingly price in costly upgrades. The wider market was calm: the S&P 500 ended up 0.07% and the Nasdaq up 0.34%."
+     ],
+     "why_it_matters": "It shows how quickly a technical security finding can move money: investors sold the asset whose value rests most directly on cryptography and bought the companies that will be paid to fix it.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-hovers-around-two-year-low-after-ai-quantum-panic"
+      },
+      {
+       "name": "The Motley Fool",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+      }
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "stories": [
+    {
+     "headline": "An AI found a new theoretical attack on post-quantum encryption, and the NSA says to upgrade faster",
+     "standfirst": "Nothing is broken today, but the US government and eight tech giants are telling everyone to finish moving to new encryption as soon as possible.",
+     "what_happened": "On November 30 Anthropic published four research papers on lattice cryptography. It says an unreleased internal version of Claude found the main result: a new quantum algorithm, a recipe for a future quantum computer, aimed at the type of math behind ML-KEM and ML-DSA, the two main US post-quantum encryption standards. Other AI models wrote the proofs in Lean, a program that checks mathematical proofs automatically; the work has not yet been peer reviewed. Anthropic says the result has no practical effect on today's systems, and an outside review group called the attack \"galactic\" in scale at real key sizes. On Wednesday the NSA still told operators of national security systems to speed up their move to post-quantum cryptography, calling AI discoveries \"a significant threat\", while a joint NSA, CISA and White House cyber office statement said there was no \"immediate and widespread threat\". On Thursday Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle said they \"strongly support\" that guidance.",
+     "what_it_means": "Most encryption on the internet today relies on math problems that a large enough quantum computer could solve quickly. So the world is slowly switching to new \"post-quantum\" methods built on a different kind of puzzle, called lattices, that were thought to be hard even for quantum computers. Think of a new lock design that everyone is installing. This week's result is like a locksmith showing a new way to pick that lock that only works with a tool nobody can build and would take longer than existing methods on the real locks. It doesn't open any door today, but it makes experts a little less sure the design will hold for decades, and it was found by an AI.",
+     "why_it_matters": "Two things are new. First, an AI system produced a serious result in a field where humans have worked for decades, which suggests AI will keep finding weak spots faster. Second, the warning to move is urgent because attackers can record encrypted traffic now and decrypt it years later. In practice this means turning on post-quantum options that already exist: TLS 1.3 with hybrid key exchange, which Cloudflare says already protects 73% of human traffic to its network, and designing systems so the algorithm can be swapped later.",
+     "terms": [
+      [
+       "Post-quantum cryptography",
+       "Encryption designed to stay safe even against future quantum computers."
+      ],
+      [
+       "Lattice",
+       "A huge grid of points in many dimensions. Some problems about finding points in it are believed to be very hard, and new encryption is built on that difficulty."
+      ],
+      [
+       "ML-KEM and ML-DSA",
+       "The two lattice-based standards the US chose in 2024: one for agreeing on a secret key, one for digital signatures."
+      ],
+      [
+       "Harvest now, decrypt later",
+       "Recording encrypted data today and storing it until a future tool can unlock it."
+      ],
+      [
+       "Crypto agility",
+       "Building software so its encryption method can be replaced without rebuilding everything."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+      },
+      {
+       "name": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"
+      },
+      {
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-03913-3"
+      }
+     ]
+    },
+    {
+     "headline": "Amazon releases Ergo, its first open-weights model, built for coding agents",
+     "standfirst": "Amazon is giving away a model for agents that write software, to compete with the Chinese open models developers mostly use today.",
+     "what_happened": "Amazon published Ergo on December 1 and calls it \"an agentic reasoning model built for real-world work\". The weights are open, so anyone can download it, run it on their own machines or train it further. Amazon says it scores 74.2% on the DeepSWE coding benchmark, which it calls the best result for a US open model, though China's Kimi K3.1 Pro scores higher (77.9) in Amazon's own chart. Amazon also says Ergo finishes its internal software tasks in 14.3 minutes on average, about half the time of Kimi, at about 1.41 dollars per task. The Neuron reports that on Amazon Bedrock it costs 1 dollar per million input tokens and 3 dollars per million output tokens.",
+     "what_it_means": "An open-weights model is like a recipe that is published, not just a dish you can order. Companies can run it inside their own data centers, keep their data private and adjust it for their needs. Right now most open models developers use come from China: on OpenRouter, a popular service that routes requests to many models, Chinese labs had 73% of the traffic in the latest tracked week, according to CNBC, against 19% for US labs.",
+     "why_it_matters": "Analysts quoted by CNBC say the move is also about selling computing: if developers build on Amazon's free model, they are more likely to run it on Amazon's cloud and chips. For a developer, it is another strong model for agents that you can host yourself, for example a coding assistant that runs on company servers and never sends source code outside.",
+     "terms": [
+      [
+       "Open weights",
+       "The model's trained numbers are published, so anyone can download and run it."
+      ],
+      [
+       "Agent",
+       "An AI that works in a loop: it plans, uses tools such as a terminal, checks the result and continues until the task is done."
+      ],
+      [
+       "Benchmark",
+       "A fixed set of test tasks used to compare models."
+      ],
+      [
+       "Token",
+       "A small piece of text, roughly three quarters of a word, that models read and write."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Amazon",
+       "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+      },
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+      }
+     ]
+    },
+    {
+     "headline": "Qwen4-35B-A3B: a model with 35 billion parameters that uses only about 4 billion per word",
+     "standfirst": "Alibaba's new open model shows the trick that makes big models cheap to run: only wake up the parts you need.",
+     "what_happened": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4 under the Apache 2.0 license, which allows free commercial use. It reads text, images and video and writes text, and it can take in up to one million tokens at once. According to the release post, it is a mixture-of-experts model with about 35 billion main parameters, of which only about 3.8 billion are used for each token: each token goes to 8 of 256 \"expert\" sub-networks plus one shared expert. It is offered in compressed versions, including 4-bit ones made for laptops.",
+     "what_it_means": "Imagine a hospital with 256 specialists. A patient doesn't see all of them; a receptionist sends them to the eight most relevant ones. A mixture-of-experts model works the same way: a small router picks a few experts for each word. The model stores a lot of knowledge (35 billion numbers), but the work per word is like a 4-billion-parameter model, so it runs much faster than a normal model of the same size.",
+     "why_it_matters": "This is the main way models are made cheaper to serve today. Speed when generating text is mostly limited by how many numbers must be read from memory for each word, so reading 4 billion instead of 35 billion is a big saving. The catch is that all 35 billion still have to fit in memory. With a 4-bit version, a developer could run a capable model with long context on a single good laptop or one GPU, for example to search a large codebase locally.",
+     "terms": [
+      [
+       "Parameters",
+       "The numbers inside a model that were learned in training. More parameters usually means more knowledge."
+      ],
+      [
+       "Mixture of experts (MoE)",
+       "A model split into many smaller expert parts, with a router that uses only a few of them for each word."
+      ],
+      [
+       "Active parameters",
+       "The parameters actually used to produce one token, as opposed to all the parameters stored."
+      ],
+      [
+       "Context window",
+       "How much text the model can look at at once."
+      ],
+      [
+       "Quantization",
+       "Storing a model's numbers with fewer bits, for example 4 instead of 16, to save memory and speed it up."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Hugging Face (Qwen team)",
+       "url": "https://huggingface.co/blog/qwen4"
+      },
+      {
+       "name": "Unite AI",
+       "url": "https://www.unite.ai/qwen4-35b-a3b-brings-1m-token-multimodal-ai-to-local-machines/"
+      }
+     ]
+    },
+    {
+     "headline": "Berkeley's FrontierCS 2: can AI agents improve real computer science research?",
+     "standfirst": "The best agent beat the original researchers' code on 28 of 48 tasks, but about a third of the tasks were out of reach for every agent.",
+     "what_happened": "Researchers at UC Berkeley took 48 published papers from 13 fields, including machine learning systems, databases and cryptography, deleted the key part of each paper's code, and gave AI agents five hours to rebuild it and do better. A run passes only if it beats the original authors' code on every measure, on test workloads the agent never saw. Claude Opus 5.5 running in Claude Code passed 28 of 48 (58%); Gemini 4 Carbon and Gemini 4 Argon passed 26 each, and GPT-6 Astra 22. The top three were statistically tied on the overall score. Costs ranged from about 17 to 40 dollars per run for the top models down to about 10 cents for DeepSeek V4.1 Flash, which passed about one task in eight.",
+     "what_it_means": "Most AI tests check whether a model can solve a problem that already has a known answer. This one asks a harder question: can the agent beat what expert researchers published? It is like asking a student not to reproduce a textbook experiment, but to improve on it.",
+     "why_it_matters": "It gives a more realistic measure of whether agents can do research and engineering work, not just homework. The authors also note the limits: a pass doesn't show whether the improvement was large or tiny. Because all tasks and graders are public on GitHub, a team could use them to test its own agent setup before trusting it with real optimization work.",
+     "terms": [
+      [
+       "Reference implementation",
+       "The original authors' code, used here as the bar to beat."
+      ],
+      [
+       "Held-out workload",
+       "Test data kept hidden during the task, so the agent can't tune its answer to it."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Berkeley AI Research blog",
+       "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+      }
+     ]
+    }
+   ]
+  },
+  "nature": {
+   "headline": "Why an eggshell is strong from outside but easy to break from inside",
+   "standfirst": "Tiny bumps on the inside of the shell act like the dotted line on a tear-off coupon, so a chick can break out but a sitting parent doesn't crush the egg.",
+   "paragraphs": [
+    "An egg has two jobs that seem to conflict. It must be strong enough for a parent bird to sit on, yet weak enough for a chick to break from the inside. A team led by Ling Li at the University of Pennsylvania and Mary (Cassie) Stoddard at Princeton University has worked out how the shell does both, in a study published in Nature this week.",
+    "The answer is on the inside surface of the shell. It is covered with tiny cone-shaped bumps, which engineers would normally call defects, because sharp shapes concentrate stress and make cracks start. When something presses on the egg from outside, the inside of the shell is stretched, but the shell holds. When a chick pushes from inside, the stress gathers at these cones, and they act like score lines that help the crack form. Below the shell is a stretchy membrane, which soaks up energy so the whole egg doesn't fail at once, and which tears easily once a chick nicks it.",
+    "The team used emu eggs as their main model, built artificial eggs to test what happens without the cones, bent thin strips of shell from each side, and measured shells from dozens of bird species, from hummingbirds to emus."
+   ],
+   "key_points": [
+    "What they found: the cones on the shell's inner surface make it break far more easily from inside than outside, while the membrane underneath absorbs energy and stops sudden total failure.",
+    "How: tests on emu eggshell strips and artificial eggs, a mathematical model, and measurements across dozens of species, which showed the cone height is about 0.3 of the shell's thickness whatever the egg's size.",
+    "Why it matters: it shows how a small, deliberate weakness can be useful, an idea engineers could use for impact-resistant panels, armor and parts designed to break away safely on demand."
+   ],
+   "terms": [
+    [
+     "Stress concentrator",
+     "A spot, such as a sharp notch, where force gathers and a crack is most likely to begin."
+    ],
+    [
+     "Membrane",
+     "The thin, stretchy skin just inside the eggshell."
+    ]
+   ],
+   "url": "https://www.nature.com/articles/d41586-026-03931-1",
+   "source": "nature.com"
+  },
+  "study": {
+   "track": "Friday track: AI inference",
+   "title": "PagedAttention and vLLM: managing KV-cache memory the way an operating system manages pages",
+   "big_idea": "A model's KV cache grows by a little with every token, and nobody knows in advance how long an answer will be. PagedAttention stores it in small fixed-size blocks that can sit anywhere in GPU memory, tracked by a table, so almost no memory is wasted and the server can fit many more users at once.",
+   "background": [
+    "Recall the KV cache: as a model generates text, it saves two vectors, a key and a value, for every token in every layer, so it doesn't have to recompute the past for each new token. It is big. For a 13-billion-parameter LLaMA model (40 layers, 5,120 numbers per vector, 2 bytes per number) that is 2 x 40 x 5,120 x 2 bytes, about 800 KB per token, so a 2,000-token conversation needs about 1.6 GB. Recall also continuous batching: a server makes the GPU efficient by running many requests together, and the number of requests it can run is limited mainly by how much KV cache fits in GPU memory.",
+    "The problem is the shape of the memory. Older serving systems gave each request one contiguous slab of memory, big enough for the longest answer it might produce, because the attention code expected each sequence's cache in one continuous piece. A short answer leaves most of that slab unused, and gaps between slabs of different sizes can't be reused. The vLLM authors measured that such systems wasted 60 to 80 percent of KV-cache memory.",
+    "Operating systems solved the same problem decades ago with paging. A program sees one continuous range of virtual addresses, but the OS stores it in small fixed-size pages, often 4 KB, that can be anywhere in physical RAM. A page table maps each virtual page to its physical page, and pages are given out only when the program actually touches them."
+   ],
+   "steps": [
+    "At startup, vLLM measures free GPU memory after loading the model weights and splits the rest into a pool of identical physical blocks. Each block holds the keys and values of a fixed number of tokens, 16 by default.",
+    "When a request arrives, it gets a block table: a small list mapping its logical blocks (tokens 0 to 15, 16 to 31, and so on) to physical block numbers. No memory is reserved for tokens that don't exist yet.",
+    "During prefill, the prompt's tokens are processed and their keys and values are written into as many blocks as needed. A 40-token prompt takes 3 blocks, with the last one half full.",
+    "During decode, each new token's key and value go into the free slot of the last block. Only when that block is full does the block manager take a new free block from the pool and add it to the table.",
+    "The PagedAttention kernel computes attention by following the block table, reading each block from wherever it sits in GPU memory, so the cache never has to be contiguous.",
+    "Requests can share blocks. If several answers are sampled from one prompt, they point at the same prompt blocks, and a reference count tracks how many use each block. When one sequence needs to change a shared block, it gets its own copy first (copy-on-write).",
+    "When a request finishes, its blocks go straight back to the pool. If the pool runs out, the scheduler pauses a request and either frees its blocks to recompute later or moves them to CPU memory."
+   ],
+   "example": "Picture a GPU with 20 GB left for KV cache, serving a 13B model at about 800 KB per token. The old way reserves room for 2,048 tokens per request, about 1.6 GB, so only 12 requests fit, even if most answers are 300 tokens long. With 16-token blocks, a request with 300 tokens of prompt plus answer uses 19 blocks, about 240 MB, so dozens of requests fit in the same memory. That is the main reason vLLM reported 2 to 4 times the throughput of earlier systems such as FasterTransformer and Orca at similar latency.",
+   "why_xlio": "XLIO faces the same memory problem with packets: it can't know in advance how many packets each socket will hold, so it carves a large registered memory region into fixed-size buffers and hands them out from a pool, instead of allocating per packet. Later in this track, the KV cache itself travels over the network between machines (NIXL), and paged, fixed-size blocks are what make it practical to send it in chunks with RDMA.",
+   "numbers": [
+    [
+     "KV cache per token, LLaMA-13B in 16-bit",
+     "about 800 KB (2 x 40 layers x 5,120 x 2 bytes)"
+    ],
+    [
+     "KV-cache memory wasted by earlier systems",
+     "60 to 80 percent (vLLM authors' measurement)"
+    ],
+    [
+     "KV-cache memory wasted by vLLM",
+     "under 4 percent"
+    ],
+    [
+     "Default vLLM block size",
+     "16 tokens"
+    ],
+    [
+     "Throughput vs FasterTransformer and Orca",
+     "2 to 4 times higher at similar latency (SOSP 2023 paper)"
+    ],
+    [
+     "Memory saved with shared blocks for parallel sampling and beam search",
+     "up to 55 percent"
+    ]
+   ],
+   "pitfall": "A common belief is that PagedAttention makes the KV cache smaller. It doesn't: every token still needs the same keys and values. What it removes is waste around the cache, the reserved-but-unused space and the gaps between requests. The tradeoff is block size: big blocks waste more space in each request's last block, while tiny blocks make the block table longer and the attention kernel's reads more scattered and slower.",
+   "terms": [
+    [
+     "KV cache",
+     "The saved keys and values of past tokens, so the model doesn't recompute them for every new token."
+    ],
+    [
+     "Fragmentation",
+     "Free memory broken into pieces too small or scattered to be used."
+    ],
+    [
+     "Paging",
+     "Storing memory in small fixed-size pages anywhere in physical memory, with a table that maps them."
+    ],
+    [
+     "Block table",
+     "vLLM's version of a page table: for each request, which physical block holds which group of tokens."
+    ],
+    [
+     "Copy-on-write",
+     "Sharing one copy of data until someone needs to change it, and copying it only at that moment."
+    ],
+    [
+     "Kernel (GPU)",
+     "A function that runs on the GPU, here the code that computes attention."
+    ]
+   ],
+   "question": "With a block size of 16 tokens, what is the most KV-cache memory a single request can waste, and why would making blocks 1 token long not be a good idea?",
+   "answer": "At most 15 token slots: only the last block of a sequence can be partly empty, because every earlier block is full before a new one is taken. With 800 KB per token that is about 12 MB, compared with gigabytes in the old scheme. One-token blocks would remove even that waste, but the block table would get 16 times longer and the attention kernel would jump to a different memory location for every token, which wastes memory bandwidth and makes it slower. 16 is a balance between wasted space and fast, regular memory reads.",
+   "reading": [
+    {
+     "name": "Efficient Memory Management for Large Language Model Serving with PagedAttention (Kwon et al., SOSP 2023)",
+     "url": "https://arxiv.org/abs/2309.06180"
+    },
+    {
+     "name": "vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention (vLLM blog)",
+     "url": "https://vllm.ai/blog/2023-06-20-vllm"
+    }
+   ]
+  }
+ }
+}
