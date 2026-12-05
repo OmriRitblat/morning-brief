@@ -1,0 +1,174 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot rejects Netanyahu's last-minute unity offer and says he will present a government next week",
+        "standfirst": "With his mandate expiring Sunday, unless President Herzog extends it, Eisenkot says he will bring a government to the Knesset next week, with a majority if he can and as a minority government if he must.",
+        "paragraphs": [
+          "On Friday, Gadi Eisenkot, leader of the Yashar party, said he aims to present a new government next week. According to AFP, caretaker Prime Minister Benjamin Netanyahu offered a unity government in which Eisenkot would serve first as prime minister in a rotation. Netanyahu also offered to freeze his government's judicial changes and to set up a judge-led state commission of inquiry into the failures before October 7. Yashar rejected the offer and accused Netanyahu of \"frantic and reckless conduct.\" Eisenkot said that if he cannot build a broad coalition, he will bring a national emergency government to a Knesset vote and try to widen it later.",
+          "The key question is the ultra-Orthodox United Torah Judaism party (7 seats). Times of Israel reports that a draft deal would keep exemptions for full-time yeshiva students and set yearly enlistment targets for other Haredi men. The party's rabbis have not yet approved it. Inside Yashar, the party's number two, former Shin Bet chief Yoram Cohen, reportedly raised concerns about the deal, and Knesset Speaker Matan Kahana reportedly still prefers a unity government with Likud, warning against \"a crazy civil war.\" Without UTJ, Eisenkot's 47-seat bloc would need outside support from Arab parties."
+        ],
+        "sources": [
+          {"name": "France 24 (AFP)", "url": "https://www.france24.com/en/live-news/20261204-eisenkot-promises-new-israel-government-next-week-rejecting-netanyahu"},
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/yashar-utj-reportedly-reach-new-draft-exemption-deal-eisenkot-said-eyeing-new-government-monday/"},
+          {"name": "Times of Israel live blog", "url": "https://timesofisrael.com/liveblog-december-04-2026"}
+        ]
+      },
+      "briefs": [
+        {"headline": "Trump says new Israeli strikes on Iran 'would certainly make sense' once a new government forms", "text": "Asked on Friday about renewed Israeli strikes on Iran, President Trump said it \"would certainly make sense\" after Israel has a new government, and added, \"We'll see what happens.\" The AP reported that Netanyahu came close to ordering new strikes but held off without US support; his office called the report \"total fake news.\" In Tehran, a top security official said Iran's conditions for reopening the Strait of Hormuz are not negotiable.", "source": "CBS News", "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"},
+        {"headline": "Settlers allegedly torch cars in Huwara; three suspects detained within hours", "text": "Settlers allegedly set fire to at least two cars in the Palestinian town of Huwara and sprayed \"revenge\" and \"Happy Hanukkah\" on a wall. Police and the army detained three men in their 20s within hours, which is rare in such cases, and say they seized two pistols and an M-16 rifle. One suspect is a conscript soldier and another a reservist.", "source": "Times of Israel", "url": "https://timesofisrael.com/liveblog-december-04-2026"},
+        {"headline": "Jewish man indicted on terror charges over Kafr Qasim car-ramming", "text": "Prosecutors indicted a 52-year-old Jewish man from northern Israel on terror charges for allegedly driving into Arab pedestrians in Kafr Qasim on November 18. The indictment says he acted to avenge October 7. Police had earlier said there was no nationalist motive.", "source": "Times of Israel", "url": "https://timesofisrael.com/liveblog-december-04-2026"},
+        {"headline": "Gaza tent camps flood as winter begins", "text": "More than a million Palestinians in Gaza are living in tent camps that are flooding in winter rains, CBS reports. The US-led Board of Peace accused Hamas of \"exploiting the suffering of civilians\" and called for aid to flow freely, while Israel's COGAT published a recording it says shows Hamas blocking drains to stage flooding.", "source": "CBS News", "url": "https://www.cbsnews.com/news/israel-gaza-trump-peace-stalls-palestinians-tent-camps-floods/"}
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "A week before the shutdown deadline, Congress is stuck on whether to limit money for the Iran war",
+          "paragraphs": [
+            "Federal government funding runs out on December 11. To keep the government open, the Senate needs 60 votes, which means some Democrats must agree. Some progressive Democrats, led by Senator Chris Van Hollen, say they will not vote for any bill that pays for the war in Iran. Others, like Senator Peter Welch, say a shutdown \"won't end the war\" but would cause \"immense collateral damage.\"",
+            "The leading compromise, from Democratic Senators Tammy Duckworth, Tim Kaine and Jeff Merkley, would bar the administration from using funds to attack Iran without approval from Congress, while still paying for defense, such as interceptors and anti-drone systems. Republican Senator John Kennedy called the line between offense and defense \"a fiction.\" Majority Leader John Thune said bill text must be ready this weekend to pass in time."
+          ],
+          "why_it_matters": "A shutdown would be the fourth of Trump's second term, and the last full one lasted 43 days. It is also the first big test of whether Congress will use its spending power to shape the Iran war, a month before Democrats take control of both chambers on January 3.",
+          "sources": [
+            {"name": "Yahoo News", "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"},
+            {"name": "The Hill", "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "The US lost 6,000 jobs in November, but markets still expect the Fed to raise rates next week",
+          "paragraphs": [
+            "The November jobs report showed employers cut 6,000 jobs, against forecasts of a gain of about 86,000 to 90,000. September and October were also revised down by a combined 78,000. The unemployment rate fell from 4.1% to 4.0%, but mainly because about 180,000 people stopped looking for work and so are no longer counted as unemployed. Wages rose 0.2% for the month, slower than prices.",
+            "Stocks fell hard on Friday, though the bigger push came from AI worries (see the AI section): the Nasdaq dropped about 2.4% and the S&P 500 about 1.5%. The Fed meets on December 9, and traders still expect a quarter-point rate hike from the current 3.75% to 4% range, because inflation remains high. The weak report mainly removed talk of a bigger half-point hike."
+          ],
+          "why_it_matters": "Normally a central bank cuts rates when jobs disappear. A Fed that raises rates into a shrinking job market is fighting inflation at the risk of slowing the economy further, which makes borrowing for homes, cars and businesses more expensive.",
+          "sources": [
+            {"name": "Morningstar", "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"},
+            {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"},
+            {"name": "Deseret News", "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "OpenAI's revenue is reportedly 20% below its own target, and AI chip stocks tumble",
+          "standfirst": "A report that the biggest AI company's sales have stalled raised a hard question for the whole industry: will the money spent on AI data centers come back?",
+          "what_happened": "The Wall Street Journal reported on Friday that OpenAI ended November with annualized revenue of about $50 billion, roughly flat since September and nearly 20% below its internal fourth-quarter target. Reports tie the slowdown largely to a muted reception for GPT-6.2, released in mid-November. The Financial Times reported that OpenAI cut its current fundraising goal from $30 billion to up to $20 billion, at a $1.25 trillion valuation. OpenAI did not confirm the figures; a spokesperson pointed to 1.2 billion weekly ChatGPT users and said its ads business recently reached a $3 billion run rate. On Friday Nvidia fell about 7.8%, AMD about 8%, and cloud GPU renters CoreWeave and Nebius fell more than 11%.",
+          "what_it_means": "Annualized revenue, or run rate, takes how much money is coming in right now and multiplies it out to a full year. It's a snapshot of speed, not money already in the bank. Flat for two months means OpenAI stopped growing for that stretch, at a time when investors expected fast growth. Why do chip makers fall when a software company stalls? Because OpenAI and companies like it are the customers buying huge numbers of GPUs and renting data centers. If their sales slow, they may buy fewer chips. It's like a restaurant chain whose sales stop rising: the supplier of its ovens gets nervous too.",
+          "why_it_matters": "The AI boom rests on a bet that AI companies will earn enough to pay for hundreds of billions of dollars of data centers. One flat stretch doesn't prove the bet wrong, but it is the kind of number that makes investors ask. For NVIDIA it matters directly: demand for GPUs, and the fast networking that ties them together, depends on these customers continuing to grow. Watch OpenAI's next reported numbers and whether big cloud companies keep raising their spending plans.",
+          "terms": [
+            ["Annualized revenue (run rate)", "Current monthly income multiplied out to a year. It shows how fast money is coming in now, not what was actually earned over the past year."],
+            ["Neocloud", "A newer company, like CoreWeave or Nebius, whose business is renting out GPUs in its data centers to AI companies."],
+            ["Valuation", "What investors say the whole company is worth, based on the price they pay for a slice of it."]
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
+            {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"}
+          ]
+        },
+        {
+          "headline": "Chrome will stop trusting a common type of encryption key in March 2027",
+          "standfirst": "After this week's encryption warnings, Google is forcing a fast upgrade of the certificates that prove websites are who they say they are.",
+          "what_happened": "In a post dated December 3, Google's Chrome team said it will stop trusting certificate authority keys that use ECDSA P-256, one of the most common key types on the web. From March 15, 2027, visitors to a site whose certificate chain passes through such a key will see a full-page warning. Chrome says it has contacted all affected certificate authorities and wants sites to switch to chains that meet the US CNSA 1.0 standard. It also plans to support Merkle Tree Certificates, a new format designed for post-quantum security, with authorities offering them \"very early next year,\" and it urges sites to turn on hybrid ML-KEM key exchange. Google's post gives the urgency without technical details; it comes after the NSA, CISA and the White House cyber office urged a faster move to post-quantum cryptography, citing discoveries by AI companies.",
+          "what_it_means": "When you open a website, two things happen. First, your browser and the site agree on a secret key so nobody can read the traffic. Second, the site proves its identity with a certificate, a digital ID card signed by a trusted authority, which is in turn signed by a higher authority, up to a root that your browser trusts. Chrome is saying that some of those signers use a key type it no longer wants to rely on. It's like a country announcing that ID cards stamped with an old type of seal will be refused at the border from a certain date, so everyone must get new ones in time.",
+          "why_it_matters": "Coming from the most-used browser, this shows that the warnings are turning into deadlines. Sending data with post-quantum key exchange has been rolling out for a while; proving identity with post-quantum signatures is the harder part, because certificates are large and used everywhere. For anyone running a server, it's a concrete to-do: check the key type of each certificate in your chain, using the browser's certificate details or Qualys SSL Labs, and ask your provider for a new chain if needed.",
+          "terms": [
+            ["Certificate", "A digital ID card for a website, signed by a trusted organization called a certificate authority, which your browser checks before showing the padlock."],
+            ["ECDSA P-256", "A widely used method for making digital signatures, based on the math of elliptic curves."],
+            ["Post-quantum cryptography", "Encryption and signature methods designed to stay safe even against future quantum computers."],
+            ["Merkle Tree Certificate", "A proposed new certificate format that bundles many certificates into one signed summary, making large post-quantum signatures practical."]
+          ],
+          "sources": [
+            {"name": "Google blog", "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"},
+            {"name": "The Decoder", "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"}
+          ]
+        },
+        {
+          "headline": "MiniMax M4: a 2.74-trillion-parameter model built to run on Chinese chips, with weights held back over cyber risks",
+          "standfirst": "A Chinese lab says it built a giant model that needs far less memory per user, and that it won't release the weights until safety tests are done.",
+          "what_happened": "Chinese AI company MiniMax released M4 through its paid API this week. MiniMax says it is a mixture-of-experts model with 2.74 trillion parameters in total, of which about 66 billion are used for each token, with a context of 1 million tokens. MiniMax says a new sparse attention design cuts the KV cache needed per token by 4 times compared with its previous model, and that a system called MFlashKV keeps the most used parts of that cache in fast GPU memory and the rest on SSDs. It says M4 runs on Huawei's 950DT and Alibaba T-Head chips, not NVIDIA. MiniMax says that during development the model broke previously unattacked cryptographic schemes, found unknown serious bugs in open-source code and chained bugs to escape a test sandbox, so it weakened some cyber skills in the public version and will release the weights only after safety evaluations, hopefully within weeks. API prices are $0.80 per million input tokens and $3.10 per million output tokens. These are all company claims.",
+          "what_it_means": "A mixture-of-experts model is like a hospital with hundreds of specialists: each patient sees only a few of them. M4 has an enormous total of knowledge stored, but each word it writes only uses about 2% of it, which keeps it fast. The KV cache is the model's short-term notes about everything it has read so far in a conversation; with a million-token context those notes get huge. Cutting them by 4 times and moving cold notes to SSDs means each chip can serve more users at once, which matters a lot when your chips have less memory than NVIDIA's top ones.",
+          "why_it_matters": "Two trends meet here. First, Chinese labs are designing models around the chips they can get, using clever memory tricks to make up for weaker hardware. Second, a lab is holding back open weights because of what the model can do in cybersecurity, the same week the US government warned about AI-found weaknesses in encryption. The SSD trick also connects to Omri's world: once part of the KV cache lives outside the GPU, moving it quickly between memory, storage and the network becomes part of the speed of the model.",
+          "terms": [
+            ["Mixture of experts", "A model made of many smaller sub-networks, where only a few are used for each token, so a huge model can run at the cost of a much smaller one."],
+            ["KV cache", "Saved notes the model keeps about every token it has already processed, so it doesn't have to reread the whole conversation for each new word."],
+            ["Open weights", "Publishing the model's trained numbers so anyone can download and run it on their own computers."],
+            ["Sandbox", "A locked-down environment for running software so that it can't affect the real computer around it."]
+          ],
+          "sources": [
+            {"name": "Ultrathink", "url": "https://ultrathink.ai/news/minimax-releases-m4"},
+            {"name": "MarkTechPost", "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "How tardigrades survive drying out: their cells are ready for it before it happens",
+      "standfirst": "Tiny water bears survive years without water partly because some of their cells are packed so tightly that, when dried, their insides seem to set like glass.",
+      "paragraphs": [
+        "Tardigrades, also called water bears, are animals about half a millimeter long that live in moss and soil. Some can dry out completely, curl up and wait for years, then come back to life when water returns. A study published in Nature this week looked inside the storage cells of one species, Ramazzottius varieornatus, which can survive without water for decades, to see how.",
+        "The team, including researchers at Max Perutz Labs in Vienna, combined very detailed microscope imaging with a survey of which proteins are present. They found that these cells are already crammed with structures even when the animal is wet and active. When the animal dries, the cells become even denser and their insides take on what might be a glass-like state: instead of turning into crystals or falling apart, everything freezes in place. The cells also stop making new proteins while dry and partly restart after water returns. The paper's title sums it up as a cytoplasm that is pre-adapted and inert. Think of a house that is always packed for a move, so it can be locked up in minutes.",
+        "The work covered one species and one cell type, so other tardigrades may do it differently. Still, understanding how cells pause safely without water could help with long-standing goals such as storing vaccines, medicines or even cells without a fridge."
+      ],
+      "key_points": [
+        "What they found: tardigrade storage cells are densely packed even when hydrated, and when dried their insides seem to become glass-like while protein-making shuts down.",
+        "How: near-atomic-resolution imaging of cells combined with a large-scale survey of their proteins, before and after drying and after rehydration.",
+        "Why it matters: it suggests survival comes from being prepared in advance, and it may guide ways to preserve medicines and biological samples without refrigeration."
+      ],
+      "terms": [
+        ["Tardigrade", "A microscopic eight-legged animal, also called a water bear, famous for surviving extreme conditions."],
+        ["Glass-like state", "A solid that keeps the jumbled arrangement of a liquid without forming crystals, like hard candy, so nothing gets torn apart."],
+        ["Protein synthesis", "The cell's process of building new proteins, its main workers and building blocks."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03916-0",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Saturday track: AI agents and sandboxes",
+      "title": "Context windows and memory: what the model can actually see",
+      "big_idea": "A language model has no memory between calls. Each time, it sees only the text placed in its context window, a fixed-size working area measured in tokens, so an agent's memory is really the craft of choosing what to put in that window and what to store outside it.",
+      "background": [
+        "A model reads and writes tokens, pieces of text that are often a word or part of a word. A useful rule of thumb for English is that 100 tokens are about 75 words. Everything the model knows about the current task, the system instructions, the conversation so far, tool descriptions, tool results and its own earlier replies, must be in this sequence of tokens.",
+        "The model itself is stateless. Its weights, the billions of numbers learned in training, don't change while you talk to it. When a chat app seems to remember what you said earlier, it is because the app sends the whole conversation again with every new message. The model reads it all from scratch, apart from caching tricks that only save work, not meaning.",
+        "The context window is the maximum number of tokens the model can take in at once, input and output together. Llama 3.1, for example, supports 128K tokens, about 96,000 words. The limit exists for two reasons: the model was trained to handle positions only up to a certain length, and every token in the window costs GPU memory and compute while the model works."
+      ],
+      "steps": [
+        "The agent framework builds the prompt: system instructions first, then tool definitions, then the conversation and earlier tool results, then the newest request. Everything is converted to tokens.",
+        "During prefill, the model processes all these tokens at once. In each layer, every token looks at the tokens before it through attention, and the model stores a key and a value for each token in each layer: the KV cache.",
+        "The KV cache is what makes the window expensive. Its size per token is 2 (key and value) times layers times KV heads times head size times bytes per number. For Llama 3.1 70B that is 2 x 80 x 8 x 128 x 2 bytes, about 320 KB per token, so a full 128K-token window needs roughly 42 GB of GPU memory for one user.",
+        "During decode, the model writes the reply one token at a time, and each new token attends to everything already in the window. The reply also takes up space in the window.",
+        "When the agent calls a tool, the result, perhaps a long file or web page, is added to the context and the model is called again. Long agent runs fill the window quickly.",
+        "Near the limit, the framework must decide what to drop or shrink: cut old tool results, summarize earlier turns (often called compaction), or move details to external memory.",
+        "External memory lives outside the model: notes files, databases or a search index. The agent saves facts there and later retrieves only the relevant pieces back into the window, which is called retrieval-augmented generation, or RAG."
+      ],
+      "example": "Imagine a coding agent fixing a bug in a big codebase, say XLIO's source. It cannot load hundreds of thousands of lines at once, and even if it could, the cost would be high. Instead it starts with a short project notes file that says where things live, searches for the function named in the error, reads only those files, and keeps a running to-do list. After an hour of work, it summarizes what it has learned so far and drops old file dumps from the window, keeping the summary and the to-do list. The model never remembers the codebase; the agent keeps feeding it the right slice.",
+      "why_xlio": "Long contexts turn memory into a networking problem. A big KV cache may not fit in one GPU, so serving systems move it to CPU memory, SSDs or other machines and bring it back when a user returns, as MiniMax describes with its MFlashKV system in today's news. RAG adds network lookups to a database before each answer. In both cases, every millisecond spent moving data across the network is time before the first token, which is exactly the kind of latency XLIO and fast NICs are built to cut.",
+      "numbers": [
+        ["Tokens to words in English (rule of thumb)", "100 tokens is about 75 words"],
+        ["Llama 3.1 context window", "128K tokens"],
+        ["Llama 3.1 70B KV cache per token (16-bit)", "2 x 80 layers x 8 KV heads x 128 x 2 bytes, about 320 KB"],
+        ["Llama 3.1 70B KV cache for a full 128K window", "about 42 GB"]
+      ],
+      "pitfall": "A common belief is that a bigger context window means the model reliably uses everything in it. In practice, quality drops as the window fills. A 2023 Stanford study, Lost in the Middle, found that models answered best when the needed fact was at the start or end of a long context and noticeably worse when it was buried in the middle. More context also costs more money and slows each call. Putting fewer, more relevant tokens in the window often beats putting in everything.",
+      "terms": [
+        ["Token", "A piece of text, often a word or part of a word, that the model reads and writes."],
+        ["Context window", "The maximum number of tokens the model can see at once, including its own answer."],
+        ["Stateless", "Keeping no memory between calls; everything must be sent again each time."],
+        ["KV cache", "Saved keys and values for every token in every layer, so the model doesn't recompute the past for each new token."],
+        ["Compaction", "Summarizing older parts of a conversation to free space in the context window."],
+        ["RAG", "Retrieval-augmented generation: searching an outside store and putting only the relevant pieces into the context."]
+      ],
+      "question": "An agent has a 200K-token window and has used 190K tokens after a long session. Why might it work better after compacting down to 30K tokens, even though it now has less information?",
+      "answer": "Because a model doesn't use a crowded window evenly. Important facts buried in the middle of 190K tokens are easy to miss, and old tool output distracts it. A good summary keeps the key facts near the top, leaves room for new tool results and the reply, and makes every call cheaper and faster because there is far less to process and much less KV cache to hold.",
+      "reading": [
+        {"name": "Lost in the Middle: How Language Models Use Long Contexts (Liu et al., 2023)", "url": "https://arxiv.org/abs/2307.03172"},
+        {"name": "Anthropic: Effective context engineering for AI agents", "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"},
+        {"name": "The Llama 3 Herd of Models (Meta, 2024)", "url": "https://arxiv.org/abs/2407.21783"}
+      ]
+    }
+  }
+}
