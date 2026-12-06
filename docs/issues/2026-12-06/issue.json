@@ -1,0 +1,308 @@
+{
+ "sections": {
+  "israel": {
+   "lead": {
+    "headline": "Eisenkot's deadline to form a government runs out tonight",
+    "standfirst": "Israel could learn today whether Gadi Eisenkot has a coalition, a minority government, or needs more time, after six of Naftali Bennett's lawmakers moved to Eisenkot's party.",
+    "paragraphs": [
+     "Yashar leader Gadi Eisenkot has until 11:59 pm tonight to tell President Isaac Herzog he has formed a government. Israeli media report he plans to do so without seeking the 14-day extension the law allows. On Saturday all six lawmakers of Naftali Bennett's B'Yachad list joined Yashar, after Bennett said he would not back a minority government relying on the Arab-led Joint List. That brings Yashar to 27 seats, level with Netanyahu's Likud. By the Jerusalem Post's count, Eisenkot's four-party bloc holds 48 of the Knesset's 120 seats, short of the 61 needed for a majority.",
+     "Rabbis of the ultra-Orthodox United Torah Judaism party (7 seats) met Saturday night on a draft-exemption outline negotiated with Eisenkot, according to Ynet and Al Jazeera; no decision was reported. Eisenkot says that if he can't build a broad majority he will bring a minority 'national emergency government' to a vote that could pass on abstentions. Bennett called such a government something that 'endangers the existence of the state.' Netanyahu, who had offered a rotation with Eisenkot going first, has pledged to keep his far-right and Haredi partners in any unity government. A Knesset confidence vote would follow within a week."
+    ],
+    "sources": [
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/all-six-members-of-bennetts-byachad-to-join-yashar-bringing-it-even-with-likud/"
+     },
+     {
+      "name": "Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+     }
+    ]
+   },
+   "briefs": [
+    {
+     "headline": "Bennett: I wanted Netanyahu out, but not this way",
+     "text": "In his first comments since his party split, Bennett wrote that he never wanted Netanyahu to stay prime minister 'for even a moment' and had pushed for a unity government led first by Eisenkot. He called his solo meeting with Netanyahu 'a severe tactical error' and said he will stay in the Knesset as a lone lawmaker.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/bennett-says-he-wants-netanyahu-out-as-pm-but-minority-government-endangers-israel/"
+    },
+    {
+     "headline": "Syria's president offers a security deal to Israel's next government",
+     "text": "Ahmed al-Sharaa told the Doha Forum that Syria would sign a security agreement if the next Israeli government takes 'a sound path', but insisted Israel withdraw from areas it entered after Assad's fall. A day earlier the IDF said it killed six armed gunmen who entered the Golan buffer zone to prepare an attack.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/syrias-sharaa-urges-next-israeli-govt-to-correct-mistakes-of-outgoing-coalition/"
+    },
+    {
+     "headline": "US F-16 goes down near the Strait of Hormuz",
+     "text": "A US F-16 crashed on Friday and its pilot was rescued off Oman, US Central Command said, adding that the cause is under investigation. The Washington Post reported the Pentagon suspects an Iranian missile; Iran's military command claimed it was friendly fire.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/us-f-16-crashes-near-strait-of-hormuz-pentagon-said-to-suspect-iran-downed-it-with-missile/"
+    },
+    {
+     "headline": "Tel Aviv clears the Dizengoff Square October 7 memorial",
+     "text": "The municipality removed the makeshift memorial that stood for about three years, citing stormy weather; some bereaved families disputed that reason. The city says a committee is planning a permanent memorial at Hostages Square.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/dizengoff-squares-makeshift-oct-7-memorial-cleared-angering-bereaved-families/"
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "label": "US news",
+     "headline": "Five days to avoid a government shutdown, and the Iran war is the sticking point",
+     "paragraphs": [
+      "US government funding runs out at the end of Friday, December 11. If Congress doesn't pass a new bill, a shutdown starts December 12. None of the twelve yearly spending bills is law yet, so lawmakers are working on another short-term extension. The White House wants it to run to March 31 and to include money for Golden Dome missile defense and Navy submarines.",
+      "Senate Democrats want any deal to block money for offensive operations against Iran unless Congress authorizes them; House Republicans have resisted. Senate Majority Leader John Thune said bill text needed to come out this weekend to avoid a shutdown. A new, Democratic-controlled House takes over on January 4."
+     ],
+     "why_it_matters": "A holiday shutdown would delay federal paychecks, contractor payments and economic data, and the fight is the first real test of whether Congress will use its budget power to limit the Iran war.",
+     "sources": [
+      {
+       "name": "IBTimes via NewsLantern",
+       "url": "https://newslantern.com/news/26647/2026-12-04/congress-has-one-week-left-to-avert-a-fourth-government-shutdown-with"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr"
+      }
+     ]
+    },
+    {
+     "label": "Stock market",
+     "headline": "A shrinking jobs report and an OpenAI revenue miss hit stocks before a likely Fed hike",
+     "paragraphs": [
+      "On Friday the Labor Department said the US lost 6,000 jobs in November, against forecasts of a gain of about 86,000, and earlier months were revised down by 78,000. On the same day the Wall Street Journal reported OpenAI ended November at about 50 billion dollars of yearly revenue, roughly 20 percent below its internal target, partly because of a slow start for its newest model. Nvidia fell about 8 percent and Oracle about 9.5 percent.",
+      "The two stories collide at the Federal Reserve, which meets Wednesday. Inflation has been above the Fed's 2 percent goal for about five and a half years, so markets still expect a quarter-point rate rise, even though a weak job market usually argues for a cut. OpenAI's spokesperson said its enterprise revenue run rate doubled last quarter."
+     ],
+     "why_it_matters": "Much of the market's gains rest on the bet that AI spending will pay off; a sign that the leading AI company is selling less than planned, plus higher borrowing costs, tests that bet directly.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+      },
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/04/2026/openai-revenue-concerns-drive-market-selloff"
+      }
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "stories": [
+    {
+     "headline": "OpenAI says its AI disproved a famous geometry conjecture in four dimensions",
+     "standfirst": "A big claim, a 177-page paper, and no independent check yet.",
+     "what_happened": "On December 4 OpenAI posted six manuscripts to its public math repository, led by a 177-page paper credited only to 'OpenAI', that opens: 'We disprove the smooth four-dimensional Poincaré conjecture.' It reaches the result two separate ways, one from knot theory and one from mathematical physics, and claims there are infinitely many 'exotic' four-dimensional spheres. A Lean file formalizes only the headline statement, and the pull request says the Lean checker was not run. No named outside mathematician had confirmed the work at publication. In October OpenAI withdrew three math papers within a day after finding an error.",
+     "what_it_means": "Picture a sphere, but in four dimensions. Mathematicians already know that any 4D shape that can be stretched, without tearing, into a sphere counts as a sphere in the loose sense. The open question was a stricter one: can it also be smoothed into the standard sphere without creating kinks? The claim is that some shapes pass the loose test but fail the smooth one. That is an 'exotic sphere'. Every other dimension was settled decades ago; four was the last open case.",
+     "why_it_matters": "If it holds up, an AI system will have settled one of the best-known open problems in geometry, which would show these models can do original, deep mathematics rather than just homework. Lean matters here because it lets a computer check every step of a proof mechanically, so mathematicians don't have to trust the AI. The practical lesson for engineers is the same as with any AI output: ask for something machine-checkable.",
+     "terms": [
+      [
+       "Conjecture",
+       "A statement mathematicians believe may be true but haven't proved."
+      ],
+      [
+       "Lean",
+       "Software where a proof is written as code and the computer checks that every step follows."
+      ],
+      [
+       "Exotic sphere",
+       "A shape that is a sphere if you allow stretching, but can't be smoothly reshaped into the ordinary sphere."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Nature",
+       "url": "https://www.nature.com/articles/d41586-026-03994-0"
+      },
+      {
+       "name": "OfficeChai",
+       "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/"
+      }
+     ]
+    },
+    {
+     "headline": "MiniMax M4: a frontier-scale model built to run on Chinese chips",
+     "standfirst": "A Chinese lab shows how to serve a huge model when you can't buy NVIDIA's best hardware.",
+     "what_happened": "Shanghai-based MiniMax released M4, a model with 2.74 trillion parameters of which 66 billion are used for each token, a 1-million-token context and support for images. It runs on Huawei's 950DT and T-Head's Zhenwu chips. MiniMax claims that at 100 tokens per second per user, M4 on the 950DT delivers three times the throughput of another model on NVIDIA's GB300, despite the 950DT having half the high-bandwidth memory and 13 percent of the compute. It says a new attention design and a system called MFlashKV, which keeps most of the KV cache on SSDs, cut cache size per token by four times. API price: 0.80 dollars per million input tokens. Weights are promised 'within the next few weeks'.",
+     "what_it_means": "A model is a giant set of numbers. 'Mixture of experts' means only a small part of those numbers is used for each word, like a hospital where each patient sees one specialist rather than every doctor. The KV cache is the model's short-term notes about everything it has read so far; with a million-token context those notes get huge. MiniMax's trick is to keep most notes on cheap fast disks and fetch them when needed, so it can work with less of the expensive memory that Chinese chips lack.",
+     "why_it_matters": "It's a direct example of the inference topics in the Friday study track: memory, not raw compute, is often the limit, and moving the KV cache to other storage tiers is a real engineering answer. It also shows export controls pushing Chinese labs toward clever software rather than stopping them. These throughput numbers are MiniMax's own claims and haven't been independently tested.",
+     "terms": [
+      [
+       "Parameters",
+       "The learned numbers inside a model; more usually means more capable but more costly to run."
+      ],
+      [
+       "Mixture of experts",
+       "A model design where only some parts of the network are used for each token, saving compute."
+      ],
+      [
+       "KV cache",
+       "Stored intermediate results for every token already read, so the model doesn't recompute them."
+      ],
+      [
+       "Throughput",
+       "How much total work a system does per second, across all users."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "MiniMax",
+       "url": "https://minimax.io/blog/m4"
+      },
+      {
+       "name": "VentureBeat",
+       "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"
+      }
+     ]
+    },
+    {
+     "headline": "NVIDIA previews Nemotron 4 Super, an open model for long-running agents",
+     "standfirst": "NVIDIA wants companies to run their own AI, on their own NVIDIA hardware.",
+     "what_happened": "At its GTC Washington event this week, NVIDIA previewed Nemotron 4 Super, an open-weight model it says generates tokens up to five times faster with 'frontier accuracy for agentic tasks'. It is due in early 2027; NVIDIA hasn't published its size, license or benchmark scores. Ultra and Lightning versions will follow. NVIDIA also announced Nemotron 3.5 Decision, a smaller 8-billion-parameter model planned for mid-December, plus models for medicine, finance, robotics and vehicles.",
+     "what_it_means": "An 'agent' is AI that works on a task for a long time, using tools and taking many steps, like writing and testing code for an hour. That means producing many tokens, so speed per token decides cost and waiting time. 'Open weights' means companies can download the model and run it on their own servers instead of renting someone else's AI over the internet.",
+     "why_it_matters": "NVIDIA sells the hardware; free, fast open models give every company a reason to buy GPUs and run AI in-house. Tom's Hardware links the push to export limits and falling GPU rental prices. The 'five times faster' figure is NVIDIA's claim with no named baseline yet, so it's worth waiting for real benchmarks.",
+     "terms": [
+      [
+       "Agent",
+       "An AI system that plans and carries out multi-step tasks, using tools along the way."
+      ],
+      [
+       "Open weights",
+       "The model's trained numbers are published, so anyone can run it on their own computers."
+      ],
+      [
+       "Token",
+       "A small chunk of text, roughly three quarters of a word, that a model reads or writes."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls"
+      },
+      {
+       "name": "NVIDIA Newsroom",
+       "url": "https://nvidianews.nvidia.com/news/latest"
+      }
+     ]
+    }
+   ]
+  },
+  "nature": {
+   "headline": "Why an eggshell survives a sitting parent but gives way to a chick",
+   "standfirst": "The shell and a stretchy inner skin work as a team, and tiny gaps make it easier to break from the inside.",
+   "paragraphs": [
+    "An egg has to do two opposite jobs: be strong enough that a parent bird can sit on it for weeks, yet weak enough that a small chick can break out. A team led by Mary Caswell Stoddard at Princeton and Ling Li at the University of Pennsylvania, publishing in Nature, tested softball-sized emu eggs to find out how.",
+    "The answer is a partnership. Under the hard shell sits a stretchy membrane. When force comes from outside, the hard part may crack, but the membrane stretches and soaks up the energy, like a car windscreen whose plastic layer holds the glass together. On the inside, the shell is attached to the membrane by tiny cone-shaped pillars. The gaps between these cones act like a perforated line on paper: when a chick pushes outward, cracks run easily along them."
+   ],
+   "key_points": [
+    "Eggshells resist outside pressure but break more easily from the inside, because the hard shell and the soft membrane work together.",
+    "Researchers ran mechanical experiments on emu eggs and traced how cracks travel through the shell and membrane.",
+    "It explains a basic survival puzzle for birds, and could inspire materials that resist damage in use but come apart on purpose, though the study didn't test any."
+   ],
+   "terms": [
+    [
+     "Membrane",
+     "A thin, flexible sheet; here, the rubbery skin just inside the shell."
+    ],
+    [
+     "Mammillary cones",
+     "Tiny pillars on the inside of the shell that anchor it to the membrane."
+    ]
+   ],
+   "url": "https://www.nature.com/articles/d41586-026-03931-1",
+   "source": "nature.com"
+  },
+  "study": {
+   "track": "Sunday track: XLIO and kernel bypass",
+   "title": "Kernel bypass: the idea, what you gain and what you give up",
+   "big_idea": "Kernel bypass lets an application talk to the network card directly, without asking the operating system to handle every packet, so it skips system calls, copies and interrupts. You gain speed and predictability, and you give up some of the safety, sharing and convenience the kernel provides.",
+   "background": [
+    "The kernel is the core of the operating system. It owns the hardware and keeps programs from stepping on each other. Normally a program can't touch the network card; it asks the kernel by making a system call such as send() or recv(). A system call switches the CPU from user mode (where apps run, with limited rights) to kernel mode (full rights) and back. That switch alone costs on the order of a hundred nanoseconds or more, before any real work.",
+    "Inside the kernel, data is copied between the app's buffer and kernel buffers, the packet passes through the full TCP/IP code, and on receive the card raises an interrupt to wake the kernel. As the last two lessons showed, the card itself already works with rings of descriptors and DMA, writing packets straight into memory. The kernel is the middleman between that memory and your app.",
+    "The time budget is tight. At 100 gigabits per second, a minimum-size Ethernet frame (64 bytes plus 20 bytes of preamble and gap on the wire) arrives every 6.7 nanoseconds, about 149 million packets per second. A single system call takes longer than many packet arrivals."
+   ],
+   "steps": [
+    "Setup, with the kernel's help: the app (or a library such as XLIO) opens the card through the driver and asks the kernel once to map the card's queues and a doorbell register into the app's address space.",
+    "The app registers its packet buffers so the card may DMA into and out of them directly, without the kernel copying anything.",
+    "To send, the app writes a descriptor into the send queue in its own memory, pointing to the data, then writes to the doorbell to tell the card there's new work. No system call.",
+    "The card reads the descriptor and the data by DMA and transmits the packet on the wire.",
+    "To receive, the card DMAs incoming packets into buffers the app posted earlier and writes a completion entry into a completion queue.",
+    "The app polls the completion queue in a loop, finds the entry and processes the packet right away, without waiting for an interrupt or a wake-up from the kernel.",
+    "Because the kernel is no longer running TCP/IP for these packets, the app-side library must do that work itself: build headers, track sequence numbers, retransmit lost data."
+   ],
+   "example": "A trading firm runs a market-data app on a ConnectX card. Through the kernel, each incoming price update means an interrupt, a trip through the kernel's network stack, a copy and a system call to hand it to the app. With XLIO loaded, a dedicated core spins polling the card's completion queue, sees the packet within moments of the DMA landing in memory, and hands it to the app's normal recv() call in user space. Latency drops and, just as important, it becomes far more consistent because there are no wake-ups or scheduler delays in the path.",
+   "why_xlio": "XLIO is a kernel-bypass library: it keeps the familiar socket API but services sockets in user space, posting to ConnectX send queues and polling completion queues itself, with its own user-space TCP/IP stack. Understanding the tradeoffs explains XLIO's design choices, such as polling settings, dedicated cores and fallback to the kernel for traffic it doesn't accelerate.",
+   "numbers": [
+    [
+     "Minimum Ethernet frame interval at 100 Gb/s",
+     "about 6.7 ns (84 bytes on the wire)"
+    ],
+    [
+     "Minimum-size packet rate at 100 Gb/s",
+     "about 149 million per second"
+    ],
+    [
+     "Same at 10 Gb/s",
+     "about 67 ns per packet, 14.9 million per second"
+    ],
+    [
+     "CPU cost of busy-polling",
+     "one core at 100 percent, even when idle"
+    ]
+   ],
+   "pitfall": "Misconception: kernel bypass means the kernel isn't involved at all. In fact the kernel still sets everything up: it loads the driver, maps the queues, pins and registers memory, and enforces which process may use which queue. Bypass removes the kernel from the per-packet fast path, not from the system. The tradeoff is real too: you give up kernel tools like tcpdump, iptables and normal ss output for that traffic, you burn CPU on polling, and the library must reimplement and keep correct a full protocol stack.",
+   "terms": [
+    [
+     "Kernel",
+     "The core of the operating system that controls the hardware and isolates programs from each other."
+    ],
+    [
+     "System call",
+     "A request from a program to the kernel, which requires switching the CPU into a privileged mode and back."
+    ],
+    [
+     "DMA",
+     "Direct memory access: the card reads and writes memory on its own, without the CPU copying bytes."
+    ],
+    [
+     "Doorbell",
+     "A special register on the card that the app writes to say 'new work is waiting'."
+    ],
+    [
+     "Polling",
+     "Repeatedly checking for new work instead of waiting to be woken by an interrupt."
+    ],
+    [
+     "Fast path",
+     "The code that runs for every single packet, where every nanosecond counts."
+    ]
+   ],
+   "question": "With kernel bypass, why does a packet still arrive in your app even though the kernel never touched it, and what does the kernel still have to do?",
+   "answer": "The card DMAs the packet into buffers the app registered and writes a completion entry into a queue mapped into the app's memory; the app finds it by polling. The kernel did its work earlier: it mapped the queues and doorbell into the process, pinned and registered the memory, and still decides which process owns which hardware queue. It is out of the per-packet path, not out of the picture.",
+   "reading": [
+    {
+     "name": "LWN: Improving Linux networking performance (the 10G packet budget)",
+     "url": "https://lwn.net/Articles/629155/"
+    },
+    {
+     "name": "libxlio on GitHub",
+     "url": "https://github.com/Mellanox/libxlio"
+    },
+    {
+     "name": "DPDK Programmer's Guide",
+     "url": "https://doc.dpdk.org/guides/prog_guide/"
+    }
+   ]
+  }
+ }
+}
