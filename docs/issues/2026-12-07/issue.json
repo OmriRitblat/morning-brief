@@ -1,0 +1,316 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot tells Herzog he has formed a government; a Knesset confidence vote is due within days",
+        "standfirst": "If the Knesset approves it, Benjamin Netanyahu's term as prime minister ends and Gadi Eisenkot takes over.",
+        "paragraphs": [
+          "Gadi Eisenkot, the former army chief who leads the Yashar party, told President Isaac Herzog late on Sunday that he had formed an 'emergency government', less than three hours before his mandate ran out. According to the Times of Israel, it would rest on his bloc of about 47 lawmakers, with outside support from the Arab-majority parties Ra'am and the Joint List, which hold 19 seats. Reports say Yesh Atid, Yisrael Beiteinu and the Democrats are on board. Once the Knesset is formally notified, it has seven days to hold a confidence vote, which needs only more votes for than against.",
+          "The seven-seat ultra-Orthodox party United Torah Judaism has not signed on, and its chairman reportedly warned it would vote against a minority government sworn in before a coalition deal. Likud called it a government controlled by 'supporters of terrorism' and said national unity is the only alternative; Netanyahu vowed to fight. Eisenkot said his hand 'will remain extended' to all parties, including Likud. Herzog urged a broad coalition to prevent another election."
+        ],
+        "sources": [
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+          }
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "The price of ultra-Orthodox support: a draft-exemption compromise",
+          "text": "NBC News reports that a preliminary compromise with United Torah Judaism would exempt full-time religious students from military service, freeze arrests of draft evaders and give retroactive exemptions to men aged 26 and over. Eisenkot says no deal is final. The reported terms would depart from his campaign promise to end exemptions, and some lawmakers in his own bloc, such as Elyasaf Peretz, have objected to both the concessions and reliance on Arab parties.",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/world/middle-east/eisenkot-israel-new-prime-minister-netanyahu-coalition-knesset-rcna612158"
+        },
+        {
+          "headline": "IDF says it killed the head of Hamas's military wing in Gaza City",
+          "text": "The IDF and Shin Bet said Nafez Sabih, head of Hamas's military wing, was killed in an overnight strike on an apartment in Gaza City, the fifth person in that post killed since the war began. Palestinian media reported four dead, including a six-year-old.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+        },
+        {
+          "headline": "Six Israelis arrested on suspicion of spying for Iran",
+          "text": "Six Israelis, including a soldier, were arrested in November on suspicion of spying for Iran in exchange for cryptocurrency, and five are due to be indicted, according to the Times of Israel.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+        },
+        {
+          "headline": "Herzliya cliff collapses for the second time in eight days",
+          "text": "Another section of the sandstone (kurkar) cliff above Herzliya's beach collapsed, with no injuries. Mayor Yariv Fisher called it 'a clear and tangible warning sign' about the coastline's stability.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-06-2026/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Four days to a shutdown, and the fight is over limiting the Iran war",
+          "paragraphs": [
+            "Government funding runs out on Friday, December 11. Congress is working on a short-term bill to keep spending at current levels into the spring, but Senate Democrats want it to bar money for offensive military operations against Iran unless Congress authorizes them. Language drafted by Senators Tammy Duckworth, Tim Kaine and Jeff Merkley would still allow defensive operations and evacuations, and in return Democrats have signaled they would approve some of the Pentagon's request to refill munitions stockpiles.",
+            "Senate Majority Leader John Thune said he hoped to finalize a deal over the weekend, and the Washington Post reports that all sides appear eager to avoid a shutdown. The main sticking point, according to several reports, is whether the naval blockade of Iranian ports counts as an 'offensive' operation. Both parties are also split internally: some Democrats want a full funding ban, while others warn a shutdown would be worse."
+          ],
+          "why_it_matters": "This is Congress's first real attempt to use the power of the purse to limit the Iran war. If talks fail, federal workers go unpaid and services pause; if they succeed, it sets a precedent before Democrats take control of Congress in January.",
+          "sources": [
+            {
+              "name": "Washington Post",
+              "url": "https://www.washingtonpost.com/business/2026/12/05/government-funding-shutdown-deadline-trump-iran-war/6f811252-f0ad-11f1-9a60-dca748881cec_story.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/newsletters/this-week-on-the-hill/6260609-congress-government-shutdown-threat-deadline/"
+            }
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "A near-certain Fed rate hike on Wednesday tests a shaky market",
+          "paragraphs": [
+            "The Federal Reserve makes its last decision of 2026 on Wednesday, and futures markets price a quarter-point rate hike as nearly certain, according to Reuters. It would be the second hike this year after September's, taking the target range from 3.75 to 4 percent up to 4 to 4.25 percent. The reason is stubborn inflation: the Fed's preferred core measure rose 3.3 percent in the year to October, well above its 2 percent goal. November's consumer price index comes out Thursday.",
+            "Stocks go in weak. The S&P 500 closed Friday about 7 percent below its October record after a selloff in AI shares and a report that Nvidia was delaying its quarterly filing. On Monday, Asian tech stocks followed: Taiwan fell more than 4 percent and SoftBank swung from a 15 percent gain to a 10 percent loss. Investors will watch the Fed's forecasts; AllianceBernstein's Eric Winograd said more than two hikes projected for 2027 would be 'a hawkish signal'."
+          ],
+          "why_it_matters": "Higher rates make mortgages and business loans more expensive and make future profits, like those promised by AI companies, worth less today. A Fed that keeps hiking while the AI trade wobbles is the main risk for stocks heading into 2027.",
+          "sources": [
+            {
+              "name": "Reuters via The Star",
+              "url": "https://www.thestar.com.my/business/business-news/2026/12/07/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://uk.investing.com/news/stock-market-news/asia-stocks-subdued-as-ai-concerns-fed-rate-outlook-weigh-5021359"
+            }
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Tencent says its free, open model solved dozens of unsolved math problems, and publishes every attempt",
+          "standfirst": "A downloadable model now does research-level math, though it still trails OpenAI's best by a wide margin and the proofs aren't machine-checked.",
+          "what_happened": "Tencent's Hunyuan team released Hy4, an open-weights model, and HyProver, an open-source system that runs several AI agents together on a proof. Tencent says that on HYM140, its own set of 140 explicitly stated open problems across seven fields from geometry to theoretical computer science, Hy4 alone solved 52 and HyProver added 13 more, for 65. One highlighted result settles a geometry question left open since 1983 work by Falconer and Gardner. Tencent published the raw reasoning traces, about 416 runs including failures. On the same benchmark, Tencent reports Hy4 passes 26.4 percent of problems on the first try, versus 59.3 percent for OpenAI's GPT-6.1 Sol. Proofs were graded by an OpenAI model plus human experts, not by a formal proof checker.",
+          "what_it_means": "An open-weights model is one whose trained numbers anyone can download and run on their own computers, unlike ChatGPT, which you can only use through OpenAI. Until now, AI results on unsolved math came from closed models at a few US labs. Tencent is saying a model you can run yourself can now do some of this too. Publishing failed attempts matters: it shows how often the model gets it right (the highlighted proof worked in 1 of 8 runs) instead of only the best moments. The catch is that 'solved' here means 'graded as correct by another AI and reviewers', not formally verified by software like Lean that checks every logical step.",
+          "why_it_matters": "If research-grade reasoning is available as open weights, universities and companies can run it privately and cheaply, and study how it reasons, which closed models don't allow. A mathematician could run Hy4 on a list of lemmas overnight and get candidate proofs to check in the morning. It also means export controls and lab secrecy matter less for this capability than many assumed.",
+          "terms": [
+            [
+              "Open weights",
+              "The model's trained numbers are published, so anyone can download and run it on their own hardware."
+            ],
+            [
+              "Reasoning trace",
+              "The model's step-by-step working, written out before its final answer."
+            ],
+            [
+              "Lean",
+              "Software that checks a mathematical proof line by line, so a proof it accepts is certainly correct."
+            ],
+            [
+              "Pass@1",
+              "The share of problems a model gets right on its first single attempt."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Tencent Hunyuan",
+              "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+            },
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/tencent-says-open-weight-hy4-and-hyprover-solved-65-unsolved-math-problems-releases-all-416-traces/"
+            }
+          ]
+        },
+        {
+          "headline": "Reports: the NSA has quietly held back several unreleased AI models over code-breaking fears",
+          "standfirst": "A secret review of frontier AI is emerging, driven by worries that AI-found math could weaken encryption.",
+          "what_happened": "Axios reported on Saturday that the National Security Agency reviews unreleased frontier AI models and has rejected or pulled back several of them, without naming which. Axios says Anthropic, OpenAI and, to a lesser extent, Google told the NSA and the government's Center for AI Standards and Innovation about advances in complex math that could help unlock encryption, and that the labs 'have not cracked encryption but believe they plausibly could if they used enough computing power.' Separately, Reuters reported, citing two unnamed sources, that the NSA is weighing security clearances for people doing sensitive AI cryptography work and a rule giving it an early look at major AI code-breaking findings. In a joint statement last week, OpenAI and Anthropic said the weaknesses they found don't affect the new post-quantum standards and pose no immediate threat.",
+          "what_it_means": "Encryption, the math that keeps your bank login and messages private, works because certain math problems are believed to be too hard to solve in practice. If an AI finds a shortcut, that protection weakens. The reports describe the government acting like a quiet gatekeeper: before a powerful model is released, the NSA checks whether it could help break codes, and sometimes slows it down. Axios called this 'in some ways' like a secret regulatory regime. Critics like privacy researcher Christopher Soghoian argue it can't hold: 'There is no way to maintain a monopoly over math.'",
+          "why_it_matters": "This could decide when you get new AI models and who is allowed to do cryptography research, a field that has been open since the 1990s. For engineers, the practical message is the same one the NSA gave last week: start moving systems to post-quantum encryption now, because the timeline for older methods looks shorter than expected.",
+          "terms": [
+            [
+              "Frontier model",
+              "One of the most capable AI models at the cutting edge, usually from a handful of big labs."
+            ],
+            [
+              "Post-quantum encryption",
+              "New encryption methods designed to stay safe even against future quantum computers."
+            ],
+            [
+              "Security clearance",
+              "Government permission to access secret information, after a background check."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Axios (via AI Weekly)",
+              "url": "https://aiweekly.co/alerts/nsa-secretly-reviews-frontier-ai-models-pulls-back-several"
+            },
+            {
+              "name": "Reuters (via AI Weekly)",
+              "url": "https://aiweekly.co/alerts/nsa-weighs-clearances-first-look-rule-for-ai-cryptography"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            }
+          ]
+        },
+        {
+          "headline": "Amazon's FAR-1: one 62-billion-parameter model that already runs 500 warehouse robots",
+          "standfirst": "Instead of separate AI systems for seeing, measuring depth and reasoning, Amazon built one model with a fast lane and a slow lane.",
+          "what_happened": "Amazon's Frontier AI and Robotics group introduced FAR-1, a 62-billion-parameter model for robots. It has two parts: about 2 billion parameters of vision encoder and decoders, and a 60-billion-parameter mixture-of-experts reasoning model. Everything, including text, images, depth maps and object outlines, is turned into tokens, so one model can take any of them in and produce any of them. Amazon says the fast mode answers a fresh camera image in under 200 milliseconds, and that FAR-1 matches or beats specialist vision models on object outlining and depth estimation. It already runs on about 500 Amazon Robotics machines, and Amazon plans ten times more deployments next year.",
+          "what_it_means": "A robot usually needs a pile of separate programs: one to recognize objects, one to judge distance, one to plan. FAR-1 is one model that does all of it, with two speeds. For simple questions like 'where is the box', only the small 2-billion-parameter vision part runs, which is fast. For harder questions, it wakes up the big reasoning part. Mixture of experts means that even the big part only uses a few of its specialist sub-networks for each word, so it costs less to run than its size suggests.",
+          "why_it_matters": "It shows robot AI moving from lab demos to production fleets, and that the trick is the same as in chatbots: one big general model, served smartly. That's an inference problem: getting a 62-billion-parameter model to answer in a fifth of a second on a moving robot. Amazon says real warehouses exposed failures that benchmarks missed, like cluttered shelves, and that data now feeds back into training.",
+          "terms": [
+            [
+              "Parameters",
+              "The adjustable numbers inside a model that are learned in training; more usually means more capable but slower."
+            ],
+            [
+              "Mixture of experts",
+              "A model split into many specialist parts, where only a few are used for each piece of input, saving compute."
+            ],
+            [
+              "Depth estimation",
+              "Working out how far away each point in an image is, from the picture alone."
+            ],
+            [
+              "Token",
+              "A small chunk of data, like a piece of a word or a patch of an image, that a model reads and writes."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Amazon FAR",
+              "url": "https://far.amazon/blog/far-1-base/"
+            },
+            {
+              "name": "The AI Insider",
+              "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/"
+            }
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "A pulsar flying so fast it has left its own supernova behind",
+      "standfirst": "Astronomers found a dead star that outran the debris cloud of the explosion that created it.",
+      "paragraphs": [
+        "When a big star explodes as a supernova, its core can collapse into a pulsar: a city-sized, super-dense ball that spins and sweeps out radio beams like a lighthouse. The explosion also throws off a huge expanding shell of gas, and normally the pulsar sits somewhere inside that shell. Astronomers led by Rohit Dokara, formerly of the Max Planck Institute for Radio Astronomy, found one, pulsar J1909+0749, sitting outside its shell, the supernova remnant G42.1-0.2, with a tail of gas pointing back toward the shell's center, like a trail behind a runaway car.",
+        "They found it by chance while combing through combined data from large radio surveys; the faint shell first showed up in images from the MeerKAT telescope in South Africa. From how far the pulsar has traveled from the center, they estimate a sideways speed of more than 1,400 kilometres per second, among the highest known for pulsars in our galaxy. The team knows of only four cases where a pulsar was born moving faster than the explosion debris itself. Nature highlighted the study, published in Astronomy and Astrophysics."
+      ],
+      "key_points": [
+        "What they found: a pulsar that has escaped the gas shell of its own supernova, moving at an estimated 1,400 kilometres per second or more.",
+        "How: by matching a newly spotted faint shell in MeerKAT radio images with a pulsar just outside it whose gas tail points back to the shell's center.",
+        "Why it matters: it tests ideas about why pulsars get such violent 'kicks' at birth, and may help explain why only about 400 of an expected 2,000 supernova shells in our galaxy have been found."
+      ],
+      "terms": [
+        [
+          "Pulsar",
+          "The spinning, extremely dense leftover core of an exploded star, which sends out regular radio pulses like a lighthouse."
+        ],
+        [
+          "Supernova remnant",
+          "The expanding cloud of gas left behind by a star's explosion."
+        ],
+        [
+          "Kick",
+          "The push a newborn pulsar gets if the explosion is slightly lopsided, sending it flying off in one direction."
+        ]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03915-1",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Monday track: RDMA and NICs",
+      "title": "Transport types: RC, UC, UD and DC",
+      "big_idea": "Every RDMA queue pair has a transport type that decides two things: whether the network card guarantees delivery, and whether it talks to one fixed partner or to anyone. RC is a reliable private line, UD is an unreliable postcard to anyone, UC sits between, and DC gives you reliability without keeping a private line open to everyone.",
+      "background": [
+        "From earlier lessons: in RDMA, a program talks to the network card through a queue pair (QP), a send queue and a receive queue in memory. The program writes a work request into a queue, rings a doorbell, and the card does the job and reports back in a completion queue. Some operations are two-sided (send and receive, where both programs take part) and some are one-sided (RDMA read and write, where the card reaches straight into the other machine's registered memory).",
+        "Two questions shape every network protocol. First: is it reliable? A reliable transport numbers packets, waits for acknowledgments and resends anything lost, so the program sees every message exactly once and in order. An unreliable one just sends and hopes. Second: is it connected? A connected transport pairs one QP with exactly one remote QP, like a phone call. A datagram transport lets one QP send to any other QP, with the destination written on each message, like mail.",
+        "In RDMA, the card itself does the reliability work in hardware, not the operating system. That makes reliability cheap in CPU time, but it costs state on the card: for each reliable connection, the card must remember sequence numbers, timers and the partner's address. That state is the root of the tradeoffs below."
+      ],
+      "steps": [
+        "The program creates a QP and picks its type: IBV_QPT_RC, IBV_QPT_UC or IBV_QPT_UD in the standard verbs library, or a DC type through NVIDIA's mlx5 extensions. The type is fixed for the QP's life.",
+        "For RC and UC, the program connects the QP to exactly one remote QP by exchanging QP numbers and addresses and moving the QP through its states. From then on, every work request goes to that partner, with no address needed.",
+        "RC (Reliable Connected): the card numbers every packet, the receiver's card acknowledges them, and lost packets are resent automatically. RC supports everything: send and receive, RDMA write, RDMA read and atomics, with messages up to 1 GB in NVIDIA's guide. A completion means the data really arrived.",
+        "UC (Unreliable Connected): still one fixed partner, but no acknowledgments or resends. It supports send and RDMA write, but not RDMA read or atomics, because those need a reliable reply. A lost packet means the whole message is silently dropped.",
+        "UD (Unreliable Datagram): no connection. Each send work request carries an address handle saying where it goes, so one QP can talk to thousands of peers. Only send and receive are allowed, each message must fit in one packet (the path MTU, at most 4,096 bytes on InfiniBand), and UD supports multicast. When a global routing header is used, the receiver must leave 40 extra bytes at the start of each receive buffer for it.",
+        "DC (Dynamically Connected), on ConnectX-5 and later as DCT v1: the sender has a DC initiator (DCI) and each receiver exposes a DC target (DCT). Each work request names the target, and the card opens a reliable connection on the fly, uses it, and lets it go when the DCI moves on to another target. You get RC-style reliability and one-sided operations, but one DCI can reach many targets.",
+        "Choosing comes down to scale and needs: a few long-lived partners with RDMA read or atomics means RC; huge fan-out of small messages, like discovery or control traffic, means UD; thousands of reliable peers with sparse traffic means DC."
+      ],
+      "example": "Picture an MPI job on 1,000 servers with 64 processes each, where every process may talk to every other. With RC, each process needs a QP for each of the roughly 64,000 other processes, so each server holds about 4 million QPs, and the card can't keep that much connection state in its on-chip cache, so it keeps fetching it from host memory over PCIe and slows down. With DC, each process keeps a small pool of DCIs and one DCT, and connections exist only while traffic flows. This is why UCX, the communication layer under many MPI libraries, offers a dc_mlx5 transport for large NVIDIA clusters, while keeping RC for small jobs where it's simplest and fastest.",
+      "why_xlio": "XLIO, on Ethernet, carries ordinary TCP and UDP, so it doesn't use RC or UD for your data. It uses a raw packet queue pair, the most basic type, which hands whole Ethernet frames to and from the card, and XLIO does reliability itself with its own TCP stack in user space. That's the same tradeoff you just learned in reverse: instead of keeping per-connection reliable state in the card, which limits scale, XLIO keeps it in host memory where it can handle many thousands of connections, and uses the card for fast, kernel-free packet movement.",
+      "numbers": [
+        [
+          "Max message size, RC and UC (NVIDIA RDMA programming guide)",
+          "1 GB"
+        ],
+        [
+          "Max message size, UD",
+          "One path MTU, at most 4,096 bytes on InfiniBand"
+        ],
+        [
+          "Extra receive-buffer space for the global routing header on UD",
+          "40 bytes"
+        ],
+        [
+          "RC QPs per server, 1,000 servers x 64 processes, all-to-all",
+          "About 4 million (64 x 63,999)"
+        ],
+        [
+          "Hardware with DC transport v1",
+          "ConnectX-5 and later (ConnectX-4 has the incompatible v0)"
+        ]
+      ],
+      "pitfall": "'Unreliable' sounds like 'broken', so people assume UD loses lots of packets. On a healthy InfiniBand or lossless Ethernet network, packets are rarely lost at all; 'unreliable' only means the card won't notice and resend if one is. That's why many systems happily run UD and add a thin software check on top. The real tradeoff runs the other way: RC's guarantees cost per-connection state in the card, and at scale that cost, not packet loss, is what hurts performance.",
+      "terms": [
+        [
+          "Queue pair (QP)",
+          "A send queue plus a receive queue: the program's mailbox for giving work to the network card."
+        ],
+        [
+          "Acknowledgment (ACK)",
+          "A short reply that says 'I got packets up to here', so the sender knows what to resend."
+        ],
+        [
+          "Address handle",
+          "A small object describing where a UD message should go: which machine and how to route to it."
+        ],
+        [
+          "Path MTU",
+          "The largest packet that can travel the whole route between two machines without being split."
+        ],
+        [
+          "Multicast",
+          "Sending one message that the network copies to many receivers at once."
+        ],
+        [
+          "DCI and DCT",
+          "The sending and receiving ends of NVIDIA's Dynamically Connected transport."
+        ]
+      ],
+      "question": "Your service needs to do RDMA reads from 20,000 different clients, but each client is only active now and then. Which transport would you choose, and why not the other three?",
+      "answer": "DC. RDMA read needs a reliable transport, which rules out UC and UD. RC would work but needs one QP per client, 20,000 connections of card state, most of them idle, which overflows the card's cache. DC gives reliable RDMA read while only keeping connections open for the clients that are active right now.",
+      "reading": [
+        {
+          "name": "NVIDIA RDMA Aware Networks Programming Guide",
+          "url": "https://networking-docs.nvidia.com/doca/sdk/rdma-aware-networks-programming-guide"
+        },
+        {
+          "name": "NVIDIA DOCA: Advanced Transport (DCT)",
+          "url": "https://networking-docs.nvidia.com/doca/sdk/advanced-transport"
+        }
+      ]
+    }
+  }
+}
