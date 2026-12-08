@@ -1,0 +1,171 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot's camp aims to swear in a government on Thursday, with the ultra-Orthodox vote still undecided",
+        "standfirst": "Whether Netanyahu is replaced this week now depends on a few individual lawmakers and on rabbis who have not yet ruled on a draft deal.",
+        "paragraphs": [
+          "Yashar leader Gadi Eisenkot told President Isaac Herzog on Sunday that he had formed a government, and the Knesset must hold the confidence vote by Monday, December 14. Ynet reports his camp now wants to swear the government in on Thursday, so lawmakers face one less weekend of pressure. Without United Torah Judaism, the Times of Israel counts at most 47 coalition members, relying on outside support from the Arab-led parties Ra'am and the Joint List. UTJ chair Ya'akov Asher said he needs several more days for rabbinic approval and warned all seven UTJ lawmakers would vote no if the vote comes first. A lawyer for two UTJ lawmakers advised them to stay out, writing that the proposed draft-exemption law \"will not survive High Court scrutiny.\"",
+          "Three Yashar lawmakers object to the deal. Ynet reports Chili Tropper is expected to resign so a replacement can vote, while Elyasaf Peretz says he will vote against unless Eisenkot commits to early elections. Netanyahu urged wavering lawmakers to block a coalition he says is \"supported by enemies of Israel.\" UTJ officials said an agreement could come by the end of the week."
+        ],
+        "sources": [
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"},
+          {"name": "Ynet", "url": "https://www.ynetnews.com/article/sk5yfi4xql"},
+          {"name": "Ynet", "url": "https://www.ynetnews.com/article/s1z3wiexml"}
+        ]
+      },
+      "briefs": [
+        {"headline": "Katz says Eisenkot rushed to block an Iran strike; Yashar and the President's Residence deny it", "text": "Outgoing Defense Minister Israel Katz claimed Eisenkot hurried his announcement to prevent a possible joint Israeli-American strike on Iran, and that Herzog had asked him to wait. Yashar called this an \"outright lie\" and said Eisenkot told both Netanyahu and President Trump he would support such action; the President's Residence said the remarks attributed to Herzog were not made as claimed. Ynet reports senior defense officials currently see no urgent need to strike.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/katz-eisenkot-rushed-to-form-government-to-stave-off-iran-strike-yashar-outright-lie/"},
+        {"headline": "Israel's first female finance minister-designate faces a conflict-of-interest problem", "text": "Liran Avisar Ben Horin, one of the lawmakers who left Naftali Bennett's party, is slated to become finance minister. Her husband runs a PR firm with about 170 clients, including Teva and Mizrahi Tefahot Bank, so a conflict-of-interest arrangement could keep her away from areas like banking, real estate and food. The Movement for Quality Government says it will press for that arrangement to be published.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/israels-first-female-finance-minister-designate-faces-broad-conflict-of-interest-hurdle/"},
+        {"headline": "Iran-linked hackers threaten Eisenkot's daughter", "text": "The Handala group, which the US Justice Department says is run by Iran's intelligence ministry, sent death threats to Rotem Eisenkot on Telegram and posted what it said were her passport and license, according to Haaretz. Much of the material appeared to come from public social media. Israel's National Cyber Directorate warned that leaks by hostile actors may aim to shape public opinion.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/iran-linked-hackers-threaten-eisenkots-daughter-publish-personal-photos/"}
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Senate pulls a shutdown-averting vote as the House and Senate pursue different plans",
+          "paragraphs": [
+            "Federal funding runs out at the end of Friday. On Monday evening, Senate Republican leaders cancelled a procedural vote on a funding package about 30 minutes before it was due, over concerns it lacked the 60 votes needed while major parts were unfinished, the Deseret News reports. The Senate package would keep spending at current levels into March and bundle the annual defense policy bill and the farm bill. Draft language would bar money for offensive operations against Iran without explicit approval from Congress, with Democrats in turn backing money to replenish munitions.",
+            "House Republicans are drafting a narrower bill that funds most of the government through March 19 and fully funds a few areas such as veterans programs. Top House appropriator Tom Cole called the bigger package \"largely a Senate deal.\" Majority Leader John Thune said \"there are a lot of moving parts\" but remains hopeful, while Senator Mike Lee objected to voting on text senators had not seen."
+          ],
+          "why_it_matters": "A shutdown would start Saturday, just a year after last fall's 43-day lapse. The fight over Iran-war limits is also a test of how much say Congress will have over the conflict.",
+          "sources": [
+            {"name": "Deseret News", "url": "https://www.deseret.com/politics/2026/12/07/senate-takes-first-step-toward-avoiding-shutdown/"},
+            {"name": "The Hill", "url": "https://thehill.com/homenews/house/6264348-threat-government-shutdown-deadline/"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Tesla and SpaceX call off what would have been the biggest merger ever; Tesla falls 10%",
+          "paragraphs": [
+            "Tesla said in a filing on Monday that special committees at both companies could not agree on terms, \"including among other things, with respect to valuation.\" Sources told CNBC the talks considered paying Tesla shareholders a premium of 10 to 30 percent but couldn't settle on a number. Tesla fell 10.4 percent, back near where it traded before Elon Musk revealed the talks in October, and SpaceX dipped 2.9 percent.",
+            "The S&P 500 lost 1 percent and the Nasdaq 1.5 percent, the AP reports, with Nvidia the heaviest drag after delaying its quarterly filing amid a board investigation tied to CEO Jensen Huang. William Blair analysts suggested regulatory scrutiny may also have weighed on the deal, while Yorkville's Dan Ives said it is \"clearly off for now.\""
+          ],
+          "why_it_matters": "Tesla gave back roughly all the gains made since the talks were revealed, a sign of how much investors had priced in a tie-up with SpaceX. It lands the day before the Fed is expected to raise rates.",
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"},
+            {"name": "AP via KRMG", "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "NVIDIA releases a text model that writes in blocks instead of one word at a time",
+          "standfirst": "A different way of generating text could make AI agents answer several times faster on the same hardware.",
+          "what_happened": "At the NeurIPS conference, NVIDIA showcased a batch of open models. The most unusual is Nemotron-Labs-Sigma, a family of 3-billion and 8-billion-parameter diffusion language models. NVIDIA's research page says distilled versions produce about 8 tokens per forward pass on math and 4 on code with negligible accuracy loss, and reports a 3.46 times average speedup for the 8B model over normal word-by-word decoding on a GB200. NVIDIA says the family was downloaded over 40,000 times in two weeks. It also released Nemotron-Cascade, a reasoning model that won a NeurIPS best paper award, and STRATA, a weather model it says simulates the atmosphere at about 5 km detail using about 50 times less energy.",
+          "what_it_means": "Normal chatbots write one token (a word or piece of a word) at a time, and each token needs a full pass through the model, like a typist who must reread the whole page before every keystroke. A diffusion model starts with a rough, noisy block of text and refines the whole block over a few passes, like sharpening a blurry photo. If each pass settles several tokens at once, you need far fewer passes for the same answer.",
+          "why_it_matters": "When a model answers one user at a time, the GPU spends most of its time waiting for memory, not calculating, so doing more work per pass is close to free speed. That matters most for agents that call the model hundreds of times in a row. A developer could test the open 8B model on Hugging Face as a faster drafting model inside a coding agent. These are NVIDIA's own numbers and still need independent checks.",
+          "terms": [
+            ["Diffusion model", "A model that starts from noise and improves the whole output step by step, the method used by many image generators."],
+            ["Forward pass", "One full run of the input through the model to produce an output."],
+            ["Distilled", "A model trained to imitate a slower model's results in fewer steps."]
+          ],
+          "sources": [
+            {"name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"},
+            {"name": "NVIDIA Research: Sigma", "url": "https://research.nvidia.com/labs/genair/sigma/"}
+          ]
+        },
+        {
+          "headline": "NVIDIA, Microsoft, OpenAI and Notion pledge that AI agents' skills should move between platforms",
+          "standfirst": "A promise, not yet a product: the knowledge you give one company's agent should work with another's.",
+          "what_happened": "In a joint letter on Monday, the four companies launched an Interoperable Context working group. They pledge that knowledge bases, skills, plugins, instructions and documents built for one AI agent should work across platforms without being rebuilt, building on existing formats such as the Model Context Protocol, AGENTS.md and Agent Skills. Conversation histories and memories are not covered. Reports say there is no technical specification or timeline yet. Notion's Ivan Zhao reportedly said Notion's agents began generating more data than its human users last month.",
+          "what_it_means": "Today, if you teach one company's agent how your team works, with instructions, a skill for filing bug reports or a connection to your wiki, that setup usually stays locked inside that product. The pledge is like phone makers agreeing on one charger: your setup should plug into a competitor's agent too. The private part, what the agent remembers about you, stays where it is.",
+          "why_it_matters": "Portable skills make it cheaper to switch between AI vendors and to mix agents from different companies in one workflow. For a developer, writing skills and instructions in the open formats named, such as AGENTS.md files, is a way to avoid being tied to one tool. Until there's a written standard, though, this is only a statement of intent.",
+          "terms": [
+            ["AI agent", "An AI system that takes actions in a loop, such as searching, editing files or calling tools, rather than only answering once."],
+            ["Model Context Protocol (MCP)", "An open standard created by Anthropic for connecting AI models to tools and data sources."],
+            ["Skill", "A packaged set of instructions and files that teaches an agent how to do a specific task."]
+          ],
+          "sources": [
+            {"name": "Techstrong.ai", "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/"},
+            {"name": "OfficeChai", "url": "https://officechai.com/ai/openai-microsoft-nvidia-notion-call-for-interoperable-context-across-ai-agents/"}
+          ]
+        },
+        {
+          "headline": "Google doubles API prices for its top Gemini 4 models",
+          "standfirst": "After a year of falling AI prices, a major lab is charging more for the same model.",
+          "what_happened": "Google raised prices for Gemini 4 Carbon and Argon from 2 to 4 dollars per million input tokens and from 10 to 20 dollars per million output tokens. Google says this is the scheduled end of 50 percent launch discounts, not a hike. From December 15, requests to Argon, now retired, will be routed to Carbon at Carbon's rates. On January 1, prices for Gemini 3.8 and 3.6 Flash also double. Alan Lui, who tracks software prices, told The Register that most AI price changes this year were cuts and that \"a doubling on the same model is a different signal.\"",
+          "what_it_means": "Developers pay for AI by the token, roughly three-quarters of a word, and output tokens cost more because the model must generate them one by one. A launch discount is like an introductory phone plan: once it ends, the same service costs twice as much. Many apps were built and budgeted around the lower price.",
+          "why_it_matters": "Running these models costs real money in chips, power and data centers, and this suggests the era of only-falling prices may be ending. Teams running agents, which can use millions of tokens a day, should track cost per task, cache repeated prompts (Google keeps its caching discounts), and test whether a cheaper model is good enough.",
+          "terms": [
+            ["Token", "The small chunk of text a model reads or writes, about three-quarters of an English word on average."],
+            ["API", "The programmatic doorway developers use to send requests to a model and get answers back, paid per use."],
+            ["Cached input", "Prompt text the provider has already processed recently, which it can reuse and charge less for."]
+          ],
+          "sources": [
+            {"name": "The Next Web", "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "NASA's Roman telescope shows its first pictures, and they are enormous",
+      "standfirst": "A new space telescope photographs in a few hours what used to take more than a month, which is exactly what it needs to map the hidden parts of the universe.",
+      "paragraphs": [
+        "NASA released the first seven images from the Nancy Grace Roman Space Telescope on December 7, and Nature reports they brought some astronomers to tears. Roman launched on August 30 and is built to survey huge areas of sky quickly while keeping a sharp view, like a camera with both a wide-angle lens and a zoom lens at once.",
+        "The pictures show that speed. A view of the galaxy Fornax A, 65 million light-years away, was captured in one frame in 9 hours; NASA says other telescopes would need more than 100 images over a month. A mosaic of the Milky Way's center holds about 300 million stars, and the largest image has more than 10 billion pixels. Another image shows the coronagraph, a device that blocks a star's glare so faint planets near it could be seen, working on a test star.",
+        "These are showcase pictures, not discoveries yet. Full science work starts by January 2027, when Roman will map galaxies to study dark energy and dark matter and watch hundreds of millions of stars for tiny flickers that reveal planets."
+      ],
+      "key_points": [
+        "What they found: Roman works as planned and can image vast patches of sky in hours, including a 10-billion-pixel image and 300 million stars in the Milky Way's core.",
+        "How: a 300-megapixel infrared camera with a very wide field of view, plus a coronagraph that cancels starlight, sending about 1.4 terabytes of data to Earth each day.",
+        "Why it matters: to measure how the universe's expansion is speeding up, astronomers need to measure enormous numbers of galaxies, and Roman can cover far more sky, far faster, than older space telescopes."
+      ],
+      "terms": [
+        ["Light-year", "The distance light travels in a year, about 9.5 trillion kilometers."],
+        ["Dark energy", "The unknown cause of the universe's expansion speeding up."],
+        ["Coronagraph", "A device inside a telescope that blocks a star's light so dim objects next to it, like planets, become visible."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03928-w",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Tuesday track: TCP in depth",
+      "title": "Congestion avoidance, packet loss and CUBIC: how TCP shares a busy network",
+      "big_idea": "After slow start, TCP grows its sending rate carefully and cuts it when a packet is lost, because loss usually means a queue somewhere is full. CUBIC is the modern recipe for this: it backs off less, then grows back quickly toward the last rate that worked, and probes gently once it is near it.",
+      "background": [
+        "TCP limits how much unacknowledged data it has in flight with the congestion window (cwnd), counted in segments (packets). Roughly, a sender sends one cwnd of data per round-trip time (RTT), so its rate is about cwnd divided by RTT. In slow start, cwnd doubles every RTT until it hits a threshold called ssthresh or a loss happens.",
+        "Routers have buffers (queues). When more traffic arrives than a link can carry, the queue fills, and when it's full the router drops packets. TCP can't see the routers, so it treats a lost packet as the signal that the network is congested. The sender notices loss in two ways: three duplicate ACKs (the receiver keeps saying 'I'm still missing packet X') or a retransmission timeout when nothing comes back at all.",
+        "The amount of data needed to keep a path completely busy is the bandwidth-delay product (BDP): bandwidth times RTT. On a 10 gigabit per second path with 100 ms RTT, that's 125 megabytes, about 83,000 full-size packets. Congestion control has to find and hold a cwnd near that number while sharing fairly with other flows."
+      ],
+      "steps": [
+        "Slow start ends: when cwnd reaches ssthresh, TCP switches to congestion avoidance.",
+        "Classic congestion avoidance (Reno) adds about one segment to cwnd per RTT: for each ACK it adds 1/cwnd, so a full window of ACKs adds one segment. This is additive increase.",
+        "When loss is detected by duplicate ACKs, Reno halves cwnd and sets ssthresh to that value: multiplicative decrease. Together this is AIMD, which makes competing flows converge toward a fair share. After a timeout, cwnd drops to 1 and slow start begins again.",
+        "CUBIC instead remembers W_max, the window just before the loss, and cuts cwnd only to 0.7 times W_max (beta = 0.7) rather than half.",
+        "CUBIC then grows cwnd as a function of the time t since the loss, not of the number of ACKs: W(t) = C(t − K)³ + W_max, with C = 0.4 and K the time needed to climb back to W_max, K = cube root of (W_max × (1 − 0.7) / 0.4).",
+        "The curve rises fast at first, flattens out as it approaches W_max (where the last loss happened), then speeds up again past W_max to probe whether more bandwidth has become available.",
+        "In short-RTT or small-BDP networks where Reno would grow faster, CUBIC also tracks what Reno would do and uses the larger window (the 'Reno-friendly region'), so it never does worse than Reno."
+      ],
+      "example": "Take the 10 Gb/s, 100 ms path with W_max of about 83,000 packets. After one loss, Reno halves to about 41,700 packets and adds one per RTT, so it needs about 41,700 RTTs, roughly 70 minutes, to fill the pipe again, and a single random loss in that time sets it back. CUBIC drops to about 58,300 packets and returns to W_max after K = cube root of (83,333 × 0.3 / 0.4), about 40 seconds. On a 25 microsecond data-center path, by contrast, Reno's one-per-RTT growth happens 40,000 times per second, and CUBIC's Reno-friendly rule keeps it at least that quick.",
+      "why_xlio": "XLIO runs its own TCP stack in user space, so it has its own congestion control rather than the kernel's. Its XLIO_TCP_CC_ALGO setting chooses between the default lwip algorithm, a Reno/NewReno variant, cubic, ported from FreeBSD, or disabling congestion control. Knowing what each does explains why throughput after a loss differs from a kernel socket that uses Linux's default CUBIC, and why 'disable' is only safe on a controlled, uncongested network.",
+      "numbers": [
+        ["CUBIC multiplicative decrease factor (beta)", "0.7 (Reno: 0.5), per RFC 9438"],
+        ["CUBIC constant C", "0.4, per RFC 9438"],
+        ["Reno additive increase", "about 1 segment per RTT"],
+        ["BDP of a 10 Gb/s, 100 ms path", "125 MB, about 83,000 1,500-byte packets"],
+        ["CUBIC time back to W_max for W_max = 83,333", "about 40 seconds"],
+        ["CUBIC default in Linux", "since kernel 2.6.19 (2006)"]
+      ],
+      "pitfall": "It's tempting to think a lost packet means the network is broken, or that a bigger cut is always safer. In TCP, loss is the normal way the sender learns it has found the limit: a loss-based algorithm deliberately fills buffers until something drops. The tradeoff is that this also fills router queues and adds latency, which is why later algorithms like BBR measure bandwidth and RTT instead, and why on lossy links (like Wi-Fi) where packets drop for reasons other than congestion, loss-based TCP slows down for no reason.",
+      "terms": [
+        ["Congestion window (cwnd)", "How many packets the sender allows itself to have in flight without an acknowledgment."],
+        ["RTT", "Round-trip time: how long a packet takes to reach the other side and the acknowledgment to come back."],
+        ["ssthresh", "Slow-start threshold: the window size where TCP stops doubling and starts growing carefully."],
+        ["AIMD", "Additive increase, multiplicative decrease: grow by a fixed step, shrink by a fraction."],
+        ["Bandwidth-delay product", "Bandwidth times RTT: how much data must be in flight to keep the path fully busy."],
+        ["Duplicate ACK", "An acknowledgment that repeats the same number, telling the sender a packet is missing while later ones arrived."]
+      ],
+      "question": "Two CUBIC flows share a bottleneck, one with a 10 ms RTT and one with a 100 ms RTT. Why does the long-RTT flow get a fairer share than it would under Reno?",
+      "answer": "Reno adds one segment per RTT, so the 10 ms flow grows ten times as often and grabs much more of the link. CUBIC grows the window based on wall-clock time since the last loss, not per RTT, so both flows' windows grow at similar speeds. The short-RTT flow still gets more throughput, since rate is window divided by RTT, but the gap is much smaller than under Reno.",
+      "reading": [
+        {"name": "RFC 9438: CUBIC for Fast and Long-Distance Networks", "url": "https://www.rfc-editor.org/rfc/rfc9438.html"},
+        {"name": "RFC 5681: TCP Congestion Control", "url": "https://www.rfc-editor.org/rfc/rfc5681.html"},
+        {"name": "libxlio README (XLIO_TCP_CC_ALGO)", "url": "https://github.com/Mellanox/libxlio/blob/master/README"}
+      ]
+    }
+  }
+}
