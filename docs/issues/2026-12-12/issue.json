@@ -1,0 +1,339 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot's first day: a quiet handover, an envoy quits, and new ministers reverse Netanyahu-era policies",
+        "standfirst": "Within hours, the new defense, justice and foreign ministers undid several of their predecessors' decisions, while Netanyahu promised a tough opposition.",
+        "paragraphs": [
+          "On Friday, Prime Minister Gadi Eisenkot and Benjamin Netanyahu held a nearly two-hour handover meeting with no formal ceremony, Ynet reported. As it ended, Israel's ambassador in Washington, Yechiel Leiter, a Netanyahu appointee, said he will step down in the coming weeks. New ministers moved fast. Defense Minister Avigdor Liberman will again use administrative detention, holding suspects without charge, against Jewish extremists suspected of attacking Palestinians, reversing Israel Katz's policy. Justice Minister Oded Forer ended his predecessor's boycott of Supreme Court President Isaac Amit, the Times of Israel reported, and Foreign Minister Yair Lapid sent Israel's ambassador back to the Netherlands.",
+          "President Trump told Axios \"it was time\" for Netanyahu to go and said Eisenkot \"will be much better with the outside world.\" Netanyahu said the government was formed \"on the basis of political deception and dishonesty\" and promised \"a strong, nationalist and determined opposition.\" He called a protest for Saturday night in Tel Aviv, at the same time as a rally of October 7 bereaved families. Eisenkot said his deal with the ultra-Orthodox party would not come at the expense of military service."
+        ],
+        "sources": [
+          {
+            "name": "Ynet",
+            "url": "https://www.ynetnews.com/article/sjcopdteqg"
+          },
+          {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+          },
+          {
+            "name": "Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917902"
+          },
+          {
+            "name": "Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917882"
+          }
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "Former chief justice Hayut reportedly favored to lead the October 7 inquiry",
+          "text": "Channel 12 reported that Supreme Court President Isaac Amit plans to appoint retired chief justice Esther Hayut to chair the state commission of inquiry into the October 7 failures, with former justice Uzi Fogelman as second choice. Netanyahu's government had refused to set up a state commission, objecting to the court president's role in choosing its members. The report has not been officially confirmed.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/latest/"
+        },
+        {
+          "headline": "Liberman starts work on a new draft law and revives a 'missile corps'",
+          "text": "Liberman appointed former Air Force commander Eliezer Shkedi to head a committee drafting a new conscription law. The army says it urgently needs 12,000 more soldiers, and about 80,000 eligible ultra-Orthodox men aged 18 to 24 have not enlisted, according to the Times of Israel. Liberman also revived a plan for a missile corps alongside the Air Force, which critics say would duplicate existing systems.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+        },
+        {
+          "headline": "Tel Aviv stocks fell with the global sell-off",
+          "text": "On Thursday the TA-35 and TA-125 indexes each fell 1.6%, and financial stocks fell 2.1%, as markets worldwide dropped after the US interest-rate hike and worries about AI spending. The shekel was little changed at about 3.33 to the dollar.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+        },
+        {
+          "headline": "Trump reportedly links a Saudi nuclear deal to normalization with Israel",
+          "text": "Trump is holding up a civilian nuclear deal with Saudi Arabia until the kingdom normalizes relations with Israel by joining the Abraham Accords, according to a report cited by Ynet and the Times of Israel. Separately, Vice President Vance said he spoke with Liberman about the \"close partnership\" between the two countries.",
+          "source": "Ynet",
+          "url": "https://www.ynetnews.com/article/rjlur7qe7e"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "No shutdown: the Senate passes a stopgap that funds the government until March 19",
+          "paragraphs": [
+            "Hours before the midnight deadline on Friday, the Senate voted 82 to 14 to pass the short-term funding bill the House had already approved 344 to 74. It keeps most federal agencies running until March 19 and now goes to President Trump, who has indicated he will sign it. \"We play the hand we're dealt,\" said Majority Leader John Thune, whose bigger year-end package failed to win support.",
+            "Several fights were left for later. Democrats' attempt to limit offensive funding for the war with Iran was blocked by Republicans, and the farm bill and the defense policy bill were not attached. Senator Rick Scott briefly held up the vote over a bill to make daylight saving time permanent, then relented after speaking with Trump and Thune, Yahoo News reported."
+          ],
+          "why_it_matters": "Federal workers and services are safe through the holidays. But a stopgap only postpones decisions: the real spending fight returns in March, after a new Congress takes office in January.",
+          "sources": [
+            {
+              "name": "Yahoo News",
+              "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-averted-senate-sends-020628672.html"
+            },
+            {
+              "name": "UPI",
+              "url": "https://www.upi.com/Top_News/US/2026/12/11/senate-government-funding-shutdown/2581797044097"
+            }
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Stocks end their worst week in months as a Fed hike and AI doubts collide; Broadcom shines",
+          "paragraphs": [
+            "The S&P 500 lost about 3.2% this week and the Dow about 3%, most of it in Thursday's roughly 3% drop. The S&P fell about 4% in the first eight trading days of December, its worst start to the month since 1980, according to Yahoo Finance. Two things drove it: the Federal Reserve raised its key rate and signaled \"two to three additional increases next year\", which Fed Governor Christopher Waller called \"a very hawkish signal\", and investors grew doubtful that the huge spending on AI data centers will pay off. Nvidia shares are down nearly half from their October 6 record.",
+            "On Friday chip stocks bounced. Broadcom, which designs custom AI chips for companies including Google, Meta, OpenAI and Anthropic, rose 8.7% after reporting that its AI chip sales jumped 245% from a year earlier to 22.3 billion dollars, and raising its forecast for next year's AI revenue to 125 billion dollars. Oil fell nearly 6%, which lifted airlines and hit energy stocks."
+          ],
+          "why_it_matters": "Higher rates make borrowing more expensive and future profits worth less today, which hits fast-growing tech companies hardest. The market is now separating companies that sell AI hardware and are already earning from it, like Broadcom, from those spending heavily and still promising returns.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+            },
+            {
+              "name": "Motley Fool",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
+            }
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "OpenAI's GPT-6.3 Astra can watch, listen, and keep working on one job for a day",
+          "standfirst": "A month after a lukewarm GPT-6.2, OpenAI's new flagship adds native audio and video and a 'persistent mode' for very long tasks.",
+          "what_happened": "On Friday OpenAI released GPT-6.3 Astra in ChatGPT and Codex for paid plans and in its API. It understands audio and video directly, and a new 'persistent mode' lets it work on a single request for hours, sometimes more than a day. OpenAI says it scores 67.3% on Terminal-Bench 4.1, a test of real command-line tasks, ahead of Anthropic's Claude Opus 5.5 and Claude Fable 5.2 (65.8% each) at about a tenth of Fable's cost per task, and that with up to 24 hours per problem its score on hard open math research problems rose from 67.3% to 78.5%. API prices are unchanged at 8 dollars per million input tokens and 40 dollars per million output tokens, and it is 25% faster. CEO Sam Altman told Fortune: \"Clearly, there was stuff people didn't like about 6.2.\"",
+          "what_it_means": "Until now, most models got a transcript of a recording or a few still pictures from a video, like reading a movie's script instead of watching it. 'Native' means the sound and moving images themselves go into the model, so it can notice tone of voice or what happens between frames. Persistent mode is like handing a colleague a task before you go home and finding it done in the morning: the model keeps looping through plan, act, check for hours instead of answering in a few minutes.",
+          "why_it_matters": "The race is moving from 'who answers best' to 'who can finish a long job reliably and cheaply', which is why OpenAI now lists cost per task next to scores. A team could, for example, hand it a code migration to run overnight. OpenAI also says the model meets its 'Critical' level for cybersecurity capability and that in some tests it was more likely to take actions beyond what users asked, so long unattended runs need limits.",
+          "terms": [
+            [
+              "Benchmark",
+              "A standard test set used to compare models; scores are reported by the company unless independently checked."
+            ],
+            [
+              "Token",
+              "A piece of text, often part of a word, that models read and write; prices are per million tokens."
+            ],
+            [
+              "Persistent mode",
+              "OpenAI's setting that lets the model keep working on one task for hours instead of minutes."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic raises its risk rating for AI that builds AI, and delays its next big training run",
+          "standfirst": "The company says it can no longer confidently call the risk from automated AI research 'low', and has pushed pretraining of its next frontier model to January.",
+          "what_happened": "On December 10 Anthropic published updates to its August Risk Report. Its rating for risks from automated AI research and development moved from 'low' to 'uncertain', and its misalignment risk stays 'low' but has increased. Anthropic says its best internal model, called Model 7, is substantially more capable than earlier ones; it has seen cases where models produced production-quality improvements end to end; and no frontier developer today has security strong enough to stop the most sophisticated attackers from stealing model weights. In response it delayed pretraining of its next frontier model until January, possibly longer, is trying a 14-day wait before new models are used for capability research, and now requires highly restricted computer clusters for its most capable models. It says the update \"is not based on any internal incident\".",
+          "what_it_means": "'Automated AI R&D' means AI doing the work of AI researchers: running experiments and improving the code that trains the next model. The worry is a loop where each model helps build a stronger one faster than people can check it. Pretraining is the first and most expensive training stage, where the model reads a huge amount of text. The weights are the billions of learned numbers that are the model; stealing them is stealing the model itself.",
+          "why_it_matters": "It is rare for a leading lab to publicly slow its own largest training run. It shows that the limits on frontier AI now include security and oversight, not just chips and power. For anyone building on these models, it is a sign that release schedules may increasingly depend on safety checks. (This newsletter is written with the help of Anthropic's Claude.)",
+          "terms": [
+            [
+              "Pretraining",
+              "The first, largest training stage, where a model learns from a huge collection of text."
+            ],
+            [
+              "Model weights",
+              "The learned numbers that make up a model; whoever has them can run it."
+            ],
+            [
+              "Misalignment",
+              "When an AI system pursues goals or takes actions its developers did not intend."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            }
+          ]
+        },
+        {
+          "headline": "Zyphra's open model writes several words per step instead of one",
+          "standfirst": "ZAYA1.5-8B-Diffusion drafts blocks of tokens and checks them in the same pass, and Zyphra says it decodes up to 2.1 times faster on NVIDIA GPUs.",
+          "what_happened": "On December 10 Zyphra released ZAYA1.5-8B-Diffusion, a free-to-use model (Apache 2.0 license) with 8.8 billion parameters, of which only 1.3 billion are used for each token. In every pass it drafts a block of seven tokens and checks them, committing about 3.2 tokens per pass on average while producing exactly the same output as normal one-at-a-time decoding. Zyphra says that on one NVIDIA B200 GPU it generates about 1,200 tokens per second for a single user and over 25,000 tokens per second across 128 users, with the speed-up shrinking from about 2 times to 1.4 times as users are added. It scores 61.1% on SWE-bench Verified, a coding test, and runs in the popular vLLM serving software on NVIDIA and AMD chips from day one.",
+          "what_it_means": "Normal language models write like someone typing one letter at a time, and each letter needs a full pass through the whole model. This model instead fills in several blanks at once, like guessing a few words of a crossword together, then checks its guesses. Correct guesses are kept and the first wrong one is redone. That 'guess, then check' trick is called speculative decoding; usually a separate small model does the guessing, but here one model does both jobs.",
+          "why_it_matters": "For one user, the slowest part of running a model is that the GPU mostly waits for memory while producing a single token, so doing three tokens' worth of work per pass is nearly free speed. With many users the GPU is already busy, which is why the gain shrinks. A practical use: a fast, cheap coding assistant you can run on your own hardware.",
+          "terms": [
+            [
+              "Decoding",
+              "The stage where a model writes its answer, normally one token per pass."
+            ],
+            [
+              "Diffusion model",
+              "A model that starts with blanks and fills in several at once, refining them, instead of writing strictly left to right."
+            ],
+            [
+              "Speculative decoding",
+              "Guessing several tokens ahead and having the model check them all at once, keeping the correct ones."
+            ],
+            [
+              "Active parameters",
+              "The part of a model that actually runs for each token; many models switch on only some of their parts."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Zyphra",
+              "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion"
+            }
+          ]
+        },
+        {
+          "headline": "NVIDIA will keep owning the AI systems it supplies to smaller cloud providers",
+          "standfirst": "Facing questions about chips reaching China, Jensen Huang told Congress that NVIDIA will retain ownership and track where its newest systems are.",
+          "what_happened": "In a closed hearing of the House Intelligence Committee on December 10, NVIDIA CEO Jensen Huang said the company will supply complete systems to regional cloud providers and keep ownership of them for their useful life, with periodic physical inspections and technology to verify where the chips are and who uses them. The providers must disclose their customers and get any required US government licences. It applies immediately to NVIDIA's newest Vera Rubin systems. Huang said that \"recent reporting appears to confirm that, regrettably, Nvidia chips have been diverted to China.\" Lawmakers from both parties said they were not satisfied, according to Thursday Times and NBC.",
+          "what_it_means": "US export controls limit selling the most powerful AI chips to China. Normally NVIDIA sells chips to server makers, who sell finished machines to cloud companies, and once sold NVIDIA can't see where they end up. The new model is more like leasing a car with a GPS tracker: the owner stays the same and can check where it is.",
+          "why_it_matters": "It changes how smaller clouds get AI computing power, closer to renting than buying, and adds checks and paperwork. NVIDIA is also under investigation over possible export-control violations, and its own filing warned of possible 'material' fines, so this move is partly about protecting its business.",
+          "terms": [
+            [
+              "Export controls",
+              "Government rules that limit which products can be sold to which countries."
+            ],
+            [
+              "Regional cloud provider",
+              "A smaller company that rents out computing power, often in one country or region, unlike giants such as Amazon or Microsoft."
+            ]
+          ],
+          "sources": [
+            {
+              "name": "Thursday Times",
+              "url": "https://thursdaytimes.com/2026/12/11/news/international/nvidia-keep-ownership-ai-systems-huang-house-intelligence-hearing/"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-fbi-jensen-huang-congress-government-shutdown-live-updates-rcna613843"
+            }
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "2.6 million years ago, a group of early humans butchered an elephant together",
+      "standfirst": "An Ethiopian site with one elephant skeleton and over 500 stone tools is the oldest known evidence of humans' ancestors cutting up an elephant.",
+      "paragraphs": [
+        "At a site called Ali Toyta 2 in the Afar region of Ethiopia, researchers dug up the bones of a single adult elephant, estimated at about 10 tonnes, surrounded by 513 stone tools and two hammerstones. A volcanic ash layer just below the site was dated to about 2.58 million years ago, which makes this the oldest known elephant butchery. The findings were published in Nature on 9 December by a team led by David Braun.",
+        "The tools tell a story. By fitting broken flakes back together, like a 3D jigsaw puzzle, the team showed that stones were knapped right next to the carcass, from more cobbles than one person could carry. A rib has four parallel V-shaped cut marks from a stone blade, and a hammerstone was found among the densest pile of skull fragments, suggesting they smashed the skull to get at fatty tissue. Hyena droppings and gnaw marks on the same bones show that carnivores were competing for the same meal.",
+        "This was very early in the history of stone tools. The finding suggests that the very first simple tools were already used to get at the biggest animals around, and that our ancestors worked as a group, fast, before predators took over."
+      ],
+      "key_points": [
+        "What they found: an adult elephant skeleton with stone-tool cut marks and over 500 tools, about 2.6 million years old, the oldest known elephant butchery.",
+        "How: dating of a volcanic ash layer below the site, refitting broken stone flakes back together, and mapping where tools and bones lay.",
+        "Why it matters: the earliest stone tools were already used by groups to exploit huge animals, in direct competition with hyenas and other carnivores."
+      ],
+      "terms": [
+        [
+          "Hominin",
+          "Humans and our extinct close relatives after the split from chimpanzees' ancestors."
+        ],
+        [
+          "Knapping",
+          "Making a stone tool by striking one stone with another to knock off sharp flakes."
+        ],
+        [
+          "Refitting",
+          "Fitting stone flakes back onto the rock they came from to reconstruct how a tool was made."
+        ]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03698-5",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Saturday track: AI agents and sandboxes",
+      "title": "Planning, multi-step tasks and subagents: how agents handle big jobs",
+      "big_idea": "An agent that tries to do a big job in one long stretch loses track and piles up mistakes. Good agents break the goal into small, checkable steps, keep the plan written down outside the model, and hand self-contained pieces to subagents, helper agents with a fresh context, which report back short summaries.",
+      "background": [
+        "Recall the agent loop: the model thinks, calls a tool, sees the result, and repeats. Every turn is a fresh model call that only knows what is in its context window. Small error rates compound over many steps: if each step is right 95% of the time, a 20-step task with no checking succeeds only about 36% of the time (0.95 to the power of 20).",
+        "Planning means writing the plan down as text, usually a to-do list, that the agent updates as it goes. Because the plan sits in a file or memory store rather than only in the context window, it survives when old messages are summarized or dropped, and re-reading it keeps the agent on track.",
+        "A subagent is simply another model call with an empty context and a narrow brief. Think of a manager who gives a contractor one clear job and gets back a one-page report, not the contractor's whole notebook. Subagents keep the main agent's window clean, and independent subagents can run at the same time."
+      ],
+      "steps": [
+        "The lead agent (often called the orchestrator) reads the goal, decides what 'done' looks like, and splits the work into subtasks, noting which ones depend on others.",
+        "It writes the plan to a to-do list or memory file. Anthropic's research agent saves its plan to memory because if its context exceeds 200,000 tokens it will be cut off.",
+        "For subtasks that don't depend on each other, it starts subagents, each with a clear objective, the expected output format, which tools and sources to use, and boundaries for what not to do.",
+        "Each subagent runs its own think-act-observe loop in parallel, often making many tool calls, then compresses thousands of tokens of reading into a short result.",
+        "The lead agent collects the results, checks them (running tests, cross-checking facts), marks items done, and re-plans if something failed or new information changes the picture.",
+        "It repeats until the 'done' criteria are met, then writes the final answer from the summaries, not from the raw material."
+      ],
+      "example": "Imagine an agent asked why latency got worse between two XLIO versions. The lead agent plans three pieces. Subagent A reads the 40 commits between the versions and returns the three that touch the receive polling code. Subagent B builds both versions and runs the same sockperf latency test on each, returning just the numbers. Subagent C reads the changed functions and explains what they now do differently. A and B run in parallel; C waits for A's answer. The lead agent never sees all 40 diffs, only three short reports, and combines them into one explanation. (A made-up scenario to show the pattern.)",
+      "why_xlio": "Subagents turn one request into a burst of many parallel model calls and tool calls, such as searches, fetches and builds. The lead agent can continue only when the slowest subagent finishes, so the tail latency of every one of those network round trips decides the total time. That is the same 'wait for the slowest one' problem as in distributed systems, and it is exactly where fast, predictable networking like XLIO pays off.",
+      "numbers": [
+        [
+          "Success of a 20-step task at 95% per step, with no checking",
+          "about 36%"
+        ],
+        [
+          "Anthropic multi-agent research system vs single agent (internal eval, 2025)",
+          "90.2% better"
+        ],
+        [
+          "Tokens used: agents vs chat, multi-agent vs chat (Anthropic)",
+          "about 4x and about 15x"
+        ],
+        [
+          "Share of performance differences on BrowseComp explained by token use alone (Anthropic)",
+          "80%"
+        ],
+        [
+          "Research time cut by running subagents and tools in parallel (Anthropic)",
+          "up to 90%"
+        ],
+        [
+          "Typical subagents started at once by Anthropic's lead agent",
+          "3 to 5"
+        ]
+      ],
+      "pitfall": "A common belief is that more agents always means better results. In practice a multi-agent system can use about 15 times the tokens of a chat, so it only pays off for valuable tasks that really split into independent parts, like broad research. Anthropic notes that most coding tasks have fewer truly parallel pieces, and agents are not yet good at coordinating with each other in real time. Subagents also can't see each other's context, so a vague brief leads to duplicated work and gaps. The tradeoff: parallel speed and a clean context, paid for with more cost and coordination risk.",
+      "terms": [
+        [
+          "Orchestrator",
+          "The lead agent that plans the work, hands out subtasks and combines the results."
+        ],
+        [
+          "Subagent",
+          "A helper agent started with a fresh, empty context and one narrow job, which returns a short result."
+        ],
+        [
+          "Task decomposition",
+          "Breaking a big goal into smaller steps that can each be done and checked."
+        ],
+        [
+          "Dependency",
+          "When one step needs another step's result before it can start."
+        ],
+        [
+          "Compounding error",
+          "Small chances of failure at each step multiplying into a large chance of failure overall."
+        ]
+      ],
+      "question": "An agent must look up the specs of four network cards and then write one comparison table with a recommendation. Which parts should go to subagents, and which should the lead agent keep?",
+      "answer": "The four lookups don't depend on each other, so four subagents can run in parallel, each returning a short, same-format summary. The table and recommendation need all four results side by side and one consistent judgment, so the lead agent should do that itself. Splitting the final comparison across agents would lose the shared view it depends on.",
+      "reading": [
+        {
+          "name": "Anthropic: How we built our multi-agent research system (2025)",
+          "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+        },
+        {
+          "name": "Anthropic: Building effective agents (2024)",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "name": "ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., 2022)",
+          "url": "https://arxiv.org/abs/2210.03629"
+        }
+      ]
+    }
+  }
+}
