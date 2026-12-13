@@ -1,0 +1,157 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "30 arrested as right-wing protesters block Tel Aviv's Ayalon Highway against the new Eisenkot government",
+        "standfirst": "The first big street protest against Prime Minister Gadi Eisenkot shows how sharp the divide over his Arab-backed minority government is, three days after it took office.",
+        "paragraphs": [
+          "On Saturday night, hundreds of right-wing protesters blocked Tel Aviv's Ayalon Highway, the city's main artery, for about five hours, protesting that the new government relies on votes from the Arab party Ra'am. Police used a water cannon and stun grenades to clear the road and arrested 30 people; five officers needed medical attention, the Times of Israel reported. Former national security minister Itamar Ben Gvir, who joined the protest, was hit by the water cannon. Israeli media reported chants of 'Death to Arabs' and an Arab driver's windscreen being smashed.",
+          "Opposition leader Benjamin Netanyahu, who called the protest, said in a video that the 'government of deception' must be opposed, and afterwards wrote on X that he was 'proud' and 'we are just getting started.' Likud MK Yariv Levin said, 'we will bring you down.' Public Security Minister Yair Golan said chants against Arabs are a 'red line' and that police would act against incitement. The government won its confidence vote 58 to 50 on December 10 and holds fewer than the 61 seats of a majority, so it depends on Ra'am's outside support."
+        ],
+        "sources": [
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"},
+          {"name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"}
+        ]
+      },
+      "briefs": [
+        {"headline": "Eisenkot meets the Shin Bet and Mossad chiefs, reportedly wants to replace both", "text": "Eisenkot held his first meetings as prime minister with Shin Bet head David Zini and Mossad head Roman Gofman, both appointed by Netanyahu. According to Haaretz, as reported by the Times of Israel, he did not ask them to resign but wants to replace them. He also held a first work meeting with Defense Minister Avigdor Liberman.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/pms-office-confirms-eisenkots-first-meetings-with-shin-bet-mossad-chiefs/"},
+        {"headline": "Ron Prosor named ambassador to Washington; Egypt and Morocco signal warmer ties", "text": "Eisenkot named veteran diplomat Ron Prosor, now ambassador to Germany, to replace Yechiel Leiter in Washington, and US Ambassador Mike Huckabee said the Trump administration will work with the new government. Egypt's President Sissi reaffirmed his commitment to the 1979 peace treaty, Foreign Minister Yair Lapid held a rare call with his Egyptian counterpart, and Morocco's king said he hopes for a 'new day' in relations.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/eisenkot-taps-veteran-diplomat-as-new-ambassador-to-us-after-netanyahu-appointee-quits/"},
+        {"headline": "Strikes in Gaza reportedly kill 15; IDF says it targeted terror operatives", "text": "Palestinian media reported at least 15 people killed in Israeli strikes, including a girl and a pregnant woman. The IDF said it killed eight Hamas operatives over the past day and targeted four more overnight, and that three operatives were killed after crossing the ceasefire's 'Yellow Line.'", "source": "Times of Israel", "url": "https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted/"},
+        {"headline": "24 arrested over a deadly family feud in the Negev town of Ar'ara", "text": "Police said they arrested 24 suspects over shootings and violence in the Bedouin town of Ar'ara in the Negev, a day after a man was shot dead there. Crime in Arab communities is one of the issues Public Security Minister Golan has said he will prioritize.", "source": "Haaretz", "url": "https://haaretz.com/israel-news/israel-crime/2026-12-12/ty-article/.premium/police-arrest-24-following-deadly-feud-in-southern-israeli-bedouin-town/000001a2-6b16-d6f3-aff7-7ff788290000"}
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Trump says Putin agreed to two short holiday ceasefires in Ukraine, plus a big prisoner swap",
+          "paragraphs": [
+            "After a 45-minute phone call with Vladimir Putin on Friday, President Trump announced that Russia agreed to stop fighting in Ukraine from December 31 to January 2 and again from January 6 to 8, around New Year and Orthodox Christmas. The Kremlin confirmed the two pauses and said Putin proposed them. Trump said the two leaders also finalized a prisoner exchange agreed earlier in Abu Dhabi: 3,404 prisoners in total, half from each side.",
+            "Ukraine's President Zelensky said after a 50-minute call with Trump and US officials that he supports the ceasefire but wants it to also cover December 24 to 26. Trump said those dates are 'being considered by both sides,' but the Kremlin's announcement did not include them. Putin has repeatedly rejected a permanent ceasefire."
+          ],
+          "why_it_matters": "It is a few days of quiet, not peace: the war continues before and after. But a prisoner swap of this size brings thousands of people home, and short truces are sometimes used to test whether each side keeps its word before bigger talks.",
+          "sources": [
+            {"name": "NBC News", "url": "https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095"},
+            {"name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Google DeepMind's AlphaFold Kinome predicts which 'switch' enzyme flips which protein",
+          "standfirst": "An AI model fills in a map of the cell's signaling wiring that is more than 95% blank, and the predictions are free for research.",
+          "what_happened": "On December 10 Google DeepMind and EMBL-EBI released AlphaFold Kinome, a model built on AlphaFold 3, together with more than 150 million predictions for six species (human, mouse, fruit fly, a worm and two yeasts) in the free AlphaFold Database, for non-commercial use. For each spot on a protein that gets a chemical tag, it ranks all candidate kinases from most to least likely. DeepMind says the true kinase typically lands in the top 12, compared with the top 33 for today's lab screening method, and in fission yeast, which the model was never trained on, it ranked the true kinase at a median of 4 out of 109. In a test with Paul Nurse's lab at the Francis Crick Institute, switching off one predicted kinase made its predicted targets lose their tags within minutes.",
+          "what_it_means": "Your cells pass messages using tiny chemical tags. Enzymes called kinases stick a phosphate group onto a specific spot of another protein, and that tag works like a light switch: it turns the protein on or off. Scientists know where hundreds of thousands of these tags sit, but for over 95% of them they don't know which kinase put the tag there. The model looks at the 3D shapes of a kinase and its target together and guesses who did it. It doesn't replace the experiment; it shrinks the list of suspects a lab has to test.",
+          "why_it_matters": "Many cancers are driven by kinases that are stuck in the 'on' position, and many cancer drugs are kinase blockers. A researcher who sees an odd tag in a tumor sample can now look up a ranked shortlist of likely kinases and test three or four instead of dozens, which DeepMind says can shorten screening from months to days. These are DeepMind's own benchmarks; independent checks will come as labs use the data.",
+          "terms": [
+            ["Kinase", "An enzyme that attaches a small chemical tag (a phosphate) to another protein, switching it on or off."],
+            ["Phosphorylation", "The act of adding that phosphate tag; it is one of the main ways cells pass signals."],
+            ["AlphaFold", "DeepMind's AI that predicts the 3D shape of proteins from their recipe of amino acids."],
+            ["Median rank of 4", "In half the cases the correct kinase was among the model's top four guesses."]
+          ],
+          "sources": [
+            {"name": "Google DeepMind", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"},
+            {"name": "EMBL", "url": "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/"}
+          ]
+        },
+        {
+          "headline": "A paused data center in West Virginia exposes the debt behind the AI build-out, and NVIDIA's role in it",
+          "standfirst": "Nscale stopped work on a campus meant to serve Anthropic while it looks for money, and NVIDIA's own filing warns more partners may struggle.",
+          "what_happened": "Nscale, a London-based, NVIDIA-backed cloud company, began a managed ramp-down of construction at its Monarch campus in West Virginia, planned at 1.38 gigawatts in its first phase, while it closes project financing; it expects new financing in the first quarter of 2027. About a third of that first phase was to serve Anthropic. In a quarterly filing (10-Q), NVIDIA said such partners 'have experienced, and may continue to experience, delays' in raising capital and in securing land and power, and listed up to 9.5 billion dollars in guarantees it has given to back their leases, power and systems. CFO Colette Kress said NVIDIA will be more 'selective' in these deals, Fortune reported.",
+          "what_it_means": "A new kind of company, called a neocloud, rents out GPU computers to AI labs. To build a data center it borrows huge sums, buys NVIDIA chips with the money, and repays the loan from the rent. Lenders feel safer when NVIDIA promises to cover some of the debt if the neocloud fails, so NVIDIA is both the seller and, partly, the guarantor. When financing stalls, the building stops, even with a big customer signed up. As a Baird analyst put it, a large customer contract 'is not equivalent to funded data center construction.'",
+          "why_it_matters": "Most of the world's new AI computing is being built this way, on borrowed money. If lending tightens, AI labs could get compute later and more expensively, and NVIDIA carries some of the risk. This helped drive this week's sell-off in AI stocks. A practical takeaway: when a company announces 'gigawatts' of capacity, check whether the financing is closed and the power is connected before counting it.",
+          "terms": [
+            ["Neocloud", "A newer cloud company that mainly rents out GPU servers for AI, such as CoreWeave, Nebius or Nscale."],
+            ["Gigawatt", "A billion watts of electric power; 1.38 gigawatts is roughly what a million homes might draw."],
+            ["10-Q", "The quarterly financial report US public companies must file, including warnings about risks."],
+            ["Credit guarantee", "A promise to repay someone else's debt if they can't, which makes lenders willing to lend."]
+          ],
+          "sources": [
+            {"name": "Fortune via Yahoo Finance", "url": "https://finance.yahoo.com/technology/ai/articles/nscale-data-center-stall-first-100000275.html"},
+            {"name": "Reuters via Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"}
+          ]
+        },
+        {
+          "headline": "Google's new Gemini Transcribe models turn speech into text in about 90 languages",
+          "standfirst": "One model is for live calls and voice agents, the other for long recordings of up to eight hours.",
+          "what_happened": "Google released two speech-to-text models. Gemini Transcribe Live 1 transcribes in real time in 88 languages and is aimed at voice agents and noisy phone calls. Gemini Transcribe 1 works on recordings in 93 languages, handles up to eight hours of audio, and can tell apart up to eight speakers in shorter meetings. Both detect the language automatically and accept a list of up to 1,000 custom words. Google says Transcribe 1 is about 30% faster than the previous model and that the live model ranked first for streaming on the Voice Arena benchmark. They are in the Gemini API and are coming to the Gemini app, Chrome and YouTube captions.",
+          "what_it_means": "Speech-to-text, or transcription, is the step that lets a computer 'hear'. A voice assistant first turns your words into text, then the language model reads the text. Live transcription has to guess each word within a fraction of a second, before you finish the sentence, which is much harder than transcribing a finished recording. Custom vocabulary lets you tell the model 'these words exist', so it writes 'XLIO' or 'ConnectX' instead of a similar-sounding common word.",
+          "why_it_matters": "Better transcription quietly improves everything built on it: captions, meeting notes and voice agents that answer phone calls. A team could record an hour-long design review, get a transcript that knows its product names and who said what, and hand it to a language model to pull out decisions and action items. Accuracy figures are Google's own claims.",
+          "terms": [
+            ["Speech-to-text", "Software that converts spoken audio into written words."],
+            ["Word error rate", "The share of words a transcription gets wrong; lower is better."],
+            ["Voice agent", "An AI system you talk to by voice, for example one that answers a customer support line."]
+          ],
+          "sources": [
+            {"name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"},
+            {"name": "Android Authority", "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "Humpback whales keep cool in the tropics by using their giant flippers as radiators",
+      "standfirst": "Thick blubber keeps humpbacks warm in Alaska, so how do they avoid overheating in Hawaii? By sending warm blood to their fins and tail.",
+      "paragraphs": [
+        "Humpback whales spend summer feeding in icy waters such as Alaska's and winter giving birth in warm waters such as Hawaii's. Their thick layer of fat, called blubber, is great for the cold but makes overheating a risk in the tropics. A study led by William Gough and Lars Bejder at the University of Hawaii at Manoa, published in the Journal of Experimental Biology and covered by Nature, found how they cope: their huge flippers and tail fluke work like a car's radiator.",
+        "The team used nearly 6,000 drone photos of humpbacks off Hawaii and Southeast Alaska to measure body shapes and the surface area of the fins. Because the fins are thin, have no thick blubber and have a lot of surface, they estimate that the flippers and flukes account for almost 80% of the heat a whale can lose. Whales can control how much blood flows near the fin surface: in Hawaii they send warm blood there to shed heat, and in polar waters they cut it off to save heat, the way your hands go pale in the cold. Calves, with their oversized flippers, could lose heat almost five times faster than adults in cold water, which the researchers worry could cost growing calves energy."
+      ],
+      "key_points": [
+        "What they found: a humpback's flippers and tail can shed almost 80% of the heat the whale is able to lose, so they act as adjustable radiators.",
+        "How: by measuring about 6,000 drone photos of whales in Hawaii and Alaska and calculating body and fin surface areas and heat flow.",
+        "Why it matters: it explains how one animal can live in both polar and tropical seas, and flags that calves pay an energy cost in cold water."
+      ],
+      "terms": [
+        ["Blubber", "A thick layer of fat under a whale's skin that holds in body heat."],
+        ["Fluke", "The wide, flat tail of a whale."],
+        ["Thermoregulation", "How an animal keeps its body at the right temperature."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-03995-z",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Sunday track: XLIO and kernel bypass",
+      "title": "LD_PRELOAD: how XLIO slips under an unmodified app",
+      "big_idea": "Most Linux programs don't talk to the kernel directly; they call functions like socket() and send() in a shared library that is connected to the program when it starts. LD_PRELOAD tells the loader to connect XLIO's library first, so the app's socket calls land in XLIO instead of the normal path, without changing or recompiling the app.",
+      "background": [
+        "A program is rarely one self-contained file. Common functions, like printf(), socket(), send() and recv(), live in shared libraries, files ending in .so such as libc.so.6. When you start a program, a small helper called the dynamic linker (ld.so) runs first. It loads the libraries the program needs and connects each function name the program uses to the code that implements it. This connecting step is called symbol resolution: a symbol is simply a name, like 'send', and resolving it means finding its address.",
+        "The linker looks for a name in a fixed order and takes the first match. LD_PRELOAD is an environment variable that lists extra libraries to load before all others. Because they come first in the search, any function they define wins over the same-named function in libc. It's like putting your own sticky note at the top of a phone book: anyone who looks up 'send' finds your number first.",
+        "Remember from earlier lessons that libc's send() is a thin wrapper that makes a system call into the kernel, where the TCP/IP stack does the work. If a different library answers to the name 'send' first, the app never reaches the kernel for that call, and that is the door XLIO walks through."
+      ],
+      "steps": [
+        "You start the app as LD_PRELOAD=libxlio.so ./server. The shell puts the variable into the new process's environment.",
+        "The dynamic linker starts, reads LD_PRELOAD, and loads libxlio.so first, before libc and the app's other libraries. XLIO's start-up code runs, prints its banner (version, command line, log level set by XLIO_TRACELEVEL) and finds the NVIDIA NICs it can drive.",
+        "The linker resolves the app's function names. For socket, bind, connect, send, recv, epoll_wait and the rest of the socket API, the first definition it finds is XLIO's, so the app's calls are wired to XLIO.",
+        "XLIO still needs the real libc functions for things it doesn't accelerate. It asks the linker for 'the next definition after mine' using dlsym(RTLD_NEXT, \"send\"), and keeps those pointers.",
+        "The app calls socket(). XLIO's version runs, checks whether the socket can be offloaded (for example, TCP or UDP over an interface on a supported NVIDIA NIC) and either creates its own user-space socket or passes the call to the saved libc function.",
+        "From then on, send() and recv() on an offloaded socket go straight into XLIO's user-space TCP/IP stack, which writes descriptors to the NIC's rings and polls its completion queues, with no system call. Calls on other sockets, files and pipes still go to the kernel as usual."
+      ],
+      "example": "A trading firm runs a market-data server it bought as a compiled binary, with no source code. An engineer starts it as LD_PRELOAD=libxlio.so ./mdserver, sees the XLIO banner at the top of the log, and the UDP multicast feed on the ConnectX port is now received by XLIO in user space. The same process still writes its log files and talks to a local database over a Unix socket through the kernel, because XLIO hands those calls to the real libc. Benchmarks use the same trick: LD_PRELOAD=libxlio.so sockperf server -i 11.4.3.3 measures XLIO latency with the unchanged sockperf tool.",
+      "why_xlio": "LD_PRELOAD is what makes XLIO 'transparent': customers get kernel bypass without rewriting their application against a new API such as DPDK's. The cost is that XLIO must faithfully reproduce the full behavior of the socket API, including blocking and non-blocking modes, epoll, error codes and fork(), because the app was written for the kernel's semantics.",
+      "numbers": [
+        ["Order of preloaded libraries", "Loaded before all others, left to right as listed in LD_PRELOAD (man ld.so)"],
+        ["System-wide preload file", "/etc/ld.so.preload, applies to every program; LD_PRELOAD entries load first"],
+        ["Cost of the interception itself", "One ordinary function call; the name is resolved once (at start-up or first call), not per packet"],
+        ["Run command from the XLIO docs", "LD_PRELOAD=libxlio.so <app> (libxlio-debug.so for verbose logging)"]
+      ],
+      "pitfall": "A common belief is that LD_PRELOAD works on any program. It doesn't. A statically linked binary has no dynamic linker step, so there is nothing to preload into. Programs that make system calls directly, without going through libc (the Go runtime does this for much of its networking), skip the wrapper XLIO replaced. And for set-user-ID programs the loader runs in a secure mode that ignores preload paths containing slashes, so a normal user can't inject code into a program that runs with higher privileges. Tradeoff: transparency is convenient, but bugs can be subtle, because XLIO is now responsible for matching every detail of kernel socket behavior.",
+      "terms": [
+        ["Shared library (.so)", "A file of reusable code that many programs load at start-up instead of each carrying its own copy."],
+        ["Dynamic linker (ld.so)", "The small program that runs before your app, loads its shared libraries and connects function names to their code."],
+        ["Symbol", "The name of a function or variable, like send, that the linker looks up."],
+        ["LD_PRELOAD", "An environment variable listing libraries to load first, so their functions override same-named ones."],
+        ["RTLD_NEXT", "A special value for dlsym() meaning 'find the next definition of this name after my library', used to call the original function."],
+        ["Statically linked", "A program with all its library code copied in at build time, so nothing is loaded or swapped at start-up."]
+      ],
+      "question": "You run a program with LD_PRELOAD=libxlio.so, the XLIO banner appears, but the traffic still goes through the kernel. Name two possible reasons.",
+      "answer": "XLIO loaded (the banner proves the preload worked), so the question is whether the calls reached it and whether it chose to offload them. Either the program bypasses libc's socket functions, for example by making raw system calls as the Go runtime does, so XLIO's replacements are never called; or the sockets don't qualify for offload, for example the traffic uses an interface that isn't on a supported NVIDIA NIC, or loopback, so XLIO passes the calls to the real libc functions it found with RTLD_NEXT.",
+      "reading": [
+        {"name": "NVIDIA XLIO documentation: Running XLIO", "url": "https://networking-docs.nvidia.com/xlioswum/361/xlio-run"},
+        {"name": "ld.so(8) manual page: LD_PRELOAD", "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html"},
+        {"name": "dlsym(3) manual page: RTLD_NEXT", "url": "https://man7.org/linux/man-pages/man3/dlsym.3.html"}
+      ]
+    }
+  }
+}
