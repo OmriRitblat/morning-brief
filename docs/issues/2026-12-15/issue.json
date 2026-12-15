@@ -1,0 +1,195 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Cabinet unanimously approves a state commission of inquiry into October 7; Netanyahu calls it a 'political cover-up'",
+        "standfirst": "Israel's highest form of official investigation will look at a decade of decisions, including those of the current prime minister.",
+        "paragraphs": [
+          "At its first regular meeting on Monday, Prime Minister Gadi Eisenkot's cabinet unanimously approved a state commission of inquiry into the October 7, 2023 Hamas attack, according to the Times of Israel. The five members, including the chair, will be chosen by Supreme Court President Isaac Amit, not by the government. The commission will examine Israel's Gaza policy and security doctrine from the end of the 2014 Gaza war until January 26, 2026, when the remains of the last hostage, Ran Gvili, were returned. Topics include intelligence, military readiness, Qatari money into Gaza, and hostage efforts. Ynet reports a budget of 125 million shekels, an interim report due within a year and a final one within two.",
+          "Eisenkot said Israel cannot erase past failures but can learn from them, and noted the inquiry covers his own years as army chief. Opposition leader Benjamin Netanyahu told his Likud faction it was 'a political cover-up commission whose conclusions are predetermined.' Bezalel Smotrich said he would seek to dissolve it by law. Opposition party leader Naftali Bennett and President Isaac Herzog welcomed it, as did Kibbutz Nir Oz. Likud MK Talik Gvili, Ran Gvili's mother, criticized it."
+        ],
+        "sources": [
+          {"name": "Times of Israel live blog, Dec 14", "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"},
+          {"name": "Ynet", "url": "https://www.ynetnews.com/article/rkgalu6eml"},
+          {"name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/14/government-approves-October-seventh-attack-inquiry/4961797252710"}
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "Knesset repeals the law that made the attorney general's opinions non-binding",
+          "text": "The Knesset voted 59-40 to repeal a law passed by Netanyahu's coalition in July, which was due to take effect in January, the Times of Israel reports. That law would have let ministers ignore the attorney general's legal opinions, which are currently binding, and given the government effective control over appointing and firing her. Last week the Knesset also repealed the law that changed how judges are selected.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+        },
+        {
+          "headline": "First confirmed Israeli strike in Lebanon under the new government",
+          "text": "The IDF says its air force bombed Hezbollah sites in eastern Lebanon, including a missile factory. It is the first confirmed strike there since Eisenkot took office. Separately, Syria's government urged the new Israeli government to reverse what it called the previous government's 'escalation.'",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+        },
+        {
+          "headline": "Eisenkot asks the EU to drop planned sanctions; economy minister says Israel 'cannot survive a sanctions regime'",
+          "text": "Eisenkot asked the European Union to scrap planned sanctions on Israel, and the EU said it is 'ready to reset' ties. Economy Minister Shaul Meridor said Israel's open economy 'cannot survive a sanctions regime' and named settler violence in the West Bank, which he called 'Jewish terror,' as one of the things harming Israel's image.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-14-2026/"
+        },
+        {
+          "headline": "53 rescued from a fire in a Jerusalem high-rise",
+          "text": "Firefighters rescued 53 people from a blaze in the Migdal Ha'ir tower on Ben Yehuda Street; 23 needed treatment, two of them in serious condition. The fire service said the building had not passed a fire safety inspection since 2016 and had been warned last month to present its permits by December 20.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "A divided G20 opens at Trump's Doral resort, with Ukraine dominating day one",
+          "paragraphs": [
+            "President Trump opened the G20 leaders' summit on Monday at his Trump National Doral golf resort near Miami. The group's members produce about 85% of the world's economic output. Russia's Vladimir Putin joined by video and said he welcomed a peace treaty with Ukraine; Ukraine's Volodymyr Zelenskyy was not invited. Trump urged both sides to end the war, while Italy's Giorgia Meloni said Russia's invasion had dealt 'the hardest blow to global growth and peace in recent years.' On AI, Finland's President Alexander Stubb warned of an AI catastrophe within six months, while Trump stressed the US winning the AI race.",
+            "Trump also signed a trade deal with India that he said is worth 500 billion dollars, and a trade document with Vietnam; details were not published. The summit ends today, Tuesday, with Trump hosting China's Xi Jinping for dinner. The White House said no major announcements are expected, but the US-China trade truce expires on January 10 and Trump has said 'we will extend it.'"
+          ],
+          "why_it_matters": "The G20 is the main forum where the largest economies try to agree on trade, war and technology. A split summit means no common rules on AI, and the Trump-Xi dinner is the next signal for whether tariffs between the two biggest economies stay paused.",
+          "sources": [
+            {"name": "AP via Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/14/global-leaders-weigh-trade-deals-war-and-ai-at-tru/"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"},
+            {"name": "ITV", "url": "https://www.itv.com/news/2026-12-12/at-g20-trump-is-expected-to-dine-with-xi-and-signed-vietnam-trade-deal"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Oracle beats forecasts as its AI cloud grows 146%, but it is burning cash to build data centers",
+          "paragraphs": [
+            "Oracle reported quarterly revenue of 22.1 billion dollars, up 38% from a year ago and above the roughly 21.3 billion analysts expected. Its cloud infrastructure business, which rents computing power, including GPUs, to AI companies such as OpenAI, grew 146%. Adjusted earnings per share were 2.04 dollars against 1.89 expected, helped by a 2.7 billion dollar gain from selling its stake in chipmaker Ampere. The shares rose after hours; they are down nearly half since the start of 2026.",
+            "The worry is money going out. Free cash flow, the cash left after paying for new buildings and equipment, was negative 24.4 billion dollars in the quarter, and debt is approaching 135 billion dollars. Its backlog of signed contracts fell about 4% from last quarter to 638 billion dollars, partly, the company said, because a new US rule on remote access to AI chips forced it to drop some contracts. Earlier on Monday the S&P 500 fell about 1.1% as tech stocks slid."
+          ],
+          "why_it_matters": "Oracle is a test of whether the huge borrowing behind AI data centers will pay off. Strong growth eases fears of an AI slowdown, but the cash burn shows how much risk is riding on AI customers paying their bills.",
+          "sources": [
+            {"name": "The Bay Area Brief (citing CNBC)", "url": "https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026"},
+            {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "OpenAI posts AI-made proofs of the abc conjecture and an extended Riemann hypothesis",
+          "standfirst": "If they hold up, these would be among the biggest results in the history of number theory; for now they are unverified claims.",
+          "what_happened": "On December 12 OpenAI published 12 manuscripts on GitHub claiming proofs of famous open problems, including the abc conjecture and the extended Riemann hypothesis (the claim that the zeros of a whole family of related functions all lie on one line; the original Riemann hypothesis is the simplest case). Nature reports that none has been independently verified. The Riemann result comes with a proof written in Lean, a computer language for proofs. Mathematician Michael Rubinstein of the University of Waterloo checked it: all 1,083 files (about 200,000 lines) compiled, and five independent proof checkers accepted it. He notes that whether the Lean statements say exactly what the real conjecture says is a separate question. Taylor Dupuy of the University of Vermont told Nature: 'If you had asked me a year ago, I would have said this result was 200 years away.'",
+          "what_it_means": "The Riemann hypothesis is about how prime numbers are spread out, and it has been unsolved since 1859. The abc conjecture links the prime factors of two numbers to those of their sum. A Lean check is like a spell-checker for logic: if the file compiles, every step follows from the steps before it, with no hand-waving. What it cannot check is whether the starting statement was written correctly. Mathematicians are now doing that part.",
+          "why_it_matters": "If confirmed, AI would have solved problems that defeated the best mathematicians for over a century. Even before that, it shows a useful pattern: AI writes the proof, a computer checker verifies every step, and humans only have to check that the question was stated correctly. Anthropic and OpenAI are competing on math claims, so expect more of these, and judge each by whether it has been independently checked.",
+          "terms": [
+            ["Conjecture", "A statement mathematicians believe is true but nobody has proved yet."],
+            ["Lean", "A programming language for writing proofs, where a computer checks every logical step."],
+            ["Preprint", "A paper posted publicly before other experts have reviewed it."]
+          ],
+          "sources": [
+            {"name": "Nature", "url": "https://www.nature.com/articles/d41586-026-04079-8"},
+            {"name": "OpenAI math repository", "url": "https://github.com/openai/math/blob/main/history.md"},
+            {"name": "Michael Rubinstein's verification", "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/"}
+          ]
+        },
+        {
+          "headline": "DeepSeek's V4.1 Flash update can now drive a computer and run tools in parallel",
+          "standfirst": "A cheap, open-weight model gets agent skills that were recently limited to top closed models.",
+          "what_happened": "On December 14 DeepSeek released V4.1-Flash-1214, an update to its smallest model, on its app and API at unchanged prices. According to DeepSeek's release notes, it can call several tools at once and can operate a computer in the background, working inside agent tools such as Claude Code and OpenAI's Codex. DeepSeek reports Terminal-Bench 4.1 rising to 61.1 and OSWorld (a test of using desktop apps) to 83.3 on an 82-task subset. VentureBeat reports the weights are free to download under the MIT license, and that the model has 763 billion parameters in total but uses only about 8 to 16 billion for each token. DeepSeek itself says 'a gap remains with leading proprietary models.'",
+          "what_it_means": "An AI agent works in a loop: think, use a tool (run a command, search, click a button), look at the result, repeat. Parallel tool calls mean it can start three searches at once instead of waiting for each, like ordering all your dishes at once instead of one after another. Computer use means the model looks at the screen and clicks and types like a person. It is a mixture-of-experts model: a huge library of specialist parts, of which only a few are used for each word, so it is cheap to run.",
+          "why_it_matters": "Agent abilities are becoming cheap and downloadable. A company can run this model on its own servers (VentureBeat cites four NVIDIA H200 GPUs as a tested minimum) to automate testing or office tasks without sending data to an outside provider. The benchmark scores are DeepSeek's own and some users doubt the jump, so treat them as claims until independent tests appear. US rules restrict DeepSeek products in federal systems.",
+          "terms": [
+            ["Open weights", "The model's trained numbers are published, so anyone can download and run it."],
+            ["Mixture of experts", "A model split into many specialist parts, where only a few are used for each word, which saves computing."],
+            ["Benchmark", "A standard test used to compare models."]
+          ],
+          "sources": [
+            {"name": "DeepSeek release notes", "url": "https://api-docs.deepseek.com/updates/"},
+            {"name": "VentureBeat", "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"}
+          ]
+        },
+        {
+          "headline": "Nanolize: AI agents rewrite bloated code libraries to half the size without breaking them",
+          "standfirst": "A team whose senior author is Song Han, of MIT and NVIDIA, shows that smaller code makes coding agents cheaper too.",
+          "what_happened": "A new paper, 'Nanolize Code with Agents', which The Decoder reports comes from NVIDIA, has an AI agent rewrite an entire open-source library from scratch. First, the original library's tests and its outputs on sample inputs are frozen as 'behavior checks', and the rewrite must pass all of them. Across nine open-source repositories, including Meta's Detectron2 vision library, code size fell 45.3% on average while passing all 715 checks. Across 14 more repositories in seven languages, including C, C++, Rust and Go, it fell 58.8%. Coding agents then working on the slimmer Detectron2 used 36.5% fewer tokens.",
+          "what_it_means": "Software tends to collect extra options, old compatibility code and layers over the years, like a garage full of things you might need someday. An AI agent reading that code has to process all of it, and it pays per token (roughly per word piece). Nanolize keeps only what the tests show is needed and rebuilds it cleanly. The frozen tests are the safety net: they prove the new version behaves like the old one, at least on everything the tests cover.",
+          "why_it_matters": "As more code is written and maintained by agents, code size becomes a running cost. A team could slim down a library before handing it to an agent, cutting its bill and making it easier for both people and AI to understand. The catch is that anything the tests don't cover may quietly disappear, so good tests come first.",
+          "terms": [
+            ["Token", "A small piece of text, about three quarters of a word, that AI models read and are billed by."],
+            ["Regression test", "A check that the software still behaves as before after a change."]
+          ],
+          "sources": [
+            {"name": "arXiv paper", "url": "https://arxiv.org/abs/2612.10354"},
+            {"name": "The Decoder", "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "Bacteria kept growing for 60,000 generations have become record-fast dividers",
+      "standfirst": "When E. coli never runs out of food, evolution makes it split faster, and different cultures find the same genetic tricks.",
+      "paragraphs": [
+        "Most famous evolution experiments with bacteria, like Richard Lenski's, feed them once a day: the cells eat everything, then sit around starving until the next feeding. A Harvard team led by Johan Paulsson did the opposite. They kept E. coli in a turbidostat, a vessel that keeps adding fresh food so the bacteria never stop growing. Over about two years, roughly 60,000 generations, the time it takes one cell to become two dropped from 19 minutes to 16.7 minutes.",
+        "There were surprises. For the first 20,000 or so generations, growth actually slowed: the bacteria evolved to form a slimy film on the vessel's walls, which helped them stay put rather than divide faster. Moving the cultures to fresh vessels every two hours instead of four got rid of the film. The fast cells also grew bigger and, oddly, copied their DNA more slowly. Five separate cultures independently picked up similar mutations, most often one giving resistance to a virus that had been hiding, dormant, in the bacteria's own DNA. The work is a preprint, not yet peer reviewed."
+      ],
+      "key_points": [
+        "What they found: under endless food, E. coli evolved to divide every 16.7 minutes instead of 19, and separate cultures evolved the same solutions.",
+        "How: about 60,000 generations in a continuously fed vessel, with cultures moved every two hours so the bacteria couldn't cheat by forming a film on the walls.",
+        "Why it matters: it probes the physical limit of how fast life can copy itself, and shows evolution can be repeatable and that an experiment's setup can select for traits nobody intended."
+      ],
+      "terms": [
+        ["Generation", "One round of a cell splitting into two."],
+        ["Turbidostat", "A container that keeps adding fresh food and removing some liquid, so bacteria keep growing at full speed."],
+        ["Biofilm", "A slimy layer bacteria build on surfaces to stick together and stay in place."],
+        ["Phage", "A virus that infects bacteria."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04030-x",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Tuesday track: TCP in depth",
+      "title": "Fast retransmit and SACK: how TCP repairs a lost packet without waiting",
+      "big_idea": "When one packet is lost but later ones arrive, the receiver keeps repeating 'I still need byte X', and after three such repeats the sender resends the missing packet right away instead of waiting for a long timer. SACK lets the receiver also say exactly which later pieces it already has, so the sender fills only the holes.",
+      "background": [
+        "TCP numbers every byte it sends. The receiver answers with a cumulative ACK: 'I have everything up to byte N, send N next.' It cannot say 'I also have some bytes after a gap'; a plain ACK only describes the in-order prefix. So if packet 3 of 10 is lost, every ACK sent after packets 4 to 10 arrive still says 'send packet 3 next'. These repeated, identical ACKs are called duplicate ACKs.",
+        "The sender's last-resort tool for loss is the retransmission timeout (RTO). It keeps a timer based on the measured round-trip time (RTT); if no ACK arrives before it expires, it assumes loss, resends and drops its congestion window to one segment. RFC 6298 sets a minimum RTO of 1 second and Linux uses 200 milliseconds, chosen to avoid false alarms. In a data center where the RTT is about 10 microseconds, waiting 200 milliseconds is roughly 20,000 round trips of dead time.",
+        "Duplicate ACKs need care because networks can also reorder packets: packet 4 can simply overtake packet 3. One duplicate ACK might just mean reordering. Several in a row strongly suggest a real loss, and they also prove the network is still delivering packets, so the path is not completely jammed."
+      ],
+      "steps": [
+        "The sender has packets 1 to 10 in flight. Packet 3 is dropped by a full switch queue.",
+        "Packets 4, 5 and 6 arrive. For each, the receiver stores the data in its out-of-order queue and sends an ACK that still asks for packet 3. With SACK, each ACK also carries a SACK block saying 'I also hold the bytes of packets 4 to 6.'",
+        "The sender counts duplicate ACKs. On the third one (the duplicate ACK threshold from RFC 5681), it fast retransmits packet 3 immediately, without waiting for the RTO.",
+        "It enters fast recovery: it cuts the congestion window (Reno halves it, CUBIC multiplies it by 0.7) and sets ssthresh to that, but does not fall back to one segment, because the arriving ACKs show data is still flowing.",
+        "With SACK, the sender keeps a scoreboard of which byte ranges the receiver holds. If packets 3 and 7 were both lost, it sees two holes and resends both in the same round trip, instead of discovering the second loss one round trip later as Reno and NewReno must.",
+        "The retransmitted packet 3 arrives. The receiver now has 1 to 10 in order, delivers them to the application, and sends a single cumulative ACK for all of them. Recovery ends and congestion avoidance continues from the reduced window.",
+        "SACK is agreed during the handshake: each side puts a SACK-permitted option (TCP option kind 4) in its SYN. The blocks themselves travel in option kind 5, each block being a pair of 32-bit sequence numbers marking the start and end of a received range."
+      ],
+      "example": "A storage client sends a 1 megabyte write over a 100 gigabit per second link with a 10 microsecond RTT, about 700 full-size packets. One packet near the start is dropped because two senders burst into the same switch port at once. Behind it, hundreds of packets keep arriving, so duplicate ACKs start coming back within one round trip; after the third, the sender resends the missing packet and the write completes a few tens of microseconds late. Without fast retransmit, if the duplicate ACKs were ignored, the write would sit until the 200 millisecond timer fired, turning a 100 microsecond operation into one thousands of times slower. This is exactly the kind of tail-latency spike, the rare very slow request, that low-latency users notice.",
+      "why_xlio": "XLIO runs its own TCP stack in user space, so counting duplicate ACKs, the retransmission timers and the choice of what to resend are done by XLIO's code inside the application's process, not by the kernel. The lesson for XLIO users is that a timeout is the expensive path: at microsecond RTTs, any loss that falls back to a retransmission timeout costs thousands of round trips. So it pays to avoid drops in the first place (enough receive buffers, a lossless or lightly loaded network) and to understand what loss recovery your stack does when you compare XLIO with a kernel socket.",
+      "numbers": [
+        ["Duplicate ACK threshold for fast retransmit", "3 (RFC 5681)"],
+        ["Minimum RTO", "1 second in RFC 6298; 200 milliseconds in Linux"],
+        ["SACK option kinds", "4 = SACK-permitted (in the SYN), 5 = SACK blocks"],
+        ["Size of one SACK block", "8 bytes: two 32-bit sequence numbers"],
+        ["Maximum SACK blocks per ACK", "4, or 3 when the timestamps option is also used (TCP options are limited to 40 bytes)"],
+        ["Linux setting", "net.ipv4.tcp_sack = 1 (on) by default"]
+      ],
+      "pitfall": "A common belief is that TCP always waits for a timeout to notice loss. In practice most single losses in busy flows are repaired by fast retransmit within about one round trip. The real danger is the opposite case: when there aren't enough packets behind the lost one to produce three duplicate ACKs, such as a small message or the last packet of a request, fast retransmit can't trigger and the sender falls back to the timeout. That is why short request-response traffic suffers most from loss, and why Linux added newer time-based detection (RACK and Tail Loss Probe, RFC 8985) to catch the tail of a burst. The tradeoff: a low duplicate ACK threshold reacts fast but may resend packets that were only reordered; a high one tolerates reordering but reacts slower.",
+      "terms": [
+        ["Cumulative ACK", "A reply that says 'I have everything up to here', without describing anything after a gap."],
+        ["Duplicate ACK", "An ACK that repeats the same 'next byte I need' because a later packet arrived while an earlier one is still missing."],
+        ["RTO (retransmission timeout)", "The timer after which TCP gives up waiting for an ACK and resends."],
+        ["SACK (selective acknowledgment)", "A TCP option that lets the receiver list the byte ranges it already has beyond a gap."],
+        ["Fast recovery", "The phase after a fast retransmit where TCP lowers its sending rate but keeps sending, instead of restarting from one packet."],
+        ["Scoreboard", "The sender's record of which ranges the receiver has reported holding, used to decide what to resend."]
+      ],
+      "question": "A client sends a 2-packet request and the second packet is lost. Will fast retransmit fix it quickly? Why or why not?",
+      "answer": "No. Fast retransmit needs three duplicate ACKs, and those are triggered only by packets that arrive after the lost one. Here nothing follows the lost packet, so no duplicate ACKs are generated, and plain TCP must wait for the retransmission timeout (at least 200 milliseconds on Linux). This is a tail loss; mechanisms like Tail Loss Probe exist to send a probe packet early so the loss is discovered sooner. Recap: TCP uses the packets behind a loss as evidence to resend early, and SACK tells it exactly which holes to fill.",
+      "reading": [
+        {"name": "RFC 5681: TCP Congestion Control (fast retransmit and fast recovery)", "url": "https://www.rfc-editor.org/rfc/rfc5681"},
+        {"name": "RFC 2018: TCP Selective Acknowledgment Options", "url": "https://www.rfc-editor.org/rfc/rfc2018"},
+        {"name": "RFC 6675: SACK-based loss recovery", "url": "https://www.rfc-editor.org/rfc/rfc6675"},
+        {"name": "RFC 8985: RACK-TLP loss detection", "url": "https://www.rfc-editor.org/rfc/rfc8985"}
+      ]
+    }
+  }
+}
