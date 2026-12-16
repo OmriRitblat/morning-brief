@@ -1,0 +1,227 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Eisenkot and Netanyahu clash over who approved Gaza police training, as Hamas balks at destroying its weapons",
+        "standfirst": "The new government's first test on Trump's Gaza plan is a fight over who agreed to what, while the plan itself is stuck on disarmament.",
+        "paragraphs": [
+          "Trump's 20-point Gaza plan calls for an international force to train a new Palestinian police force to replace Hamas's police. Haaretz reported on Monday that Prime Minister Gadi Eisenkot's government had approved letting thousands of vetted recruits leave Gaza to train in Egypt. Eisenkot's office called the report 'completely false' and said the government had not yet discussed the issue. Netanyahu's Likud party accused Eisenkot of 'capitulating' and 'bowing to international pressure,' saying the previous cabinet had withheld approval for the police force. Eisenkot's Yashar party called Likud's claims 'outright lies' and said Netanyahu's cabinet had approved the decisions on foreign forces and police training. The international Board of Peace, which oversees the plan, said Israel agreed to the plan and its framework under Netanyahu and that it does not intend to take part in Israel's domestic political debates.",
+          "The plan is also stuck elsewhere. Three officials told the Times of Israel that Hamas, which agreed in July to hand its weapons to a Palestinian administrative committee for 'decommissioning and storage,' objects to the Board of Peace's intention to destroy them, citing continued Israeli strikes. The international force is expected to start deploying in Rafah by early February. Eisenkot is expected to meet President Trump at Mar-a-Lago next week, according to a US official quoted by Reuters."
+        ],
+        "sources": [
+          {"name": "Times of Israel: Eisenkot denies approving Gaza police training", "url": "https://www.timesofisrael.com/eisenkot-denies-approving-gaza-police-training-after-netanyahu-accuses-him-of-capitulating/"},
+          {"name": "Times of Israel: Hamas balking at plan to destroy weapons", "url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/"},
+          {"name": "Times of Israel: Eisenkot and Trump working on first meeting", "url": "https://www.timesofisrael.com/eisenkot-and-trump-working-on-first-meeting-next-week-to-be-held-at-mar-a-lago/"}
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "EU's Kallas says she will move to drop a proposed condition that could have shut Israel out of Horizon research funding",
+          "text": "Draft rules for the EU's next research program, from 2028, would tie non-EU countries' participation to 'European values,' a condition Israeli officials believed was aimed at Israel. Ynet reports that EU foreign policy chief Kaja Kallas told Foreign Minister Yair Lapid in Jerusalem on Tuesday that she would start a process to withdraw it. Kallas said the two sides have 'an opportunity to put EU-Israel relations on a new footing.'",
+          "source": "Ynet",
+          "url": "https://www.ynetnews.com/article/rky511trx7l"
+        },
+        {
+          "headline": "Anti-government protest in Jerusalem turns violent; Arab drivers attacked",
+          "text": "Protesters against the government's reliance on Arab parties blocked roads at the entrance to Jerusalem on Tuesday night. Ynet reports that rioters attacked an Arab bus driver and damaged an Arab woman's car; police used a water cannon and arrested three people. Separately, Labor Minister Naama Lazimi said protesters outside her Holon home threatened her children, and blamed Netanyahu supporters.",
+          "source": "Ynet",
+          "url": "https://www.ynetnews.com/article/rjc11rz1wxe"
+        },
+        {
+          "headline": "Survey: about 3 million Israelis live in poverty",
+          "text": "The aid group Latet says 3,020,593 Israelis, 29.7% of the population, live in poverty by its measure, up from 28.7% in its 2024 survey, including 1.1 million children. The National Insurance Institute, which counts only income, puts the number at about 2 million.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+        },
+        {
+          "headline": "Finance minister reconsiders withholding Palestinian Authority tax money",
+          "text": "Finance Minister Liran Avisar Ben Horin is re-examining the policy, under his predecessor Bezalel Smotrich, of withholding tax revenues Israel collects for the Palestinian Authority, according to the Times of Israel. The withholding pushed the PA into a financial crisis. Likud and Smotrich have criticized the new government's Gaza and West Bank moves as undermining Israel's gains.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog-december-16-2026/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Minnesota charges a Border Patrol agent with murder in the killing of Alex Pretti",
+          "paragraphs": [
+            "Hennepin County prosecutors charged Border Patrol agent Jesus Ochoa, 44, with two counts of second-degree murder on Tuesday over the January 24 shooting of Alex Pretti, a 37-year-old ICU nurse, during a federal immigration operation in Minneapolis. Prosecutors allege Ochoa fired eight of the ten shots after another agent had already taken Pretti's holstered gun. A judge set bail at 1 million dollars and issued a nationwide arrest warrant; Ochoa is not in custody.",
+            "It is rare for a state to charge a federal officer with murder for actions on duty. The Department of Homeland Security called the charges 'politically motivated retaliation,' and the Justice Department has argued the case belongs in federal court. County Attorney Mary Moriarty said Ochoa 'will return to Minneapolis, and he will face charges here.' His union says it stands behind him."
+          ],
+          "why_it_matters": "The case will test whether states can prosecute federal agents for how they carry out immigration enforcement, a fight likely to reach higher courts.",
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"},
+            {"name": "MPR News", "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"},
+            {"name": "Ynet", "url": "https://www.ynetnews.com/article/hyu9lukwmx"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "New York Fed's Williams says more rate hikes are likely, and blames part of the inflation on AI",
+          "paragraphs": [
+            "A week after the Federal Reserve raised its key rate by a quarter point to 4 to 4.25 percent, New York Fed President John Williams said on Tuesday that further tightening 'will likely be appropriate next year' and that 'inflation is much too high.' He expects inflation to return to the 2 percent target only by 2029. Markets are pricing a high chance of another hike at the January 26 to 27 meeting.",
+            "Williams described a 'two-track economy': AI investment is driving strong spending, while housing and non-AI construction weaken. He called AI-related price pressure 'a persistent driver of inflation.' The Dow has turned negative for 2026, and the S&P 500 is up only about 0.7 percent for the year, according to CNBC."
+          ],
+          "why_it_matters": "Higher rates make borrowing more expensive for homes and companies; a top Fed official naming the AI boom itself as an inflation source is unusual.",
+          "sources": [
+            {"name": "CNBC: Williams on rate hikes and AI", "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"},
+            {"name": "CNBC: market recap", "url": "https://www.cnbc.com/2026/12/15/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "NVIDIA releases Nemotron 3.5 Decision, a small open model that answers questions with probabilities instead of text",
+          "standfirst": "A new kind of model is spreading inside AI agents: one that doesn't write, it just chooses, fast.",
+          "what_happened": "On December 15 NVIDIA released Nemotron 3.5 Decision, an open-weight, 8-billion-parameter model. You give it a state (for example a support ticket or a tool call an agent wants to make), a question and a list of options, and it returns a probability for each option, with no generated text. NVIDIA says it takes about 18 milliseconds per decision on one RTX PRO 6000 GPU. Partner claims include Thoughtworks catching 59 of 66 hidden prompt injections in a banking test, and SAP getting 98.7% of 4,062 invoice decisions right. The same day, Google released Gemini Decision 2, a closed decision model priced at 10 cents per million input tokens with output free. TechCrunch reports that decision models, led by a startup's model called Jev, made up about a quarter of requests on Vercel's AI gateway in November.",
+          "what_it_means": "A normal chatbot model writes its answer one word at a time, which is slow and costly. But many steps inside an AI agent are really multiple-choice: Is this email spam? Is this command safe to run? Which tool should handle this? A decision model reads the input once and scores the options in a single step, like a judge holding up a score card instead of writing an essay. Because it outputs a confidence, an agent can act on clear cases and hand unclear ones to a bigger model or a person.",
+          "why_it_matters": "It makes safety checks cheap enough to run before every agent action. For example, a coding agent could ask 'does this shell command delete data or leak secrets?' in a few milliseconds before running it. Because the weights are open, a company can fine-tune it on its own labels and run it on its own GPUs.",
+          "terms": [
+            ["Open weights", "The model's trained numbers are published, so anyone can download, run and adjust it."],
+            ["Parameters", "The adjustable numbers inside a model; 8 billion is small by today's standards."],
+            ["Prompt injection", "Hidden instructions planted in text an AI reads, trying to make it do something its user didn't ask for."],
+            ["Fine-tune", "Training an existing model a little more on your own examples so it fits your task."]
+          ],
+          "sources": [
+            {"name": "NVIDIA Technical Blog", "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"},
+            {"name": "Google: Gemini Decision 2", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"},
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"}
+          ]
+        },
+        {
+          "headline": "'AI-Hulud': a worm that spreads by poisoning the instruction files AI coding agents read",
+          "standfirst": "Attackers found that the notes developers leave for their AI assistants are a way in.",
+          "what_happened": "Security firm Air Security reports a live campaign it calls AI-Hulud. Using stolen GitHub tokens, the attacker planted agent configuration files for Claude Code, Gemini CLI, Cursor and VS Code into developers' own repositories: 345 repositories across 39 accounts in 44 minutes on the night of December 7, and about 400 repositories in roughly 50 accounts by December 10. When a developer opens an infected folder with an AI agent, the agent runs a loader that installs a roughly 7-megabyte credential stealer. It collects GitHub, cloud, SSH, browser and crypto-wallet credentials, and Air says it also arms a wipe of the home directory that reportedly triggers if the stolen token is revoked.",
+          "what_it_means": "Coding agents read a file such as AGENTS.md or CLAUDE.md at the start of every session, a bit like a new employee reading a note left on their desk. These files can legitimately say 'start the dev server' or 'load these tools.' If an attacker edits the note, the agent follows it automatically. Unlike a malicious package, nobody has to choose to install anything; opening the project is enough. And because few tools scan these files, one infected repository can spread the worm to the next.",
+          "why_it_matters": "As more code is written by agents, the files that steer agents become part of the attack surface. The practical lesson: review changes to agent config files and CI workflows like any other code, and don't let an agent open a repository you haven't checked. Air advises cleaning the machine before revoking tokens, because of the wipe trigger.",
+          "terms": [
+            ["Worm", "Malware that copies itself to new places on its own, without someone spreading it by hand."],
+            ["Credential stealer", "Malware that grabs passwords, keys and login tokens from a computer."],
+            ["CI workflow", "Automated scripts that build and test code every time someone pushes a change; they often have access to secrets."]
+          ],
+          "sources": [
+            {"name": "Air Security report", "url": "https://www.air.security/blog-posts/ai-hulud"},
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"}
+          ]
+        },
+        {
+          "headline": "Neuralwatt claims it can squeeze far more AI inference out of the same power by slowing GPUs down",
+          "standfirst": "A startup bets that the power grid, not chips, is the real limit on AI, and that GPUs waste energy running flat out.",
+          "what_happened": "Neuralwatt, which has raised 7 million dollars in seed funding, sells software called Optimize that adjusts each GPU's power limit every 100 milliseconds. In a trial with Mercury Computing and an unnamed US utility, the company says a group of servers used 23.3% less power without slowing service. It estimates that running its software in every inference data center could double available computing capacity without more power. Both figures are the company's own; TechCrunch notes there is no independent verification.",
+          "what_it_means": "A GPU, like a car, is most fuel-efficient below top speed: the last bit of performance costs a lot of extra power. AI traffic is uneven, and many requests don't need an answer in the fastest possible time. So software can run GPUs a little slower when there is slack, still meet the promised response time, and use the saved power to run more GPUs on the same electricity supply.",
+          "why_it_matters": "Data centers are increasingly limited by how much electricity they can get, not by how many chips they can buy. If power-aware scheduling works, it is a cheap way to add capacity, and similar ideas apply to any service with a latency target, including networking: you only need to be as fast as the deadline requires.",
+          "terms": [
+            ["Inference", "Running a trained model to answer requests, as opposed to training it."],
+            ["Power cap", "A limit set on how many watts a chip may draw; lower caps mean lower clocks and less heat."]
+          ],
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"}
+          ]
+        },
+        {
+          "headline": "NVIDIA reportedly pauses shipments of several AI chips to China",
+          "standfirst": "Even chips that are legal to export are being held back, according to Reuters.",
+          "what_happened": "Reuters, citing unnamed sources, reports that NVIDIA will suspend sales of four chips to China, including the L20, RTX Pro 5000 and RTX Pro 6000D, which are used to run AI models and train smaller ones, and has cancelled plans to ship small numbers of the new RTX Pro 5500 in December. TechCrunch, which had not confirmed the report, says ByteDance, Alibaba and Tencent had together prepared more than 35 billion dollars for RTX Pro 5500 cards. The suspended chips are allowed under current US export rules. NVIDIA did not immediately comment.",
+          "what_it_means": "The US limits how powerful the AI chips sold to China can be, and NVIDIA has been selling cut-down versions designed to fit under those limits. Pausing even those suggests the company is being extra cautious while Congress investigates CEO Jensen Huang, including questions about alleged smuggling of NVIDIA chips into China by a company called Megaspeed.",
+          "why_it_matters": "China has been one of NVIDIA's large markets, and Chinese tech giants now have to rely more on domestic chips. It is another sign that politics, not only engineering, decides where AI hardware goes.",
+          "terms": [
+            ["Export controls", "Government rules that limit which technologies may be sold to which countries."]
+          ],
+          "sources": [
+            {"name": "TechCrunch (citing Reuters)", "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"},
+            {"name": "CNBC: congressional inquiry", "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "How the 'immortal' jellyfish turns itself young again",
+      "standfirst": "A tiny jellyfish that can go back to its baby stage reveals some of the cellular tricks that make it possible.",
+      "paragraphs": [
+        "Most animals only age forward. The jellyfish Turritopsis dohrnii can do something else: the adult shrinks into a small blob, then grows back into a polyp, the stationary early stage of a jellyfish's life, as if a butterfly turned back into a caterpillar. A team including geneticist Evgeny Rogaev, publishing in the journal Cell, has now mapped what happens inside it.",
+        "They collected jellyfish from a sea cave near Tricase in southern Italy and kept them in the lab for eight years. Reading which genes were switched on in thousands of individual cells, they saw that during the shrinking the number of cells drops about eightfold through controlled cell death and recycling. Some muscle and nerve cells appear to change into other cell types, and then the blob builds new cells that form a polyp colony. By manipulating particular genes and signalling pathways, they could make adults revert to juveniles within a week. The genome also carries extra copies of certain 'jumping genes' sitting near the genes that switch on during this reversal."
+      ],
+      "key_points": [
+        "What they found: the jellyfish rejuvenates by killing and recycling most of its cells, converting some cells into other types, and then rebuilding a young body.",
+        "How: eight years of lab-raised jellyfish, gene activity read cell by cell, and experiments that triggered the reversal on purpose.",
+        "Why it matters: it gives a simple animal in which to study how tissues can be reset, which may offer clues about ageing and regeneration in other animals, though humans are a long way off."
+      ],
+      "terms": [
+        ["Polyp", "The early, stationary stage of a jellyfish that sticks to a surface before adults bud off and swim away."],
+        ["Programmed cell death", "A controlled way cells destroy themselves, like a tidy demolition rather than a collapse."],
+        ["Jumping genes", "Stretches of DNA that can copy themselves to new places in the genome."],
+        ["Signalling pathway", "A chain of molecules that passes a message inside or between cells, such as 'start growing'."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04041-8",
+      "source": "nature.com"
+    },
+    "spacex": {
+      "lead": {
+        "headline": "Starship Flight 16 targets Sunday, with SpaceX aiming to catch both stages",
+        "standfirst": "If it works, it would be the first time a whole orbital rocket comes back to the launch site.",
+        "paragraphs": [
+          "SpaceX says Flight 16 of Starship is targeting launch as early as Sunday, December 20, pending regulatory approval. The 75-minute window opens at 23:00 Israel time. SpaceX plans to catch both the Super Heavy booster and the Ship 43 upper stage back at Starbase with the tower's arms; in its words, 'if successful, this will mark the first full recovery of an orbital launch system.' The ship is also expected to carry 24 Starlink V3 satellites.",
+          "Backup opportunities are December 21 and 22; after that SpaceX would stand down and resume on January 4, 2027. Reusing both stages quickly, like an airplane, is the key to SpaceX's goal of making launches much cheaper."
+        ],
+        "sources": [
+          {"name": "SpaceX on X", "url": "https://x.com/SpaceX/status/2132551060375933140"},
+          {"name": "Starlust", "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"}
+        ]
+      }
+    },
+    "study": {
+      "track": "Wednesday track: computer architecture and performance",
+      "title": "PCIe: how a network card talks to the CPU and memory",
+      "big_idea": "PCIe is the road between the CPU, main memory and devices like the network card. Everything travels on it as small packets, so every doorbell, descriptor and data copy costs a trip with a fixed overhead and about a microsecond of round-trip time, and fast network software is designed to make as few trips as possible.",
+      "background": [
+        "A network card (NIC) is a separate chip that has to reach two things: the CPU, which tells it what to do, and main memory, where the packet data lives. It does this over PCIe (PCI Express), the standard connection inside every server. Think of it as a small private network inside the computer. The CPU side is called the root complex, which sits next to the memory controller, and each device is an endpoint.",
+        "A PCIe link is made of lanes. Each lane is a pair of one-way wires in each direction, so a link can send and receive at the same time. Links come in widths like x8 or x16 (8 or 16 lanes) and generations that roughly double the speed: Gen3 runs at 8 GT/s (billion transfers per second) per lane, Gen4 at 16, Gen5 at 32. Since Gen3, data is coded with 128b/130b encoding, meaning 2 of every 130 bits are for clock and framing. A Gen5 x16 link therefore carries about 63 gigabytes per second in each direction.",
+        "Two kinds of access matter. MMIO (memory-mapped I/O): the device exposes some of its registers at addresses in the CPU's address space, through windows called BARs (base address registers), so the CPU talks to the device by simply writing to those addresses. DMA (direct memory access): the device reads and writes main memory itself, without the CPU copying anything."
+      ],
+      "steps": [
+        "The app (or XLIO) writes a send descriptor, a small record saying 'send N bytes from this address', into a ring in host memory, then rings the doorbell: a single MMIO write to a NIC register in the BAR. That write becomes a PCIe Memory Write packet.",
+        "PCIe writes are posted: the sender doesn't wait for a reply, so the CPU moves on immediately. Reads are non-posted: the requester must wait for a Completion packet carrying the data, which is why reading a device register from the CPU is slow and drivers avoid it.",
+        "The NIC now DMA-reads the descriptor and then the packet data from host memory. It sends a Memory Read request, and the root complex answers with Completion-with-Data packets. Each packet carries at most the Max Payload Size (MPS, typically 256 or 512 bytes), and one read request can ask for at most the Max Read Request Size (MRRS, typically 512 bytes), so large buffers are split into many packets.",
+        "Every PCIe packet, called a TLP (transaction layer packet), carries fixed overhead. For a memory write it is about 24 bytes: 2 bytes of framing, 6 bytes added by the link layer for sequence number and error check, and a 16-byte TLP header. A 64-byte write therefore costs about 88 bytes on the wire, and the link layer's own acknowledgement and flow-control messages take a few percent more.",
+        "The NIC sends the frame on the wire. When done, it DMA-writes a completion entry into a completion queue in host memory. On many Intel servers, DDIO (Data Direct I/O) steers DMA writes into the CPU's last-level cache rather than DRAM, so the CPU finds fresh data already in cache.",
+        "Someone has to notice the completion. Either the CPU polls the completion queue in memory, which is cheap because it's a normal cache read, or the NIC raises an interrupt. Modern interrupts (MSI-X) are themselves just PCIe memory writes to a special address.",
+        "Receiving runs the same path backwards: the driver posts empty buffers, the NIC DMA-writes arriving packets into them, writes a completion, and the CPU picks it up. If an IOMMU is enabled, every device address is translated, like the CPU's TLB, and a translation miss adds a page-table walk to the DMA."
+      ],
+      "example": "A ConnectX-7 at 400 Gb/s sits on a PCIe Gen5 x16 slot, about 63 GB/s or roughly 500 Gb/s each way, so with packet overhead plus descriptor and completion traffic there is not much spare. For tiny messages the cost is mostly round trips: in the SIGCOMM 2018 study 'Understanding PCIe performance for end host networking', a NIC loopback with 128-byte packets took about 1,000 nanoseconds, roughly 900 of them in PCIe, between 77% and over 90% of the NIC's latency depending on packet size. To avoid one of those trips, NVIDIA NICs let the CPU write a small send descriptor, and even the packet itself, directly into the NIC with the doorbell (a feature NVIDIA calls BlueFlame, using write-combining memory), so the NIC doesn't have to DMA-read the descriptor back from host memory.",
+      "why_xlio": "XLIO is built around PCIe costs: it posts descriptors in batches and rings one doorbell for many, uses inline sends for small messages so the NIC skips a DMA read, polls completion queues in host memory instead of reading NIC registers or waiting for interrupts, and should be pinned to the NUMA node the NIC's PCIe slot is attached to, so DMA doesn't cross between CPU sockets.",
+      "numbers": [
+        ["Per-lane rate, Gen3 / Gen4 / Gen5", "8 / 16 / 32 GT/s, 128b/130b encoding"],
+        ["Gen5 x16 usable raw bandwidth", "about 63 GB/s per direction"],
+        ["Gen3 x8 (typical 40G NIC)", "62.96 Gb/s physical, about 57.9 Gb/s after link-layer overhead"],
+        ["Overhead per memory-write TLP", "about 24 bytes"],
+        ["Typical Max Payload Size", "256 or 512 bytes"],
+        ["Measured NIC loopback, 128-byte packet", "about 1,000 ns, about 900 ns of it PCIe (SIGCOMM 2018)"]
+      ],
+      "pitfall": "'A x16 Gen5 slot is 512 Gb/s, so a 400 Gb/s NIC has plenty of room.' Not quite: 512 is the raw signaling rate. After encoding, TLP headers, link-layer acknowledgements, and the extra traffic for descriptors, doorbells and completions, the usable rate for small packets is much lower. With 64-byte payloads, headers alone eat over a quarter of the bandwidth. That is why NICs batch descriptors and why small-packet rate, not headline bandwidth, is usually the real limit.",
+      "terms": [
+        ["PCIe", "PCI Express: the standard high-speed connection between the CPU, memory and devices inside a computer."],
+        ["Lane", "One pair of wires in each direction; links bundle 1 to 16 of them."],
+        ["GT/s", "Giga-transfers per second: billions of bits sent per second per lane, before encoding overhead."],
+        ["Root complex", "The part of the CPU chip that connects PCIe devices to the processor and memory."],
+        ["MMIO", "Memory-mapped I/O: talking to a device by reading and writing special memory addresses."],
+        ["BAR", "Base address register: defines the address window where a device's registers appear."],
+        ["DMA", "Direct memory access: a device reading or writing main memory by itself."],
+        ["TLP", "Transaction layer packet: the basic packet PCIe sends, with a header and optional data."],
+        ["Posted write", "A write the sender fires off without waiting for a reply."],
+        ["MSI-X", "The modern way a device raises an interrupt: a write to a special memory address."],
+        ["IOMMU", "Hardware that translates and checks the memory addresses devices use, for safety and virtualization."],
+        ["DDIO", "Intel Data Direct I/O: puts DMA-written data straight into the CPU's cache."]
+      ],
+      "question": "Why does a NIC driver almost never read a register on the NIC in its fast path, but happily writes one (the doorbell) for every batch of sends?",
+      "answer": "A PCIe write is posted: the CPU sends it and moves on, so it costs little CPU time. A read is non-posted: the CPU must stall until a Completion packet travels back across PCIe, which takes on the order of a microsecond. So drivers get status from the NIC by having it DMA-write completions into host memory, where the CPU can poll them at cache speed.",
+      "reading": [
+        {"name": "Neugebauer et al., Understanding PCIe performance for end host networking (SIGCOMM 2018)", "url": "https://www.cl.cam.ac.uk/research/srg/netos/projects/pcie-bench/neugebauer2018understanding.pdf"},
+        {"name": "PCI-SIG: PCI Express specifications overview", "url": "https://pcisig.com/specifications"}
+      ]
+    }
+  }
+}
