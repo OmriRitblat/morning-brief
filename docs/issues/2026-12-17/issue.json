@@ -1,0 +1,183 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "A third night of anti-government protests turns on Arab drivers, this time in the north",
+        "standfirst": "Protesters opposed to the new Eisenkot-led government attacked Arab drivers in Nahariya and Kiryat Ata, a day after similar attacks in Jerusalem; police arrested 10 people.",
+        "paragraphs": [
+          "On Wednesday evening, dozens of protesters opposed to Prime Minister Gadi Eisenkot's new coalition blocked roads in Nahariya and Kiryat Ata in northern Israel. According to the Times of Israel and Ynet, protesters stopped a bus in Nahariya after apparently identifying the driver as Arab, and video showed some of them chanting 'death to Arabs'. The driver told Channel 12 that they damaged the bus and hit him before police pulled him out; another car driven by an Arab man was also targeted. Police said 10 people were arrested and that footage is being reviewed to find everyone involved. It followed attacks on Arab drivers in Jerusalem on Tuesday night, which Eisenkot called 'severe and racist' and 'a crossing of a red line', and earlier unrest in Tel Aviv on Saturday.",
+          "Public Security Minister Yair Golan called the violence 'Jewish terror' and blamed former prime minister Benjamin Netanyahu for incitement. Likud responded that 'Yair Golan is not above the law' and that the right to protest does not depend on the protesters' politics, and urged supporters to attend a Tel Aviv protest on Saturday. Netanyahu has said he will keep fighting the government 'without violence'. MK Itamar Ben Gvir asked the attorney general to stop Golan from intervening in police operations around protests. Police said they will act 'with all available means' against violence."
+        ],
+        "sources": [
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/anti-government-rioters-target-arab-drivers-in-north-golan-slams-jewish-terror/"},
+          {"name": "NBC News", "url": "https://www.nbcnews.com/world/israel/israel-jerusalem-racist-protests-netanyahu-test-eisenkot-government-rcna614873"},
+          {"name": "Ynet", "url": "https://www.ynetnews.com/category/3089"}
+        ]
+      },
+      "briefs": [
+        {"headline": "Knesset finishes repealing the core of the judicial overhaul", "text": "Early Thursday the Knesset voted 58-42 to repeal the broadcast media law passed in July, which critics said gave the government more influence over TV ratings and state advertising. It follows Tuesday's 59-40 repeal of the law that would have let ministers ignore the attorney general's legal opinions. Eisenkot's Yashar party celebrated finishing the repeal of what it calls the three main laws of the 'regime coup'; former communications minister Shlomo Karhi said the coalition was 'drunk on power' and that this is not the final word.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/knesset-repeals-legislation-expanding-government-control-over-broadcast-media/"},
+        {"headline": "Errant Israeli shell kills four UN peacekeepers in Syria", "text": "The IDF says an artillery shell fired in the buffer zone in southern Syria missed its target by about 1.3 kilometers and hit a UN post near Mount Hermon, killing four peacekeepers from Nepal. The IDF said it regrets the 'unintentional strike' and the chief of staff ordered an investigation; Eisenkot also ordered a thorough probe. Syria condemned the incident and called on Israel to leave the buffer zone.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers/"},
+        {"headline": "First settlement approvals under the new government", "text": "The government approved advancing 3,104 housing units in the West Bank at various planning stages, according to Ynet, the first such approval since Eisenkot took office. The same day, the government reversed a planned cut of about 300 million shekels to rehabilitation budgets for the north and the Gaza border area.", "source": "Ynet", "url": "https://www.ynetnews.com/category/3089"},
+        {"headline": "Dispute over a blocked strike on Iran", "text": "Former defense minister Israel Katz and former finance minister Bezalel Smotrich, now in opposition, said Eisenkot blocked a joint Israeli-US strike on Iran, with Smotrich saying 'a tremendous opportunity' was missed. Eisenkot's Yashar party called the claims a 'campaign of lies and incitement'.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog-december-16-2026/"}
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Minnesota charges a Border Patrol agent with murder, setting up a state-versus-federal legal fight",
+          "paragraphs": [
+            "Hennepin County prosecutors in Minnesota charged Border Patrol agent Jesus Ochoa, 44, with second-degree intentional murder and felony murder in the January shooting of Alex Pretti, an intensive care nurse at the Department of Veterans Affairs, during the federal immigration enforcement surge in Minneapolis. Prosecutors allege Ochoa fired eight of the ten shots that killed Pretti, after another agent had already disarmed him; Ochoa told investigators he fired after seeing Pretti make 'a reaching motion'. A nationwide arrest warrant has been issued. The Department of Homeland Security called the charges 'politically motivated retaliation'.",
+            "It is rare for a state to charge a federal officer with murder for on-duty actions. Ochoa is expected to argue that federal officers are immune when doing their federal jobs, and to move the case to federal court, a fight that MPR reports could take months or years. Because the charges are under state law, a presidential pardon would not apply to a conviction."
+          ],
+          "why_it_matters": "The case tests how far states can hold federal agents accountable under state law, a question likely to come up again as immigration enforcement continues.",
+          "sources": [
+            {"name": "Hennepin County Attorney", "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"},
+            {"name": "MPR News", "url": "https://www.mprnews.org/episode/2026/12/16/federal-power-poses-challenges-for-hennepin-county-case-against-border-patrol-agent"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Chip stocks jump 6% as the Fed signals more rate hikes ahead",
+          "paragraphs": [
+            "Chip stocks led a broad rebound on Wednesday: the Philadelphia Semiconductor Index rose about 6%, AMD gained 9.3%, Micron nearly 8% and Nvidia 3.4%. The S&P 500 rose 1.17% to 6,974 and the Nasdaq 1.48%. Two things drove it: Micron and Apple announced about 8.5 billion dollars in commitments to make memory chips at Micron's plant in Virginia, and reports said President Trump is willing to let more chips be exported to China.",
+            "The backdrop is a Federal Reserve that is raising rates, not cutting them. After last week's quarter-point increase, New York Fed President John Williams said 'more rate increases are likely to be needed next year' and pushed his forecast for hitting 2% inflation back to 2029. Traders now see an 83% chance of another hike in January, and the dollar rose toward a 21-month high. Fed Vice Chair for Supervision Michelle Bowman warned that if AI investments don't earn enough to cover rising financing costs, 'we could see a large correction in equity valuations'."
+          ],
+          "why_it_matters": "Higher rates make borrowing more expensive, and the AI build-out runs heavily on borrowed money, so the Fed's path is now one of the biggest risks to tech stocks.",
+          "sources": [
+            {"name": "Xinhua", "url": "https://english.news.cn/northamerica/20261217/c1103bd61f1941b5a45338b63e6179c5/c.html"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/gold-price-today-federal-reserve-metals.html"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "Google releases Gemini Titanium, an AI built to find and fix security holes, but only to vetted partners",
+          "standfirst": "A specialist hacking-and-defense model that Google says finds bugs other models miss, kept behind a gate because the same skill can be used to attack.",
+          "what_happened": "Google DeepMind launched Gemini Titanium on December 16, a cybersecurity model in its Gemini 4 family designed to find software vulnerabilities, test whether they can be exploited, and write patches. It is not publicly available: only vetted organizations in a new 'Fairwind Beacon' program get API access, at 6 dollars per million input tokens and 30 dollars per million output tokens. Google says that on Chrome's code it found five times more verified vulnerabilities than comparable models, including 140 previously unknown ones, and that five outside research groups given 48 hours of access reported more than 100 previously unknown (zero-day) flaws. It claims a leading 92.2% on the SEC-bench Pro benchmark. Partners include CrowdStrike, Palo Alto Networks and Wiz, which Google owns.",
+          "what_it_means": "A vulnerability is a mistake in code that lets someone make a program do what it shouldn't, like a lock that opens if you jiggle it the right way. Finding these used to take skilled human experts weeks. Titanium is a model trained to read code, guess where the weak spots are, try to break in, and then suggest the fix. The catch is that the exact same skill helps an attacker, which is why Google is only giving it to checked security firms, the way a locksmith school wouldn't sell master keys to anyone who walks in.",
+          "why_it_matters": "If Google's claims hold, defenders can scan huge codebases in hours instead of months, and there will be a wave of patches to apply. It also shows a new pattern in AI: the most dangerous capabilities are released as gated, specialist models rather than to everyone. Anthropic and OpenAI already restrict their strongest cyber models the same way.",
+          "terms": [
+            ["Vulnerability", "A flaw in software that lets someone make it behave in a way its authors didn't intend, often to break in."],
+            ["Zero-day", "A flaw that the software's makers don't yet know about, so they've had zero days to fix it."],
+            ["Patch", "A small code change that fixes a flaw."]
+          ],
+          "sources": [
+            {"name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"}
+          ]
+        },
+        {
+          "headline": "Google's Gemini Live Duplex 1 can listen, talk and watch at the same time",
+          "standfirst": "A voice model that doesn't wait for you to finish: it says 'mm-hmm', interrupts to correct you, and keeps watching your camera while it speaks.",
+          "what_happened": "Google released Gemini Live Duplex 1, its first 'full-duplex' model, alongside Gemini Live 1, a production voice model for developers that supports more than 70 languages. Duplex 1 processes three streams at once: the user's video, the user's audio and its own speech. Google says it ranks first on the Artificial Analysis Speech-to-Speech Index and leads Full-Duplex-Bench v1.5 with an 88.4% average; Live 1 ranks third on that index. Both are available to developers in Google AI Studio and through the Live API, every audio output carries an inaudible SynthID watermark, and Duplex 1 is mainly optimized for English.",
+          "what_it_means": "Most voice assistants work like a walkie-talkie: you speak, you stop, it answers. That's 'half-duplex', one direction at a time. A phone call is 'full-duplex': both people can talk and react at once. Duplex 1 aims for the phone-call version: it can make small listening noises while you talk, cut in if you say something wrong, and keep looking at what your camera or screen shows while it answers.",
+          "why_it_matters": "Turn-taking is a big reason talking to AI still feels robotic. A model that can be interrupted and can interrupt makes things like live tutoring, customer support or 'look at my screen and help me' far more natural. For engineers it's also a serving challenge: the model must keep reading input while generating output, continuously, with very low delay.",
+          "terms": [
+            ["Full-duplex", "Both sides can send at the same time, like a phone call, rather than taking turns like a walkie-talkie."],
+            ["Watermark", "A hidden signal mixed into the audio so software can later tell it was made by AI."]
+          ],
+          "sources": [
+            {"name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"}
+          ]
+        },
+        {
+          "headline": "Four US states sue the big AI labs to pause training of the most powerful models",
+          "standfirst": "Rhode Island, Kentucky, New Mexico and New Hampshire ask a federal court for independent safety oversight before new frontier models are trained or released.",
+          "what_happened": "The attorneys general of four states filed suit in federal court in Rhode Island against Anthropic, OpenAI, Meta, SpaceX, Google and Alphabet, plus Chinese labs Alibaba, DeepSeek, Moonshot AI and Z.ai. According to CNBC, they ask for court-mandated independent safety oversight, a declaration that companies are liable for harms their models cause, whistleblower protections, and a preliminary injunction blocking the US companies from training or releasing cutting-edge models until they 'establish that their systems are appropriately safe'. The suit targets only 'high-risk' models capable of 'large-scale harm', not everyday commercial AI, and seeks no money. Anthropic said it disagrees with the claims but supports strong government oversight; OpenAI said it is 'imperative that Congress pass frontier safety legislation' and has proposed a dedicated federal AI regulator.",
+          "what_it_means": "A preliminary injunction is a court order that says 'stop doing this while we decide the case'. The states are asking a judge to hit pause on building the next generation of the most capable models until an independent referee checks they're safe. Rather than waiting for Congress to pass an AI law, they're trying to use existing law through the courts.",
+          "why_it_matters": "If a judge granted even part of it, it would be the first time a court directly controlled when frontier AI models can be trained. Even if it fails, it adds pressure on Congress to write federal rules, which both the states and OpenAI now say they want, though they disagree on what those rules should be.",
+          "terms": [
+            ["Frontier model", "One of the most capable AI models at the cutting edge, usually from the biggest labs."],
+            ["Preliminary injunction", "A temporary court order to stop an activity while the full case is decided."]
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"}
+          ]
+        },
+        {
+          "headline": "Samsung raises its Texas chip-factory plan to as much as 133 billion dollars",
+          "standfirst": "Three more advanced fabs in Taylor, Texas, to build the kind of chips AI runs on, plus the base layer of the memory stacked next to GPUs.",
+          "what_happened": "Samsung said it will raise its Texas investment from 37 billion dollars to as much as 133 billion, adding three new fabs at its Taylor campus that will make chips at the 2-nanometer process or better. They join two Taylor fabs already underway: Fab 1 is operating and Fab 2 targets production by 2030. Tesla is the only announced customer, under a 16.5 billion dollar deal through 2033; Korean media report AMD and Nvidia may follow. Samsung confirmed it will make base dies for high-bandwidth memory (HBM) in Taylor.",
+          "what_it_means": "A fab is a chip factory, and only three companies in the world (TSMC, Samsung and Intel) can make the most advanced ones. '2 nanometer' is a name for the newest generation of manufacturing, which packs transistors tighter so chips are faster and use less power. HBM is the stack of memory chips placed right next to an AI GPU; the 'base die' is the bottom layer of that stack that connects it to the GPU.",
+          "why_it_matters": "AI chipmakers like NVIDIA and AMD depend heavily on TSMC in Taiwan, and memory is in short supply worldwide. More cutting-edge capacity in the US gives them a second source and could ease the memory bottleneck, though the US faces a projected shortage of up to 157,000 skilled chip workers by 2030.",
+          "terms": [
+            ["Fab", "A semiconductor fabrication plant: a factory that makes chips."],
+            ["HBM", "High-bandwidth memory: stacks of memory chips placed beside a GPU to feed it data very fast."]
+          ],
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"}
+          ]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "Superconductors reach near water's freezing point, if you squeeze them hard enough",
+      "standfirst": "Three research groups report a hydrogen-rich material that carries electricity with zero resistance at about minus 3 degrees Celsius, a record, but only under crushing pressure.",
+      "paragraphs": [
+        "A superconductor is a material that carries electric current with no resistance at all, so no energy is lost as heat. The catch has always been temperature: most superconductors only work when cooled close to absolute zero, which is why MRI machines need liquid helium. For decades, scientists have chased a superconductor that works at everyday temperatures.",
+        "Nature reports that three independent groups have now seen superconductivity close to 0 degrees Celsius in hydrogen-rich compounds. Two of the papers describe a compound of lanthanum, scandium and hydrogen (one names it LaSc2H24) that becomes superconducting at about 270 kelvin, roughly minus 3 degrees Celsius. One team says repeated measurements show it is a record for this family of materials. The big caveat: it only happens at pressures of about 195 to 268 gigapascals, around two million times the air pressure at sea level, created by squeezing a tiny sample between two diamond tips.",
+        "One team built its samples using a focused ion beam, a precise tool that can cut and move microscopic pieces of material, which helped them make measurements inside the pressure cell. Because three groups reached similar results independently, the finding is more convincing than a single lab's claim. The material is not useful for power lines or devices yet, but it shows that superconductivity near room temperature is physically possible and points researchers toward which chemical recipes to try next."
+      ],
+      "key_points": [
+        "What they found: a lanthanum-scandium-hydrogen compound that becomes a superconductor at about 270 kelvin (around minus 3 degrees Celsius), a record for hydrogen-rich materials.",
+        "How: three independent groups squeezed tiny samples to about 2 million times atmospheric pressure between diamonds and measured when electrical resistance vanished.",
+        "Why it matters: it brings the long-sought room-temperature superconductor much closer, even though the extreme pressure means no practical use yet."
+      ],
+      "terms": [
+        ["Superconductor", "A material that carries electricity with zero resistance, so no energy is lost as heat."],
+        ["Kelvin", "A temperature scale that starts at absolute zero; 273 kelvin is 0 degrees Celsius."],
+        ["Gigapascal", "A unit of pressure; 1 gigapascal is about 10,000 times normal air pressure."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "source": "nature.com"
+    },
+    "study": {
+      "track": "Thursday track: AI compute and interconnect",
+      "title": "NVLink and NVSwitch: fast GPU-to-GPU links inside a server or rack",
+      "big_idea": "NVLink is NVIDIA's private, very fast connection between GPUs, about 14 times faster than the PCIe slot a GPU normally plugs into, and it lets one GPU read and write another GPU's memory directly. NVSwitch is a switch chip that connects many GPUs over NVLink so that every GPU can talk to every other GPU at full speed at the same time.",
+      "background": [
+        "Training and serving big models means splitting work across many GPUs, and they constantly need each other's data: gradients for all-reduce in training, and pieces of the model or KV cache in inference. If the link between GPUs is slow, expensive GPUs sit idle waiting. Each Blackwell GPU can read its own HBM memory at around 8 terabytes per second, so any link to another GPU is a big step down; the goal is to make that step as small as possible.",
+        "Normally a GPU connects to the rest of the computer through PCIe, the general-purpose bus that also carries network cards and SSDs. A PCIe Gen5 slot with 16 lanes moves about 64 gigabytes per second in each direction, roughly 128 GB/s both ways combined. GPU-to-GPU traffic over PCIe also often goes through the CPU's PCIe root complex or a PCIe switch that is shared with other devices.",
+        "A link is built from lanes, each a pair of wires running a SerDes (serializer/deserializer) that turns parallel data into a very fast serial bit stream. Bandwidth = lanes x bits per second per lane. NVLink uses the same physics but is designed only for GPU-to-GPU traffic: more lanes per GPU, higher signaling rates, and a protocol that speaks memory loads, stores and atomic operations, not generic device transactions."
+      ],
+      "steps": [
+        "Links on the GPU: each Blackwell GPU has 18 NVLink 5 links of 100 GB/s each (counting both directions), for 1.8 TB/s per GPU. Hopper GPUs (NVLink 4) also have 18 links, at 50 GB/s each, for 900 GB/s. Each link is made of a few high-speed SerDes lanes.",
+        "Direct pairs vs a switch: with only a few GPUs you can wire them directly to each other, but then each pair shares only some of the 18 links. With 8 or more GPUs, direct wiring can't give every pair full speed. NVSwitch solves this: every GPU's links go to switch chips, and the switch forwards traffic between any two GPUs, like an Ethernet switch but for GPU memory traffic.",
+        "Inside a server: in a DGX H100, 8 GPUs connect to 4 NVSwitch chips, with each GPU spreading its 18 links across the 4 switches. Any GPU can reach any other at its full 900 GB/s, and all 8 can do so simultaneously. NVIDIA lists 7.2 TB/s total for this 8-GPU domain (8 x 900 GB/s).",
+        "One address space: CUDA gives peer GPUs a shared virtual address space. Once peer access is enabled, a kernel running on GPU 0 can simply load from or store to an address that lives in GPU 3's HBM. The GPU's memory system turns that access into NVLink packets, the switch routes them, and GPU 3's memory controller answers. No CPU, no operating system, no copy through host memory.",
+        "Collectives on top: NCCL detects the NVLink/NVSwitch topology and runs all-reduce, all-gather and similar collectives over it. Third-generation NVSwitch and later also include SHARP engines that can add numbers inside the switch (in-network reduction) and multicast one write to many GPUs, cutting the data each GPU has to send.",
+        "Scaling to a rack: with Blackwell, NVLink Switch chips sit in separate switch trays, and copper cables in the rack's spine connect 72 GPUs into one NVLink domain (NVL72). NVIDIA lists 130 TB/s of total GPU bandwidth for it (72 x 1.8 TB/s). Beyond the rack, traffic leaves NVLink and goes out through ConnectX NICs over InfiniBand or Ethernet."
+      ],
+      "example": "Imagine serving a 400-billion-parameter model that doesn't fit on one GPU, so it is split across 8 GPUs in one server (tensor parallelism). For every layer of every token, each GPU computes its slice and then all 8 must combine their partial results with an all-reduce, dozens of times per token. On an HGX H100 board, NCCL runs these over NVSwitch at up to 900 GB/s per GPU, so each exchange takes microseconds. Over PCIe the same exchange would have roughly one-seventh the bandwidth, and token generation would slow down noticeably. That's why a model is usually split across GPUs within one NVLink domain, while the network (ConnectX, the world of XLIO and RDMA) handles traffic between servers.",
+      "why_xlio": "NVLink and NVSwitch handle GPU traffic inside a server or rack; everything beyond that boundary goes through ConnectX NICs, the same hardware XLIO drives. So the network has to be planned around NVLink: one 400 Gb/s NIC delivers 50 GB/s, while a Blackwell GPU's NVLink delivers 1.8 TB/s, so jobs are placed to keep the heaviest traffic on NVLink and the lighter traffic on the network. The same ideas you know from XLIO, avoiding the CPU and the kernel and letting hardware move bytes directly between memories, are exactly what NVLink does inside the box.",
+      "numbers": [
+        ["NVLink 4 (Hopper) per GPU", "900 GB/s total, 18 links"],
+        ["NVLink 5 (Blackwell) per GPU", "1.8 TB/s total, 18 links of 100 GB/s"],
+        ["PCIe Gen5 x16", "about 64 GB/s each direction, about 128 GB/s combined"],
+        ["NVLink 5 vs PCIe Gen5 x16", "about 14 times more bandwidth"],
+        ["DGX H100 NVLink domain", "8 GPUs, 4 NVSwitch chips, 7.2 TB/s total"],
+        ["GB200 NVL72 NVLink domain", "72 GPUs, 130 TB/s total"],
+        ["400 Gb/s ConnectX NIC", "50 GB/s, for comparison"]
+      ],
+      "pitfall": "A common mistake is to think NVLink is just 'a faster PCIe' that only speeds up cudaMemcpy. The bigger difference is that it carries memory operations: a GPU kernel can directly load, store and do atomic operations on a peer's memory, with the switch acting like part of the memory system. The tradeoff is reach and cost: NVLink only spans one server or one rack, uses dedicated switch chips and cables, and is NVIDIA-only, so anything bigger still needs a regular network.",
+      "terms": [
+        ["NVLink", "NVIDIA's dedicated high-speed connection between GPUs (and between GPUs and NVIDIA CPUs)."],
+        ["NVSwitch", "A switch chip that connects many GPUs over NVLink so any GPU can reach any other at full speed."],
+        ["PCIe", "The standard general-purpose bus that connects GPUs, network cards and SSDs to the CPU and memory."],
+        ["SerDes", "Serializer/deserializer: the circuit that turns many parallel bits into one very fast serial stream on a wire, and back."],
+        ["NVLink domain", "The group of GPUs that can all reach each other over NVLink, such as 8 in a server or 72 in an NVL72 rack."],
+        ["Peer access", "A CUDA feature that lets a kernel on one GPU read and write another GPU's memory directly."]
+      ],
+      "question": "A server has 8 GPUs, each with 18 NVLink links. Why not wire every GPU directly to every other GPU instead of using NVSwitch chips?",
+      "answer": "Each GPU would need links to 7 others, so its 18 links would be split about 2 or 3 per neighbor, giving each pair only a fraction of the GPU's bandwidth, and if one GPU needed to talk mainly to one partner it couldn't use its full 18 links. With NVSwitch, all 18 links go to the switches, so any pair can use the GPU's full bandwidth, all GPUs can talk at once, and the switch can also do in-network reductions and multicast.",
+      "reading": [
+        {"name": "NVIDIA NVLink and NVLink Switch", "url": "https://www.nvidia.com/en-us/data-center/nvlink/"},
+        {"name": "NVIDIA Hopper architecture in-depth (NVLink and NVSwitch section)", "url": "https://developer.nvidia.com/blog/nvidia-hopper-architecture-in-depth/"}
+      ]
+    }
+  }
+}
