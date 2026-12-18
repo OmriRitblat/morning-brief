@@ -1,0 +1,336 @@
+{
+ "sections": {
+  "israel": {
+   "lead": {
+    "headline": "Pro-Netanyahu protests against the new government turn violent, with attacks on Arab citizens",
+    "standfirst": "A week after Gadi Eisenkot's government took office, nationwide right-wing protests brought road blockings, arrests and assaults on Arab drivers and journalists, and leaders on both sides condemned the violence.",
+    "paragraphs": [
+     "Supporters of opposition leader Benjamin Netanyahu protested across Israel on Wednesday night against Prime Minister Gadi Eisenkot's new minority government, which took office on December 10 with outside support from Arab and Haredi parties. Protesters blocked roads, and the Jerusalem Post reported more than 20 arrests by Thursday morning. In the north, Arab drivers were attacked; bus driver Rami Nasser told Kan he waited about 25 minutes for police while rioters attacked his bus. Journalists were also assaulted in Jerusalem and Beersheba. Haaretz reported that none of the 18 people arrested in the north are suspected of the attacks on Arabs.",
+     "Netanyahu condemned the violence for the first time, saying it \"must stop immediately,\" and called a rally in Tel Aviv for Saturday night. Eisenkot condemned what he called a \"racist\" riot and promised action. Ra'am leader Mansour Abbas blamed Netanyahu's rhetoric for making Arab citizens \"targets for political violence,\" while Likud's Gideon Sa'ar called the attacks \"absolutely unacceptable.\" Otzma Yehudit MK Limor Son Har-Melech said police attacked her at a Jerusalem protest."
+    ],
+    "sources": [
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+     },
+     {
+      "name": "Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-17/live-updates-918476"
+     },
+     {
+      "name": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news"
+     }
+    ]
+   },
+   "briefs": [
+    {
+     "headline": "Israeli shell kills four UN peacekeepers in southern Syria",
+     "text": "An Israeli artillery shell that landed about 1.3 km short of its target killed four Nepalese soldiers serving with UNDOF, the UN force that monitors the Israel-Syria frontier. The IDF called it a \"severe operational failure\" and Northern Command halted artillery and mortar fire on the Syrian and Lebanese fronts pending an investigation. Nepal's prime minister called the strike \"unacceptable.\"",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+    },
+    {
+     "headline": "Knesset repeals the previous government's broadcasting law",
+     "text": "The Knesset voted 58-42 to repeal a law that had expanded government control over broadcast media, after hours of opposition filibustering. Eisenkot's Yashar party said this completes the repeal of three main laws of what it calls the previous government's \"regime coup\", covering broadcasting, judicial appointments and the attorney general's powers; supporters of the original laws, led by former communications minister Shlomo Karhi, defended them in the debate.",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+    },
+    {
+     "headline": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday",
+     "text": "The Prime Minister's Office said Eisenkot will meet President Trump in Florida on Tuesday in their first meeting since he took office. Eisenkot also held his first call with Ukraine's Volodymyr Zelensky, who invited him to visit, and Foreign Minister Yair Lapid made his first trip in the role, to the UAE.",
+     "source": "Haaretz",
+     "url": "https://www.haaretz.com/israel-news"
+    },
+    {
+     "headline": "Ayelet Shaked named Defense Ministry director general",
+     "text": "Defense Minister Avigdor Liberman appointed former minister Ayelet Shaked as the ministry's director general, the first woman in the post, replacing Amir Baram. Likud's Israel Katz criticized Liberman's separate dismissal of Brig. Gen. Hisham Ibrahim as military secretary as \"a grave dismissal.\"",
+     "source": "Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-17-2026/"
+    }
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "label": "US news",
+     "headline": "Congress overrides Trump's veto of the second Epstein files bill",
+     "paragraphs": [
+      "President Trump vetoed the Epstein Files Transparency Act II late on Wednesday, less than an hour before it would have become law automatically, calling it \"patently unconstitutional\" and saying he would not sign legislation that \"punishes witnesses who did the right thing.\" On Thursday the House voted 415-5 to override the veto, and the Senate followed hours later, 98-1. A veto override needs two-thirds of both chambers, so the bill is now law without his signature.",
+      "The law does not force the government to release more files right away. Instead, it lets state attorneys general, Epstein's survivors and members of Congress sue in court to force the government to comply with the earlier Epstein transparency law. It is the first veto override of Trump's second term."
+     ],
+     "why_it_matters": "An override this lopsided means most of the president's own party voted against him, which is rare. In practice, it shifts the fight over the Epstein files from politics to the courts, where outside parties can now push for releases.",
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next"
+      }
+     ]
+    },
+    {
+     "label": "Stock market",
+     "headline": "Nvidia jumps nearly 12% and the Nasdaq gains 4% in a big AI rebound",
+     "paragraphs": [
+      "US stocks had their best day in weeks on Thursday. The Nasdaq Composite rose 4.1%, the S&P 500 3.2% (its second-largest one-day gain of the year, according to CNBC via OnInvest) and the Dow 2.2%. Nvidia led with a gain of nearly 12%, and AMD rose about 12% and Broadcom about 8%. All 11 sectors of the S&P 500 finished higher.",
+      "Reports cited several reasons: reports that Anthropic is exploring about 17 billion dollars in financing to buy Nvidia chips, Commerce Secretary Howard Lutnick's Senate hearing on chips reaching China, which investors read as easing pressure on Nvidia, and reports of US-China cooperation on chips. Analysts also noted that much of the jump is a bounce after weeks of selling driven by worries about AI spending, high valuations and interest rates."
+     ],
+     "why_it_matters": "A huge share of the US market's value now sits in a few AI-linked companies, so their swings move everyone's retirement savings. One great day doesn't settle the doubts about whether AI spending will pay off; it shows how nervous and sensitive investors are to every piece of AI news.",
+     "sources": [
+      {
+       "name": "Motley Fool",
+       "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over"
+      },
+      {
+       "name": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      },
+      {
+       "name": "OnInvest",
+       "url": "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia"
+      }
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "stories": [
+    {
+     "headline": "Google releases Gemini Titanium, an AI model for finding and fixing security holes",
+     "standfirst": "A specialist model for cyber defense, offered only to vetted organizations because the same skills could help attackers.",
+     "what_happened": "Google announced Gemini Titanium, a model trained specifically for security work: finding vulnerabilities, writing exploits to prove them, penetration testing, patching, reverse engineering malware and running security operations. Google says Chrome's security team used it on the Chromium codebase and found 140 previously unknown vulnerabilities, and that its patches were rated better than other leading models' in over 97% of cases. In a test by security firm Wiz, Google says it found a route to unauthenticated cloud access in about 15 minutes, after more than 370 hours of earlier AI agent work had found no critical issues. Access is limited to approved critical-infrastructure operators, allied governments and security researchers through a new tier called Fairwind Beacon, priced at 6 dollars per million input tokens and 30 dollars per million output tokens.",
+     "what_it_means": "Every large program has hidden mistakes, like a building with a few unlocked windows nobody has noticed. Attackers search for those windows; defenders try to find and lock them first. Titanium is an AI trained to be a very good window-checker: it reads code, guesses where a mistake might hide, tries to actually break in to prove it, and then suggests the repair. Because a tool that can break in can also be misused, Google is not selling it to everyone, only to checked organizations.",
+     "why_it_matters": "Security has always favored attackers, who need one hole, over defenders, who must close them all. A model that finds and patches holes at machine speed could tilt that balance, if defenders get it first. Concretely, a company could run it over its code before each release, the way it runs tests today. The numbers are Google's own claims and haven't been independently checked.",
+     "terms": [
+      [
+       "Vulnerability",
+       "A mistake in software that lets someone make it do something it shouldn't, like reading private data."
+      ],
+      [
+       "Exploit",
+       "A working piece of code that actually uses a vulnerability, proving it is real."
+      ],
+      [
+       "Zero-day",
+       "A vulnerability the software's makers don't know about yet, so there's no fix."
+      ],
+      [
+       "Penetration testing",
+       "Hiring someone to try to break into your own systems so you find the holes first."
+      ],
+      [
+       "Tokens",
+       "The small chunks of text a model reads and writes; AI services charge per million of them."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Google blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic: AI hasn't raised overall unemployment yet, but productivity is up and young workers face warning signs",
+     "standfirst": "A new data report finds no clear effect of AI on jobs or pay so far, faster productivity growth in AI-exposed industries, and worrying signs for entry-level hiring.",
+     "what_happened": "Anthropic published its December Economic Index report. It measures how exposed each job is to AI by how often people use Claude for that job's tasks. It found that workers in exposed jobs have had about 1 percentage point lower unemployment than others since 2022, with no AI-linked change, and that pay grew in step for both groups. Labor productivity in AI-exposed industries is up more than 20% since late 2022, versus 3% in less exposed industries, though the authors say AI can't explain the whole gap; their overall estimate is that AI added 0.3 to 1 percentage point per year to US productivity growth since 2025. On young workers, the report cites outside research showing junior employment falling more in exposed jobs, and finds that four-year computing enrollment is down just under 20% from its 2024 peak. 34% of workers in more exposed jobs reported slower hiring in the last three months, versus 25% of others.",
+     "what_it_means": "Productivity is how much work gets done per hour. If AI makes people faster, productivity should rise, and that's what the data hints at in industries that use AI most. The fear has been that faster work means fewer jobs. So far the report sees no rise in unemployment overall, but averages can hide trouble at the edges: recent graduates are only about 2% of the workforce, so even a big drop in their hiring barely moves the national unemployment number.",
+     "why_it_matters": "For someone early in their career, and that includes software students, the key signal isn't the overall unemployment rate but entry-level hiring, which is where the report sees softness. A practical takeaway: skills that pair well with AI tools, like understanding systems deeply enough to check what the AI produces, are the ones more likely to stay valuable. Keep in mind the report comes from an AI company and relies partly on its own usage data and a survey of its users.",
+     "terms": [
+      [
+       "Productivity",
+       "How much output is produced per hour of work."
+      ],
+      [
+       "Exposure",
+       "How much of a job's tasks an AI system can help with; here measured from real Claude usage."
+      ],
+      [
+       "Percentage point",
+       "The plain difference between two percentages: going from 3% to 4% is one percentage point."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "Anthropic",
+       "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+      }
+     ]
+    },
+    {
+     "headline": "GCPU: an open-source project that runs AI agents entirely inside an NVIDIA GPU",
+     "standfirst": "Instead of bouncing between GPU and CPU for every tool call, the agent's shell, files and tools live in GPU memory.",
+     "what_happened": "A group called Generated Computers released GCPU, an Apache-licensed open-source system it describes as an operating system for AI agents that runs inside the GPU. The CPU boots it and then stops; after that, one long-running GPU program loops through: pick an agent, run the model, run the agent's tool call (shell, files, Python) in a sandbox inside GPU memory, and feed the result back. Remote clients connect over RDMA, so the network card writes requests straight into memory the GPU can read. The project reports, on an A100 GPU, 1,000 isolated tool calls in 0.72 seconds versus 94 seconds with a standard CPU sandbox (about 130 times faster), and a first token in 80 ms versus 193 ms for vLLM with 16 users. It also lists limits: plain text generation is only about as fast as vLLM, single-stream speed was 14.9% slower on an H100, and networking from inside the GPU is still incomplete.",
+     "what_it_means": "An AI agent works in a loop: the model thinks, then uses a tool, like running a command, then reads the result and thinks again. Normally the thinking happens on the GPU and the tool runs on the CPU, so every step means a hand-off between them, like a chef who has to walk to another room every time they need an ingredient. GCPU puts the pantry inside the kitchen: the tools run on the GPU too, so there's no walking back and forth.",
+     "why_it_matters": "As agents make hundreds of small tool calls per task, those hand-offs add up. The idea mirrors what XLIO does for networking: remove the slow middleman from the hot path. Note the network piece: requests arrive by RDMA directly into GPU-readable memory, the same kernel-bypass idea Omri works with. These are the project's own early benchmarks, measured mostly on one GPU type, so treat them as a promising experiment, not a settled result.",
+     "terms": [
+      [
+       "AI agent",
+       "An AI system that doesn't just answer but takes actions in a loop: think, use a tool, look at the result, repeat."
+      ],
+      [
+       "Sandbox",
+       "A sealed-off space where code can run without being able to damage anything outside it."
+      ],
+      [
+       "RDMA",
+       "Remote direct memory access: a network card writes data straight into another machine's memory without that machine's CPU getting involved."
+      ],
+      [
+       "vLLM",
+       "Popular open-source software for serving language models efficiently."
+      ]
+     ],
+     "sources": [
+      {
+       "name": "GCPU on GitHub",
+       "url": "https://github.com/Generated-Computers/GCPU"
+      },
+      {
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+      }
+     ]
+    }
+   ]
+  },
+  "nature": {
+   "headline": "Superconductors reach a temperature milestone near water's freezing point",
+   "standfirst": "Squeezed to extreme pressure, a hydrogen-rich material carried electricity with zero resistance at around 0 °C.",
+   "paragraphs": [
+    "A superconductor is a material that carries electricity with no resistance at all, so no energy is lost as heat. The catch has always been temperature: most superconductors only work when cooled far below freezing, which is why MRI machines need expensive liquid helium. Nature reports that three research groups have now independently seen superconductivity close to water's freezing point, a goal physicists have chased for decades.",
+    "One of the papers, from the Max Planck Institutes for Chemistry and for the Structure and Dynamics of Matter in Germany, used a compound of lanthanum, scandium and hydrogen. Four samples became superconducting between 258 and 267 kelvin, that is about minus 15 to minus 6 degrees Celsius, while similar samples without scandium only did so below 250 K. The big catch: this happens only at a crushing pressure of roughly 250 gigapascals, about two and a half million times the air pressure around us, created by squeezing a speck of material between two diamond tips.",
+    "Part of what's new is how they made it. This field has a troubled history, including retracted papers, partly because results depended on hand-placing tiny flakes that few labs could reproduce. The German team used a focused ion beam, a kind of atomic-scale cutting tool, to cut and place a precise piece of starting material by computer, so other labs can follow the same recipe. The researchers note that the sample contains several crystal structures and it isn't yet clear which one is superconducting."
+   ],
+   "key_points": [
+    "What they found: a lanthanum-scandium hydride that conducts with zero resistance at up to about 267 K, close to 0 °C, confirmed by several independent groups.",
+    "How: tiny samples were squeezed between diamonds to about 250 gigapascals and heated with lasers to load them with hydrogen; the team checked for zero resistance and for the effect being suppressed by a magnetic field, the standard signs of superconductivity.",
+    "Why it matters: it shows superconductivity near everyday temperatures is physically possible, and a reproducible recipe helps settle a field full of disputed claims. It is not usable technology yet, because of the enormous pressure."
+   ],
+   "terms": [
+    [
+     "Superconductor",
+     "A material that conducts electricity with zero resistance, so no energy is wasted as heat."
+    ],
+    [
+     "Kelvin",
+     "A temperature scale that starts at absolute zero; 273 K is 0 °C."
+    ],
+    [
+     "Gigapascal",
+     "A unit of pressure; one gigapascal is about 10,000 times normal air pressure."
+    ],
+    [
+     "Hydride",
+     "A compound of hydrogen with another element, here metals."
+    ],
+    [
+     "Diamond anvil cell",
+     "A device that squeezes a tiny sample between two diamond tips to reach enormous pressures."
+    ]
+   ],
+   "url": "https://www.nature.com/articles/d41586-026-04102-y",
+   "source": "nature.com"
+  },
+  "study": {
+   "track": "Friday track: AI inference",
+   "title": "Speculative decoding: guessing ahead to go faster",
+   "big_idea": "A small, fast model guesses the next few tokens, and the big model checks all those guesses in a single step. Because checking several tokens costs the big model about the same as producing one, every correct guess is nearly free speed, and the final text is exactly what the big model would have written anyway.",
+   "background": [
+    "Recall how generation works: in the decode phase, a model produces one token at a time, and each new token depends on all the ones before it. To produce one token, the GPU must read every weight of the model from memory. An 8-billion-parameter model in 16-bit numbers is about 16 GB of weights; an H100 reads its HBM memory at about 3.35 TB/s, so one token takes at least about 5 milliseconds no matter how little math it needs. That makes decoding at small batch sizes memory-bandwidth bound: the GPU's math units mostly wait for data.",
+    "Here is the key trick that follows. Once the weights have been read for one step, using them for a few more tokens costs very little extra, because the math units were idle anyway. The model can process several tokens in one forward pass, just as it does during prefill, and for each position it produces a probability for what should come next. So checking whether five proposed tokens are right costs roughly the same as generating one.",
+    "Finally, many tokens are easy to predict. After 'The capital of France is', almost any model will say 'Paris'. A model ten or fifty times smaller often agrees with the big model on these easy tokens. Speculative decoding exploits that: let the cheap model handle the easy guesses, and let the big model act as the judge."
+   ],
+   "steps": [
+    "Draft: a small draft model (for example, a 1B model next to a 70B target) generates k tokens one at a time, typically k = 3 to 8. This is fast because the draft model's weights are small.",
+    "Verify: the big target model runs one forward pass over the prompt plus all k drafted tokens at once, reusing its KV cache. For each of the k positions it computes the probability it would have given to each possible next token.",
+    "Accept or reject, left to right: for each drafted token, compare the target's probability p with the draft's probability q. If p is at least q, accept it; otherwise accept it with probability p divided by q. With greedy decoding this simply means: keep the token if it matches the big model's top choice.",
+    "Fix the first miss: at the first rejected token, throw it and everything after it away, and sample a replacement from an adjusted distribution (the target's probabilities minus the draft's, renormalized). This correction is what makes the output mathematically identical in distribution to the target model alone.",
+    "Bonus token: if all k guesses are accepted, the target's forward pass already gives the probabilities for the next position, so you get one extra token for free. Each round therefore yields between 1 and k + 1 tokens.",
+    "Clean up and repeat: the KV cache entries for rejected tokens are discarded in both models, and the draft model starts guessing again from the new last token."
+   ],
+   "example": "A chat service runs a 70B model for a coding assistant. A 1B draft model proposes 4 tokens per round. Code is repetitive, so suppose each guess is accepted 80% of the time. The expected tokens per round is (1 - 0.8 to the 5th) divided by (1 - 0.8), about 3.4 tokens for one big-model pass plus four cheap draft passes. If the draft passes cost about a tenth of a big pass each, the round costs about 1.4 big passes for 3.4 tokens: roughly 2.4 times faster per user, with exactly the same answers. This is the kind of setup supported by TensorRT-LLM and vLLM.",
+   "why_xlio": "Speculative decoding makes each user's tokens arrive faster, which shrinks the time the GPU spends per token and makes everything around it, like streaming tokens back to users over TCP and moving requests between serving machines, a bigger share of the total latency. Fast, low-overhead sockets like XLIO's matter more as the GPU part gets quicker.",
+   "numbers": [
+    [
+     "Typical speedup reported in the original papers",
+     "about 2 to 3 times (Leviathan et al. 2023 report 2-3x on T5-XXL; DeepMind reports 2-2.5x on a 70B model)"
+    ],
+    [
+     "Typical draft length k",
+     "3 to 8 tokens"
+    ],
+    [
+     "Tokens per round",
+     "between 1 and k + 1"
+    ],
+    [
+     "Expected tokens per round with acceptance rate a",
+     "(1 - a^(k+1)) / (1 - a)"
+    ],
+    [
+     "H100 SXM memory bandwidth",
+     "about 3.35 TB/s"
+    ],
+    [
+     "Minimum time to read 16 GB of weights on an H100",
+     "about 5 ms per token"
+    ]
+   ],
+   "pitfall": "Misconception: speculative decoding trades quality for speed because a small model is writing part of the text. Wrong: the big model checks every token, and the accept/reject rule with the correction step guarantees the output has exactly the same distribution as the big model alone. The tradeoff is elsewhere: the draft model uses extra GPU memory and compute, and rejected guesses are wasted work. At large batch sizes, decoding stops being memory-bound and becomes compute-bound, so the 'free' verification is no longer free and the speedup shrinks or can even turn into a slowdown.",
+   "terms": [
+    [
+     "Token",
+     "A chunk of text, often part of a word, that a model reads or writes one at a time."
+    ],
+    [
+     "Decode",
+     "The phase where the model generates output tokens one after another."
+    ],
+    [
+     "Memory-bandwidth bound",
+     "Limited by how fast data can be read from memory, not by how fast the math can be done."
+    ],
+    [
+     "Draft model",
+     "A small, fast model that proposes guesses."
+    ],
+    [
+     "Target model",
+     "The big, accurate model whose output we actually want."
+    ],
+    [
+     "Acceptance rate",
+     "The fraction of drafted tokens the target model keeps."
+    ],
+    [
+     "Forward pass",
+     "One run of the model over its input to produce next-token probabilities."
+    ],
+    [
+     "KV cache",
+     "Stored intermediate results for earlier tokens so they don't have to be recomputed."
+    ]
+   ],
+   "question": "Speculative decoding gives a 2.5x speedup for a single user. Why might the same setup give almost no speedup when the server is handling 256 users at once?",
+   "answer": "With one user, each decode step is memory-bound: the GPU reads all the weights for a single token, and its math units are mostly idle, so verifying extra drafted tokens is almost free. With 256 users batched together, the weights are already reused across many tokens per step, so the GPU is busy with math (compute-bound). Now every extra drafted token being verified costs real compute, and rejected guesses waste capacity that could have served other users, so the gain shrinks or disappears.",
+   "reading": [
+    {
+     "name": "Leviathan, Kalman, Matias: Fast Inference from Transformers via Speculative Decoding (2023)",
+     "url": "https://arxiv.org/abs/2211.17192"
+    },
+    {
+     "name": "Chen et al., DeepMind: Accelerating Large Language Model Decoding with Speculative Sampling (2023)",
+     "url": "https://arxiv.org/abs/2302.01318"
+    },
+    {
+     "name": "TensorRT-LLM: Speculative Decoding",
+     "url": "https://nvidia.github.io/TensorRT-LLM/advanced/speculative-decoding.html"
+    }
+   ]
+  }
+ }
+}
