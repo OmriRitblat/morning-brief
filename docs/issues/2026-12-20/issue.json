@@ -1,0 +1,200 @@
+{
+  "sections": {
+    "israel": {
+      "lead": {
+        "headline": "Netanyahu's rally against the new government turns into a riot in Tel Aviv: 45 arrested, dozens of police hurt",
+        "standfirst": "The largest protest yet against Prime Minister Eisenkot's government shut the Ayalon Highway for six hours, and both sides blame each other for the violence.",
+        "paragraphs": [
+          "Thousands of right-wing protesters rallied in Tel Aviv on Saturday night against Prime Minister Gadi Eisenkot's government, answering a call from opposition leader Benjamin Netanyahu. Hundreds clashed with police, blocked the Ayalon Highway in both directions for about six hours, lit bonfires, threw stones and set off fireworks, and a police car was set on fire, according to the Times of Israel. Some protesters chanted 'death to Arabs', and journalists from i24 and Ynet were attacked. Police said 45 people were arrested in Tel Aviv and 43 officers were hurt; police used water cannon and stun grenades and reopened the roads at about 3:30 am. Train service was halted for a time after people walked onto the tracks.",
+          "Netanyahu, speaking by video, said 'We will fight in the Knesset, in the streets, and everywhere', called the government one of 'fraud and treachery' because it relies on Arab lawmakers, and told supporters not to use violence against police. He blamed Public Security Minister Yair Golan for the scenes. Golan accused Netanyahu of inciting violence and said, 'We will not let him drag Israel into a civil war.' Eisenkot condemned the violence and said his government protects the right to protest. Netanyahu said protesters will 'meet here again next week'."
+        ],
+        "sources": [
+          {"name": "Times of Israel", "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"},
+          {"name": "UPI", "url": "https://www.upi.com/Top_News/World-News/2026/12/19/protests-police-arrested-gadi-eisenkot-netanyahu/5071797733320"},
+          {"name": "Haaretz", "url": "https://www.haaretz.com/israel-news/2026-12-19/ty-article-live/.premium/netanyahu-expected-to-address-thousands-at-right-wing-rally-against-eisenkot/000001a2-8f17-deb3-adbe-cfd79e080000"}
+        ]
+      },
+      "briefs": [
+        {
+          "headline": "Eisenkot reportedly plans to give Hamas four months to disarm",
+          "text": "Channel 12 reported, citing a recording of Eisenkot speaking to Gaza-border mayors, that the government plans to give Hamas four months to disarm under the Board of Peace plan, and that the army would prepare a renewed campaign, possibly including Gaza City, if it does not. On the recording Eisenkot said 'nothing moves' without Hamas's weapons being handed over. Sderot's mayor criticized him on the same recording for keeping the previous government's commitments.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza/"
+        },
+        {
+          "headline": "Eisenkot meets Trump at Mar-a-Lago on Tuesday",
+          "text": "Their first face-to-face meeting is set for Tuesday at 11 pm Israel time in Florida. Axios reported, citing US and Israeli officials, that Trump wants Eisenkot's views on Iran, Gaza, Lebanon, Syria and Saudi normalization; the Prime Minister's Office called it a short visit to get acquainted and hold working talks.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/in-meeting-with-eisenkot-trump-hoping-to-draft-playbook-on-middle-east-report/"
+        },
+        {
+          "headline": "Army surges troops into the West Bank after a warning of a 'complex' attack",
+          "text": "After a late-Friday alert from the Shin Bet and military intelligence, the army deployed large forces across the West Bank and later focused on the Nablus area. By Saturday afternoon it said it had likely disrupted the planned attack, and a senior officer rejected online rumors of an October 7-style plot.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/idf-says-it-likely-disrupted-terror-attack-plans-after-overnight-west-bank-troop-surge/"
+        },
+        {
+          "headline": "Report: computers wiped and files missing in the Prime Minister's Office after the handover",
+          "text": "Channel 12, citing an unnamed source, reported that Eisenkot's staff found reformatted computers and no briefing papers or records left behind. Netanyahu did not respond to the report.",
+          "source": "Times of Israel",
+          "url": "https://www.timesofisrael.com/pmo-documents-said-missing-computers-wiped-before-netanyahu-left-office/"
+        }
+      ]
+    },
+    "us": {
+      "items": [
+        {
+          "label": "US news",
+          "headline": "Judge rules the government can't hold deportees at Guantanamo Bay",
+          "paragraphs": [
+            "US District Judge Sparkle Sooknanan ruled on Friday that the Trump administration cannot use the Navy base at Guantanamo Bay, Cuba, to hold immigrants who have been ordered deported. In an 80-page decision she wrote that Congress's authority for this kind of detention 'stops at the U.S. border', so immigration law does not let Homeland Security hold people abroad. The case was brought by two Nicaraguans and covers, as a class action, everyone moved there from US detention. According to the judge, 227 people were sent to Guantanamo between June 2025 and February 2026.",
+            "The administration argues that immigration law gives it broad power to run detention sites outside the country, and Homeland Security's top lawyer called the ruling reckless judicial activism. No appeal had been reported by Saturday. The ruling does not touch the separate prison for terrorism suspects."
+          ],
+          "why_it_matters": "It removes, for now, a tool the administration announced in early 2025 as a place for tens of thousands of migrants, and the case is likely to move to the appeals courts.",
+          "sources": [
+            {"name": "ABC News (AP)", "url": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation"}
+          ]
+        },
+        {
+          "label": "Stock market",
+          "headline": "Anthropic joins the Nasdaq-100 on Monday, and funds that track the index must buy billions in shares",
+          "paragraphs": [
+            "Anthropic, which went public on November 19, enters the Nasdaq-100 index before Monday's open under fast-track rules for big new listings. CNBC reported the shares were up 68% since the listing as Friday's trading began, and they went on to close at a record. JPMorgan estimates about 18.7 billion dollars of buying from funds such as the Invesco QQQ, which must hold every index stock in proportion; Anthropic is expected to be about 2.4% of the index.",
+            "Friday also capped a three-day rally: the S&P 500 rose 1.5% to about 7,301 and the Nasdaq Composite 1.9%, on a day when a record amount of options expired. Memory-chip maker Micron fell 6% despite record results, and Nike fell after sales dropped 11%."
+          ],
+          "why_it_matters": "When a giant joins an index, millions of savers who own index funds become part-owners automatically; analysts warn that expiring employee lock-ups could later add selling pressure.",
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"},
+            {"name": "StockTitan", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"}
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "stories": [
+        {
+          "headline": "OpenAI's models wrote fast AI software for a chip they had never seen",
+          "standfirst": "Given only the manual for Etched's new inference chip, OpenAI's models wrote code that ran at 97% of the chip's theoretical top speed.",
+          "what_happened": "On December 18 OpenAI published results from a collaboration with Etched, a startup building chips made only for running language models. OpenAI's models got the documentation for Etched's programming model, which was not in their training data. They wrote a key attention kernel for the Kimi-K3 model from scratch, numerically matching the reference, and optimized it to 97% of roofline in 28 hours. Starting from code already tuned by expert engineers, they raised prefill speed for Kimi-K3 by 14.2% in 30 hours and sped up DeepSeek-V3.1 decoding by 27% to 116% depending on how many users were served at once. OpenAI calls these early, self-measured results.",
+          "what_it_means": "A kernel is the small, heavily tuned piece of code that does one math job on the chip, like multiplying two big tables of numbers. Every new chip needs its own kernels, and writing them is slow work for rare specialists. Here an AI read the chip's manual and wrote kernels nearly as fast as the hardware allows, then improved code that humans had already tuned.",
+          "why_it_matters": "The biggest barrier for any new AI chip, including challengers to NVIDIA, is software: without good kernels, fast hardware sits idle. If AI can write that software in days, new chips can become useful far sooner, and the same idea applies to tuning networking or storage code for new hardware.",
+          "terms": [
+            ["Kernel (GPU or accelerator)", "A small program that runs one operation, like a matrix multiply, directly on the chip. Not the same as the operating-system kernel."],
+            ["Roofline", "The speed limit set by the chip's raw math power and memory bandwidth. 97% of roofline means almost nothing is left on the table."],
+            ["Prefill and decode", "Prefill is reading the whole prompt at once; decode is producing the answer one token at a time."]
+          ],
+          "sources": [{"name": "OpenAI", "url": "https://openai.com/index/faster-inference-with-etched/"}]
+        },
+        {
+          "headline": "Mistral and NVIDIA release Mistral 5 Nano and Flash, open models trained together",
+          "standfirst": "Europe's leading AI lab co-trained its new models with NVIDIA, and the smaller one fits on a single data-center GPU.",
+          "what_happened": "Mistral released previews of two open-weight models on December 17. Mistral 5 Nano has about 95 billion parameters, of which about 7 billion are used for each word, and runs on one NVIDIA H100. Mistral 5 Flash has 422 billion parameters with about 24 billion active and needs eight H100s or two Blackwell B200s. Both were pretrained from scratch with NVIDIA's Nemotron team, under NVIDIA's Nemotron Coalition of AI labs, and post-trained by Mistral in Europe. Mistral says Flash is on par with DeepSeek V4.1 Flash, and Nano with Anthropic's Claude Haiku 5.5, on the Artificial Analysis index; these are company and benchmark-site figures.",
+          "what_it_means": "Open weights means anyone can download the model and run it on their own servers. These are mixture-of-experts models: instead of one giant brain that works on every word, the model has many specialist sub-networks and a router picks a few for each word. So a 95-billion-parameter model does only about 7 billion parameters' worth of math per word, which makes it much cheaper to run.",
+          "why_it_matters": "Banks, hospitals and governments that can't send data to an outside AI service can now run a strong model in-house on one GPU. For NVIDIA, co-training open models is a way to make sure the best open models run best on its hardware.",
+          "terms": [
+            ["Open weights", "The model's trained numbers are published, so anyone can download and run it."],
+            ["Mixture of experts (MoE)", "A model built from many specialist parts, where only a few are switched on for each word."],
+            ["Active parameters", "How many of the model's numbers are actually used for each word, which decides the cost and speed."]
+          ],
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+            {"name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/"}
+          ]
+        },
+        {
+          "headline": "Anthropic publishes Rattle, a programming language where AI-written code comes with proof",
+          "standfirst": "Instead of trusting code an AI wrote, Rattle asks the AI to also write a mathematical proof that the code does what it promises.",
+          "what_happened": "Anthropic released Rattle on GitHub as an unmaintained research preview under the Apache 2.0 license. It is a Rust-like language where each function states what must be true before it runs and what it guarantees afterward, and the compiler demands a machine-checked proof of both. The project includes its own proof checker, AnTT, which re-checked more than 230,000 theorems from the Mathlib math library, and a formal model of x86 processors and Linux. Anthropic says a verified zlib decompressor written in Rattle runs about 1.5 times as fast as libdeflate in preliminary tests. The authors warn it has known holes, no security audit, and should not be used in production.",
+          "what_it_means": "Normally we check code by testing it, which only shows it works for the cases we tried. A proof shows it works for every possible input, like the difference between checking a bridge with ten trucks and calculating that it holds any load up to its limit. Writing proofs by hand is so slow that almost nobody does it, but AI can write lots of them, and a simple checker can confirm each one.",
+          "why_it_matters": "As AI writes more of the world's code, humans can't review it all. A language where the machine must prove its code safe, for example that it never reads past the end of a buffer, is one answer. It can even make code faster, because proven-safe checks can be removed.",
+          "terms": [
+            ["Formal verification", "Proving with math, checked by a computer, that a program always behaves as specified."],
+            ["Contract (requires and ensures)", "A written promise about a function: what must be true before it runs, and what it guarantees after."],
+            ["Proof checker", "A small, trusted program that confirms each step of a proof is valid."]
+          ],
+          "sources": [{"name": "Anthropic on GitHub", "url": "https://github.com/anthropics/rattle"}]
+        }
+      ]
+    },
+    "nature": {
+      "headline": "The super El Niño is driving a record surge of carbon dioxide in the air",
+      "standfirst": "Heat and drought are weakening the forests and soils that normally soak up part of our emissions.",
+      "paragraphs": [
+        "Since August, carbon dioxide has been building up in Earth's atmosphere at record speed, almost twice the average pace of the past decade, according to satellite measurements. Researchers say this is not because people are burning much more fossil fuel. It's because of the record-strong El Niño, a natural warming of the tropical Pacific that shifts weather around the world, on top of climate change.",
+        "Land plants and soils normally act like a sponge, absorbing a large share of the carbon dioxide we emit. During this El Niño, heat and drought in the tropics have stressed plants so they take in less, sped up the rotting of dead plant matter, which releases carbon, and fed wildfires such as those in Indonesia's forests and peat bogs. NASA scientist Sudhanshu Pandey called the rate of buildup 'unprecedented for any past El Niño that we have seen'. The oceans usually absorb more during El Niño, so they are not thought to be the cause.",
+        "Scientists expect the land sponge to recover once El Niño fades, returning to full strength around 2028. But El Niño is only now peaking and will last well into 2027, and researchers warn that a warmer world could make these weak years more common."
+      ],
+      "key_points": [
+        "What they found: carbon dioxide has been accumulating since August at almost double the past decade's average rate, a record for any El Niño.",
+        "How: satellites that measure carbon dioxide from orbit, plus data showing reduced plant growth in the tropics and large wildfires.",
+        "Why it matters: nature's ability to absorb our emissions weakens in hot, dry years, so warming can feed on itself, and climate targets depend on that natural sponge."
+      ],
+      "terms": [
+        ["El Niño", "A natural pattern where the tropical Pacific Ocean warms up for a year or so, changing rain and temperatures around the world."],
+        ["Carbon sink", "Anything that absorbs more carbon dioxide than it releases, like a growing forest. Think of it as a sponge for our emissions."],
+        ["Photosynthesis", "How plants use sunlight to turn carbon dioxide and water into food, pulling carbon out of the air."]
+      ],
+      "url": "https://www.nature.com/articles/d41586-026-04094-9",
+      "source": "nature.com"
+    },
+    "spacex": {
+      "lead": {
+        "headline": "Starship Flight 16 aims to launch tonight at 11 pm Israel time, but the weather may not cooperate",
+        "standfirst": "SpaceX will try to catch both the booster and the ship with the launch tower, which would be the first full recovery of an orbital rocket.",
+        "paragraphs": [
+          "SpaceX is targeting Sunday, December 20, for Starship Flight 16 from Starbase, Texas, with a 75-minute window opening at 11 pm Israel time. The FAA has licensed the flight. Local forecasts show heavy cloud, rain chances and strong winds high up, which often push launches to a backup day; backups are December 21 and 22, and after that SpaceX would pause until January 4.",
+          "The plan: the Super Heavy booster returns about six and a half minutes after liftoff to be caught by the tower's arms, which failed on Flight 15 when the booster ran short of fuel. The ship releases 24 Starlink satellites, orbits for nearly a day, and comes back to be caught about 22 and a half hours after launch, only if its systems check out. Catching both stages is the key step to reusing the whole rocket like an airliner."
+        ],
+        "sources": [
+          {"name": "Teslarati", "url": "https://www.teslarati.com/spacex-confirms-starship-flight-16-launch-date-double-catch-attempt/"},
+          {"name": "Space.com", "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"},
+          {"name": "Space Launch Schedule", "url": "https://www.spacelaunchschedule.com/launch/starship-starlink-group-31-3-starship-flight-16/"}
+        ]
+      }
+    },
+    "study": {
+      "track": "Sunday track: XLIO and kernel bypass",
+      "title": "Interrupts vs polling, and busy-polling: how a program finds out a packet has arrived",
+      "big_idea": "There are two ways to learn that a packet has arrived: the network card interrupts the CPU (a doorbell), or the program keeps checking (looking out the window). Interrupts save CPU but add microseconds of delay; polling burns a CPU core but notices new packets almost instantly, which is why XLIO polls.",
+      "background": [
+        "When a packet arrives, the network card copies it into memory using DMA and writes a small completion entry into a completion queue, a ring of records that says 'slot number N now holds a packet'. The data is now in memory, but nobody knows it yet. Someone has to look.",
+        "An interrupt is a hardware signal that makes the CPU stop what it's doing, save its place, and jump to a handler in the kernel. It's like a doorbell: you can do other things until it rings. But answering it costs time: the CPU switches to kernel code, caches get disturbed, and if the app was asleep, the scheduler has to wake it and switch back to it. Altogether that's typically several microseconds per wake-up.",
+        "Polling means checking the completion queue in a loop: 'anything new? anything new?'. Each check is just a memory read, tens of nanoseconds when there's nothing, so a new packet is seen almost the moment it lands. The price is that the core spins at 100% even when no traffic arrives."
+      ],
+      "steps": [
+        "Interrupt mode: the NIC writes the packet and completion entry to memory, then raises an interrupt (MSI-X) on one CPU core.",
+        "The kernel's interrupt handler does almost nothing: it masks further interrupts from that queue and schedules NAPI polling, so a flood of packets doesn't cause a flood of interrupts.",
+        "NAPI then polls the queue in a softirq, taking up to dev_weight packets per device (default 64) and up to netdev_budget per cycle, builds socket buffers, runs TCP/IP, and queues data on the socket. When the queue is empty it re-enables interrupts.",
+        "If the app was blocked in recv() or epoll_wait(), the kernel wakes it; the scheduler switches to it, and it copies the data out. This wake-up path is where much of the latency hides.",
+        "Interrupt coalescing (set with ethtool -C, e.g. rx-usecs) tells the NIC to wait a little and batch several packets per interrupt: fewer interrupts and less CPU, but added delay.",
+        "Kernel busy-polling: with SO_BUSY_POLL on a socket, or the sysctls net.core.busy_read and busy_poll (in microseconds, off by default, kernel docs suggest about 50), a blocked recv() or poll() first spins on the device queue for that long before going to sleep.",
+        "XLIO goes all the way: the app's own thread polls the NIC's completion queue in user space, with no interrupt and no system call. XLIO_RX_POLL sets how many empty polls happen before it falls back to sleeping on an interrupt (default 100000; -1 means poll forever)."
+      ],
+      "example": "A trading app runs sockperf ping-pong through XLIO. With XLIO_RX_POLL=-1 and the thread pinned to one core with taskset, the core shows 100% busy all day, even when the market is quiet, but each reply leaves within a couple of microseconds of the request arriving. Set XLIO_RX_POLL=1 and CPU use drops sharply, but every message now waits for an interrupt and a wake-up, adding microseconds and making latency jumpier.",
+      "why_xlio": "Polling is half the reason XLIO is fast. Because XLIO's network stack runs inside the application, the thread that calls recv() can check the completion queue itself, with no interrupt, no kernel transition and no wake-up. XLIO_RX_POLL and XLIO_SELECT_POLL let you choose where you sit between lowest latency and lowest CPU use.",
+      "numbers": [
+        ["Linux NAPI packets per device per poll (dev_weight)", "64 by default"],
+        ["Kernel busy-poll sysctls (busy_read, busy_poll)", "0 (off) by default; about 50 microseconds suggested"],
+        ["XLIO_RX_POLL default", "100000 empty polls before sleeping; -1 = poll forever, 1 = lowest CPU use"],
+        ["Cost of one empty poll", "a memory read, tens of nanoseconds"]
+      ],
+      "pitfall": "Misconception: polling is always faster, so turn it on everywhere. Polling only wins when a core is dedicated to the job. If several busy-polling threads share fewer cores, they steal time from each other and from the threads doing real work, and latency gets worse. It also wastes power and makes CPU-usage metrics useless for spotting overload.",
+      "terms": [
+        ["Interrupt", "A hardware signal that makes the CPU drop what it's doing to handle an event, like a doorbell."],
+        ["Polling", "Repeatedly checking whether something has happened, instead of waiting to be told."],
+        ["NAPI", "Linux's hybrid: take one interrupt, then switch to polling while packets keep coming."],
+        ["Softirq", "Deferred kernel work that runs soon after an interrupt, outside the urgent handler."],
+        ["Interrupt coalescing", "Asking the NIC to batch several packets per interrupt to save CPU, at the cost of delay."],
+        ["Completion queue", "A ring in memory where the NIC writes a short record for each finished job or received packet."]
+      ],
+      "question": "Your XLIO app polls forever (XLIO_RX_POLL=-1) and has great latency on a test machine. In production, you run 8 such threads on a 4-core VM and latency gets much worse. Why?",
+      "answer": "Polling only helps when each poller has its own core. With 8 spinning threads on 4 cores, the scheduler time-slices them, so a thread may be off the CPU for milliseconds while its packet sits in the queue. Pin one polling thread per dedicated core, or reduce XLIO_RX_POLL so idle threads sleep and give up the CPU.",
+      "reading": [
+        {"name": "NVIDIA XLIO: Basic performance tuning", "url": "https://docs.nvidia.com/networking/display/XLIOv135/Basic+Performance+Tuning"},
+        {"name": "Linux kernel docs: NAPI", "url": "https://docs.kernel.org/networking/napi.html"},
+        {"name": "Linux kernel docs: net sysctls (busy_poll, busy_read)", "url": "https://docs.kernel.org/admin-guide/sysctl/net.html"}
+      ]
+    }
+  }
+}
