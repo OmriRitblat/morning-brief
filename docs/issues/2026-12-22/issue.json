@@ -1,0 +1,163 @@
+{
+ "sections": {
+  "israel": {
+   "lead": {
+    "headline": "Eisenkot meets Trump tonight, as Netanyahu says a strike on Iran was canceled and the new government denies it",
+    "standfirst": "The prime minister's first meeting with the US president is about Iran, and a dispute over what happened in the last days of the old government is following him there.",
+    "paragraphs": [
+     "Prime Minister Gadi Eisenkot flew to Florida overnight for his first meeting as prime minister with President Trump, set for midnight tonight Israel time at Mar-a-Lago. His office says Iran is the main topic. According to an official there, Eisenkot will say the Iranian regime cannot be toppled from the air, and that the priority is destroying the nuclear program, starting with about 440 kilograms of enriched uranium. Gaza is also on the agenda, and Channel 12 reports he will ask to extend US military aid.",
+     "On Monday, opposition leader Benjamin Netanyahu said that on December 9, a day before leaving office, he ordered the army to prepare an attack on Iran within days, \"with the Americans – but without them if necessary,\" and that the new government canceled it. Eisenkot's party called this a lie, and his office said no operational plan was canceled. Defense Minister Avigdor Liberman called Netanyahu's order \"manifestly illegal.\" The Jerusalem Post, citing unnamed sources, says army chief Eyal Zamir opposed attacking alone but supported a joint strike with the US."
+    ],
+    "sources": [
+     {"name": "Times of Israel: the meeting", "url": "https://www.timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office/"},
+     {"name": "Times of Israel: Netanyahu's claim", "url": "https://www.timesofisrael.com/netanyahu-says-he-was-ready-to-attack-iran-without-us-claims-eisenkot-canceled-strike-yashar-lies/"},
+     {"name": "Jerusalem Post", "url": "https://www.jpost.com/israel-news/defense-news/article-918922"}
+    ]
+   },
+   "briefs": [
+    {"headline": "Four arrested after a protest at the entrance to Jerusalem turns violent", "text": "Dozens of anti-government protesters blocked the road at the Chords Bridge on Monday night. Police said a Molotov cocktail, stones and bottles were thrown at officers, and asked parents to keep minors away. President Herzog met Eisenkot and Netanyahu separately and said: \"Protest — absolutely! Violence — absolutely not!\"", "source": "Times of Israel", "url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance/"},
+    {"headline": "Finance minister says billions were spent on defense without approval", "text": "Liran Avisar Ben-Horin told the Knesset she found \"a large hole in the defense budget of many billions of shekels of unauthorized spending.\" Ynet cites reports putting it at about 20 billion shekels; the approved 2026 defense budget was a record 143 billion. She wants an investigation. The reports we read carried no response from the Defense Ministry or the previous government.", "source": "Ynet", "url": "https://www.ynetnews.com/business/article/bypoiaibqe"},
+    {"headline": "Attorney general: the state can't fund yeshivas whose students ignore the draft", "text": "Gali Baharav-Miara told the High Court that under current law the state may not fund, directly or indirectly, Torah study by people who are required to enlist and haven't settled their status. She noted that the cabinet has just committed to reaching \"a historic arrangement\" on ultra-Orthodox service, with a public committee to consider sanctions.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/ag-says-state-cannot-currently-legally-fund-yeshivas-where-students-do-not-enlist/"},
+    {"headline": "French foreign minister visits a Gaza crossing, and the two countries disagree on what it meant", "text": "Jean-Noel Barrot went to Kerem Shalom with trucks of tents and said \"the door to Gaza opened today.\" Israel's Foreign Ministry said he never left the crossing and that \"no blockade was broken because there was no blockade.\"", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/israel-responds-to-french-fm-he-didnt-break-any-blockade-and-he-never-left-kerem-shalom-crossing/"}
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "label": "US news",
+     "headline": "Congress sends Trump a sweeping AI chip export law, 331 to 0",
+     "paragraphs": [
+      "The House on Monday passed the package the Senate approved on Sunday, and it now goes to President Trump. It has three parts. One restricts sales of advanced AI chips to China and other rival countries and lets Congress review specific export licenses. The second requires location-tracking technology in AI chips, to catch chips that are smuggled onward. The third pushes allied countries to stop selling chipmaking machines that American companies are already barred from selling.",
+      "It isn't clear whether Trump will sign it. The EU said it \"regrets\" the part aimed at foreign companies, and China's Commerce Ministry warned of severe disruption to the global chip supply chain. JPMorgan analysts estimate it could cut revenue at ASML, the Dutch maker of the most advanced chipmaking machines, by about 10 percent."
+     ],
+     "why_it_matters": "Until now the White House could loosen or tighten chip rules largely on its own. If this becomes law, limits on companies such as NVIDIA are written into legislation, and a chip's ability to report where it is becomes a legal requirement that hardware teams have to build.",
+     "sources": [
+      {"name": "NBC News", "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"},
+      {"name": "ABC News", "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"},
+      {"name": "AP via Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/us-house-passes-bill-331-0-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"}
+     ]
+    },
+    {
+     "label": "Stock market",
+     "headline": "The US government is paying 5 percent to borrow again, as traders bet on another rate hike",
+     "paragraphs": [
+      "The yield on the 10-year US Treasury note climbed back above 5 percent on Monday, to about 5.02 percent. A yield is the yearly return an investor gets for lending money to the government. It rose because traders now see roughly an 85 percent chance that the Federal Reserve raises rates again in January, and because investors have been moving money out of bonds as tech stocks recover.",
+      "Stocks rose anyway: the S&P 500 gained 0.66 percent, its fourth gain in a row. The next test is Wednesday's PCE report, the Fed's preferred inflation measure. Economists expect prices to be 3.7 percent higher than a year ago, against the Fed's 2 percent target."
+     ],
+     "why_it_matters": "The 10-year yield is a reference price for mortgages and company loans. It's also the safe alternative to stocks: when you can earn 5 percent with very little risk, a company whose big profits are years away has to look much better to be worth buying. That is why tech stocks are the most sensitive to it.",
+     "sources": [
+      {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"},
+      {"name": "Swingfolio market summary", "url": "https://swingfolio.com/daily/us/2026-12-21/afternoon"}
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "stories": [
+    {
+     "headline": "OpenAI's GPT-Ada designs processors and speeds up GPU code, but only selected companies can use it",
+     "standfirst": "A new program called Voyager gives a few partners, including AMD, a model that OpenAI doesn't plan to release widely.",
+     "what_happened": "OpenAI opened Voyager, an early-access program, with a first model called GPT-Ada. Reported partners include AMD, Mazda, Epic Games, Shopify and Datadog. OpenAI says that when asked to design a 64-bit RISC-V processor core from a written description, 90 percent of the model's designs met all the requirements, and those averaged 5 times the estimated throughput of a reference design, compared with 2.1 times for its flagship GPT-6.3 Astra. It also says teams of GPT-Ada agents rewrote GPU code so that GPT-6.3 Astra serves over 30 percent more work at about the same response time. OpenAI rates the model as reaching its \"Critical\" risk level for cybersecurity. These are OpenAI's own numbers.",
+     "what_it_means": "A processor core is the part of a chip that carries out instructions. Engineers describe it in code, and software turns that into a circuit layout, so a model that writes good code can in principle design hardware. RISC-V is a free, open standard for which instructions a processor understands, which makes it a handy test. \"Kernel\" here doesn't mean the Linux kernel: a GPU kernel is a small program that runs on the graphics chip, such as the one that multiplies matrices. Making those faster is like reorganizing a kitchen so the same cooks serve more meals.",
+     "why_it_matters": "If the 30 percent figure holds up elsewhere, it is like getting almost a third more output from the same GPUs without buying any. A company running its own AI service could ask agents to tune its hottest GPU code overnight and measure the result in the morning. The caution is that the processor results are estimates of a design, not measurements of a manufactured chip, and outsiders can't check them freely while access is limited.",
+     "terms": [["RISC-V", "An open, free-to-use standard that defines the instructions a processor understands."], ["GPU kernel", "A small program that runs on the graphics chip, for example to multiply matrices. Unrelated to an operating system kernel."], ["Throughput", "How much work gets done per second, as opposed to how long one task takes."]],
+     "sources": [{"name": "OpenAI", "url": "https://openai.com/index/voyager/"}, {"name": "Fortune", "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"}, {"name": "BigGo Finance", "url": "https://finance.biggo.com/news/a715e131-a1ed-4d6a-af8c-a943462f465c"}]
+    },
+    {
+     "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, and stops Opus from helping build rival models",
+     "standfirst": "Better scores at the same price, plus a new and disputed kind of restriction.",
+     "what_happened": "Anthropic released two models on Monday. Opus is its larger, paid model and Sonnet the cheaper one, now the default for free users. Anthropic reports that Opus 5.6 scores 57.6 percent on the FrontierCode 2.0 coding test, up from 47.3 for Opus 5.5, and 63 percent on AutomationBench, up from 27. Prices are unchanged: 4 dollars per million tokens read and 20 per million written for Opus, 2 and 10 for Sonnet. Requests to Opus 5.6 about pretraining language models are now handed to the older Opus 5.5. Elon Musk, who runs a competing AI company, and Hugging Face chief Clément Delangue criticized the idea. Disclosure: this newsletter is written with Claude, so treat this as a summary of what Anthropic and others say, not a review.",
+     "what_it_means": "Pretraining is the first and most expensive stage of making a language model, when it learns from enormous amounts of text. Anthropic says it wants to slow the spread of techniques that would let others build powerful models without safety limits. The block works through a classifier, a small separate model that reads each request and decides which bigger model answers it, a bit like a receptionist who sends certain questions to a different desk. Anthropic says ordinary coding and general machine learning work shouldn't be affected, and admits there will be false alarms.",
+     "why_it_matters": "For everyday use, the practical news is a stronger model at the same price, for example for an agent that works through a long bug fix. The bigger question is who decides what an AI tool may help with. Critics say the block hurts legitimate research, while Anthropic said it expected the approach to be unpopular. If you do systems work near model training, check which model actually answered.",
+     "terms": [["Pretraining", "The first stage of building a language model, when it learns general patterns from huge amounts of text."], ["Token", "A piece of a word. Models read and write in tokens, and companies charge by them."], ["Classifier", "A model whose only job is to sort inputs into categories, such as allowed or restricted."]],
+     "sources": [{"name": "Anthropic", "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"}, {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"}]
+    },
+    {
+     "headline": "AMD runs a 763-billion-parameter DeepSeek model on one desktop chip",
+     "standfirst": "The trick is knowing which parts of a model need fast memory and which can wait on a disk.",
+     "what_happened": "AMD says a PC with its Ryzen AI Max+ PRO 495 chip and 192 gigabytes of memory can run DeepSeek V4.1 Flash at up to 32 tokens per second. The company calls the result preliminary: it's the average of three runs of one short prompt. The model has three parts: a 552-billion-parameter main network, a 196-billion-parameter lookup table called Engram, and a 14-billion-parameter helper called a drafter. AMD used a version squeezed to about 2 bits per number, with 165 gigabytes of weights in memory and the 135-gigabyte Engram table on an ordinary NVMe disk. Without the drafter, the reported speed is 19.7 tokens per second.",
+     "what_it_means": "Three ideas make this fit. First, quantization: storing each number with fewer bits, like saving a photo at lower quality. Second, the main network is a mixture of experts, so only about 16 billion parameters work on each word it writes, even though all of them must be stored. Third, the Engram table works like a dictionary: the text itself tells you exactly which entry to look up, so the computer can fetch just that entry from disk instead of keeping the whole book on the desk. The drafter then guesses several words ahead and the main model checks them together, which is Friday's lesson, speculative decoding, in action.",
+     "why_it_matters": "A model this size normally lives in a data center. Running it on a desk means a hospital or law firm could use a large model without its documents leaving the building. The same idea matters at scale: if part of a model can live in slower, cheaper storage, expensive GPU memory is freed for other work, and the speed of storage and networks starts to matter more. The catch is that 2-bit compression can reduce answer quality, and one short prompt says little about long jobs.",
+     "terms": [["Parameters", "The numbers a model learned in training. More of them means more memory needed."], ["Quantization", "Storing a model's numbers with fewer bits, to save memory at some cost in accuracy."], ["Engram table", "A big lookup table inside the model whose entries are found directly from the text, so it can sit on a disk."], ["Drafter", "A small, fast model that guesses the next few tokens so the big model only has to check them."]],
+     "sources": [{"name": "Dataconomy", "url": "https://dataconomy.com/2026/12/21/amd-runs-deepseeks-763b-ai-model-on-a-single-ryzen-chip/"}, {"name": "AMD", "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"}]
+    }
+   ]
+  },
+  "nature": {
+   "headline": "Electricity with no losses, at almost the temperature of ice",
+   "standfirst": "Three groups report a material that conducts perfectly near water's freezing point, but only while being crushed between diamonds.",
+   "paragraphs": [
+    "Every ordinary wire wastes some electricity as heat. A superconductor wastes none, but the ones we use today, for example in MRI scanners, must be kept extremely cold. Nature reports that three groups have now seen superconductivity in a mix of lanthanum, scandium and hydrogen at around 270 kelvin, about minus 3 degrees Celsius. That's a chilly winter day rather than deep space. The previous best for this family, from 2019, was roughly 250 to 260 kelvin.",
+    "The catch is pressure. One of the teams, at Germany's Max Planck Institute for Chemistry, squeezed specks of material between two diamond tips to about 250 gigapascals, roughly 2.5 million times normal air pressure. Four of its samples became superconducting between 258 and 267 kelvin, while samples without scandium did so only below 250. Release the pressure and the effect can't be used, so there will be no lossless power lines yet. The field has also been burned by a discredited room-temperature claim, which is why several independent results matter. Even so, the Max Planck team notes that a separate study didn't see the effect, and that its own samples were mixtures, so it isn't yet clear exactly which crystal does the superconducting."
+   ],
+   "key_points": [
+    "What they found: a hydrogen-rich material that carries electricity without loss at about 270 kelvin, just below the freezing point of water.",
+    "How: tiny samples crushed between diamond tips and heated with a laser. The Max Planck team used a focused beam of ions to cut and place each speck precisely, so that other labs can repeat the recipe.",
+    "Why it matters: it shows that superconductivity doesn't have to mean extreme cold. The next challenge is finding a material that does it without the extreme pressure."
+   ],
+   "terms": [["Superconductor", "A material that carries electric current with zero loss, once it's below a certain temperature."], ["Kelvin", "A temperature scale that starts at the coldest possible point. Water freezes at 273 kelvin, which is 0 degrees Celsius."], ["Diamond anvil", "Two diamonds with tiny flat tips pressed together to create enormous pressure on a speck of material."]],
+   "url": "https://www.nature.com/articles/d41586-026-04102-y",
+   "source": "nature.com"
+  },
+  "spacex": {
+   "lead": {
+    "headline": "Starship's booster is caught by the launch tower; the ship tries the same tonight at about 9:45 pm",
+    "standfirst": "If the second catch works, it will be the first time a whole orbital rocket has come back to its launch site.",
+    "paragraphs": [
+     "Starship Flight 16 lifted off from Texas on Monday at about 11:14 pm Israel time, a day after a leak on the launch pad stopped the first attempt. About six and a half minutes later, the tower's giant arms caught the Super Heavy booster, the lower part of the rocket. It was the first booster catch since March 2025 and the first for the newer Version 3 design.",
+     "The upper part, Ship 43, reached an orbit about 275 kilometers up and released 24 Starlink satellites. It's due back about 22.5 hours after launch, around 9:30 to 9:45 pm tonight Israel time, for its own catch, but only if checks show its engines and heat shield are healthy. Catching both parts matters because a rocket that lands on its launch tower could be refueled and flown again, like an airplane, instead of being thrown away."
+    ],
+    "sources": [
+     {"name": "Teslarati", "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"},
+     {"name": "SpaceNews", "url": "https://spacenews.com/starship-launches-on-flight-16-catches-booster/"}
+    ]
+   }
+  },
+  "study": {
+   "track": "Tuesday track: TCP in depth",
+   "title": "Nagle's algorithm and delayed ACK: the small-message latency trap",
+   "big_idea": "TCP has two polite habits meant to avoid tiny packets. The sender waits for an acknowledgment before sending another small piece, and the receiver waits a little before sending that acknowledgment. Each is sensible alone, but together they can leave both sides waiting for each other, turning a reply that should take microseconds into one that takes 40 milliseconds or more.",
+   "background": [
+    "Every TCP packet carries headers: at least 20 bytes for IP and 20 for TCP. If an app sends one byte at a time, each byte travels in a 41-byte packet. That's like sending a truck for every envelope. TCP prefers full packets, called full-sized segments, which on normal Ethernet carry about 1,460 bytes of data.",
+    "The receiver confirms what arrived by sending back an ACK, short for acknowledgment. An ACK with no data is itself a small, almost empty packet, so it's nice if it can ride along with data that is going that way anyway. That is called piggybacking.",
+    "One more thing to remember: TCP carries a stream of bytes, not messages. It doesn't know where your request starts or ends. If your app writes a header and then a body in two separate calls, TCP sees two small pieces of data and has no idea that the other side needs both before it can answer."
+   ],
+   "steps": [
+    "The app writes a small header, say 100 bytes. Nothing is waiting to be acknowledged, so TCP sends it right away.",
+    "The app writes a small body, say 200 bytes. Now Nagle's algorithm, on by default, steps in: this piece is smaller than a full segment and earlier data is still unacknowledged, so TCP holds it. Linux uses a slightly gentler version (Minshall's), which holds a small piece only if an earlier small piece is unacknowledged. Here it is.",
+    "The header reaches the other machine. The server app reads it, sees that the body is missing, and waits. It has nothing to reply yet.",
+    "The server's TCP also waits. Delayed ACK says: don't send a bare ACK yet, a reply may come that it can ride on, or a second full segment may arrive. It starts a timer instead, which in Linux is between 40 and 200 milliseconds.",
+    "Now everyone is stuck. The client won't send the body until it gets an ACK, the server's TCP won't send the ACK until there's a reply or the timer fires, and the server app can't reply without the body.",
+    "The timer fires, and the bare ACK goes out. The client's TCP releases the body, the server answers at once, and the exchange completes, about 40 milliseconds late.",
+    "The fix is on the sender. Set TCP_NODELAY on the socket so small pieces go out immediately, and hand TCP the whole message in one call, using writev or a single buffer, so there's only one piece to send."
+   ],
+   "example": "A client in a data center talks to a key-value store over a connection with a 100-microsecond round trip. It sends each request as two writes, header then key, and waits for the answer. It should manage thousands of requests a second on that one connection. With both habits on, each request can stall for about 40 milliseconds, so it manages about 25 a second. CPU use is close to zero, no packets are lost and the network is idle, which makes it look mysterious. A packet capture gives it away: a small packet, a gap of almost exactly 40 milliseconds, then a bare ACK. Combining the two writes into one, or setting TCP_NODELAY, makes the gap disappear.",
+   "why_xlio": "XLIO runs its own TCP in user space, so these two habits are its job, not the kernel's. By its documentation, both are active by default: network.protocols.tcp.nodelay.enable is false and network.protocols.tcp.quickack is false, and its TCP timer ticks every 100 milliseconds by default. Bypassing the kernel saves microseconds, but one Nagle stall costs thousands of times more. So if an app is oddly slow with small messages under XLIO, check first whether it sets TCP_NODELAY. Turning on quickack also breaks the deadlock, but it costs an extra packet and extra work for each packet received.",
+   "numbers": [
+    ["Nagle's original example", "41-byte packets for 1 byte of data, a 4,000% overhead (RFC 896, 1984)"],
+    ["Linux delayed ACK timer", "40 ms minimum, 200 ms maximum"],
+    ["Limit in the TCP standard", "an ACK must be delayed less than 500 ms (RFC 9293)"],
+    ["ACK frequency in the standard", "at least one for every second full-sized segment"],
+    ["TCP_CORK limit in Linux", "data is held for at most 200 ms"],
+    ["XLIO defaults", "nodelay off, quickack off, TCP timer 100 ms"]
+   ],
+   "pitfall": "\"Nagle's algorithm waits 40 milliseconds to collect more data.\" Nagle has no timer at all. It waits for an ACK, so on its own it costs at most about one round trip, which is tiny in a data center. The 40 milliseconds come from the other side's delayed ACK timer. It also doesn't show up everywhere: Linux sends ACKs immediately at the start of a connection, so a quick test can look fine while a long-lived connection stalls. And the fix has a price: with TCP_NODELAY, an app that writes many tiny pieces sends many tiny packets, so batch in the app first.",
+   "terms": [
+    ["Nagle's algorithm", "A sender rule: don't send another small piece while earlier data is still unacknowledged."],
+    ["Delayed ACK", "A receiver rule: wait briefly before acknowledging, in case the ACK can travel with a reply."],
+    ["TCP_NODELAY", "A socket option that turns Nagle's algorithm off for one connection."],
+    ["TCP_QUICKACK", "A Linux socket option that asks for immediate ACKs. It isn't permanent, so the system can switch back to delaying."],
+    ["TCP_CORK", "A Linux socket option that says: hold incomplete packets until I say I'm finished."],
+    ["writev", "A system call that sends several separate buffers in one call, as if they were one."]
+   ],
+   "question": "An app sends one small request in a single write, waits for the reply, then sends the next one. Nagle and delayed ACK are both on. Does it hit the 40-millisecond stall?",
+   "answer": "No. When the app writes, all its earlier data has already been acknowledged, because the last reply carried the ACK back with it. With nothing unacknowledged, Nagle sends the small request immediately. The server gets the whole request, answers right away, and its ACK rides on that answer, so the delay timer never matters. The trap needs write, write, read: a second small write while the first is still unacknowledged, and a server that can't answer until it gets the second.",
+   "reading": [
+    {"name": "Marc Brooker: It's always TCP_NODELAY", "url": "https://brooker.co.za/blog/2024/05/09/nagle.html"},
+    {"name": "RFC 896: John Nagle's original memo", "url": "https://www.rfc-editor.org/rfc/rfc896.txt"},
+    {"name": "Linux manual: tcp(7)", "url": "https://man7.org/linux/man-pages/man7/tcp.7.html"},
+    {"name": "libxlio README: all parameters", "url": "https://github.com/Mellanox/libxlio/blob/master/README"}
+   ]
+  }
+ }
+}
