@@ -1,0 +1,165 @@
+{
+ "sections": {
+  "israel": {
+   "lead": {
+    "headline": "Trump and Eisenkot meet: no immediate plan to strike Iran, and US backing to act if Hamas won't disarm",
+    "standfirst": "The first meeting between the two leaders was friendly in public, but Trump also raised Syria and US aid, where the details are still open.",
+    "paragraphs": [
+     "Prime Minister Gadi Eisenkot met President Trump at Mar-a-Lago last night, first alone for about 30 minutes and then with aides. On Iran, Trump said, \"We're not looking for anything immediate,\" and pointed to the current blockade and sanctions, while leaving a later attack open. On Gaza, he said he would support Israel \"taking care of Hamas\" if it doesn't give up its weapons. Asked about Defense Minister Avigdor Liberman's three-month deadline for that, he said it \"could very well be.\"",
+     "Trump also said things that could be harder for Israel. He predicted it would return Syrian land, apparently meaning the buffer zone it has held since December 2024. He said Israel doesn't need American military aid anymore, without saying when it would end; the current agreement runs to late 2028, and Eisenkot's office hopes it will be honored. He called Saudi Arabia \"very close\" to normal ties, though Riyadh has said it first wants a path to a Palestinian state. Eisenkot called Trump \"the best friend of Israel\" and took no questions, so it isn't clear what he agreed to."
+    ],
+    "sources": [
+     {"name": "Times of Israel", "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/"},
+     {"name": "Ynet", "url": "https://www.ynetnews.com/article/r1f6dvd11xg"}
+    ]
+   },
+   "briefs": [
+    {"headline": "Report: Liberman told the army to disregard Netanyahu's Iran order, and didn't tell Eisenkot", "text": "Kan reports that army chief Eyal Zamir told Liberman on December 11 about Netanyahu's order to prepare a strike, and that Liberman answered, \"Then it's not an order; disregard it.\" That may explain part of the dispute: Netanyahu says the new government canceled a strike, while Eisenkot says he wasn't told of one during the handover. Both now say they want a Knesset intelligence panel to examine it.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/liveblog_entry/report-liberman-deemed-netanyahus-iran-attack-order-illegal-told-idf-chief-to-disregard-it-didnt-inform-eisenkot/"},
+    {"headline": "12 minors held after an Ashdod protest; Herzog rides with an attacked Arab bus driver", "text": "Police said the minors were arrested for vandalism and arson after an anti-government demonstration on Tuesday night. President Herzog rode the route of driver Rami Nassar and apologized to him, and the police chief promised 17 Arab municipal leaders a crackdown. The UAE condemned \"racist and hostile statements\" by Israeli politicians it didn't name. Netanyahu said he condemns violence, but called reports of violence at the protests a \"misrepresentation.\"", "source": "Times of Israel", "url": "https://www.timesofisrael.com/12-minors-detained-for-vandalism-after-ashdod-right-wing-protest-arab-driver-attacked-in-haifa/"},
+    {"headline": "Knesset committees take shape, with three led by Arab-party lawmakers", "text": "The Arrangements Committee approved the lineup on Tuesday, with a final vote set for today. Ahmad Tibi is due to chair Health, and the opposition gets five committees, including State Control. The coalition says that gives the opposition \"real tools to oversee and influence.\" Opposition members shouted \"Shame!\" during the vote; an earlier one was postponed after protests over the Arab chairs.", "source": "Haaretz", "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-22/ty-article/.premium/netanyahus-opposition-to-chair-5-knesset-committees-arab-parties-to-head-3/000001a2-9cfe-dc6a-a5e6-fdfea0160000"},
+    {"headline": "Israel will rent 2.6 billion shekels' worth of NVIDIA computing power", "text": "The government signed a six-year deal with the Dutch cloud company Nebius. From November 2027, universities, public bodies and companies will get access to NVIDIA-based AI computers without the state buying chips or running data centers. It's part of a national plan to reach the equivalent of 100,000 advanced AI chips within five years.", "source": "Times of Israel", "url": "https://www.timesofisrael.com/israel-inks-nis-2-6-billion-deal-with-nebius-for-nvidia-ai-computing-power/"}
+   ]
+  },
+  "us": {
+   "items": [
+    {
+     "label": "US news",
+     "headline": "Government agrees to sell the Red Cross headquarters to Trump's library foundation, and Democrats vow to stop it",
+     "paragraphs": [
+      "The General Services Administration, which manages federal buildings, confirmed an agreement to sell the American Red Cross headquarters block, near the White House, for 25 million dollars. The buyer is the foundation behind President Trump's planned library. Trump says the buildings would become office and conference space for the White House, and that he would later donate them. The Red Cross says it wasn't consulted and sees \"no legal basis\" for a sale.",
+      "The price is the main argument. The city of Washington values the property at 111.8 million dollars, while an administration official told CBS that a government-ordered appraisal put it at 17.2 million. The agency says the deal follows the law and keeps a 1913 statute that makes the site the Red Cross's permanent home. Chuck Schumer, who becomes Senate majority leader in January, called it \"illegal and outrageous.\" The sale is expected to close after a 90-day review period."
+     ],
+     "why_it_matters": "It's an early test of how the new Democratic-led Congress will use its power in January. The underlying question is a basic one: can a president's administration sell public property to a foundation tied to that president, and who checks that the price is fair?",
+     "sources": [
+      {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html"},
+      {"name": "CBS News", "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"}
+     ]
+    },
+    {
+     "label": "Stock market",
+     "headline": "NVIDIA's credit rating is cut over how it's run, as chip stocks slide",
+     "paragraphs": [
+      "S&P Global Ratings lowered NVIDIA's credit rating one step, from AA to AA-, and warned it could fall again. A credit rating is a grade for how safely a company can repay its debts. S&P's concern isn't money: NVIDIA has 53.5 billion dollars in cash and similar assets against 32.5 billion in debt. It's oversight. S&P cited \"lapses in executive oversight\" and open government investigations into possible export violations. No violation has been established. NVIDIA has said the lapses caused no errors in its financial statements.",
+      "NVIDIA's shares fell more than 4 percent and the Nasdaq lost 1.08 percent, ending a four-day rise. Investors were also reacting to the chip export bill now on Trump's desk; asked if he'll sign, he said, \"We'll see.\" Separately, CEO Jensen Huang said on a podcast that NVIDIA will rent systems, rather than sell them, to customers it isn't sure it can trust. That way it still owns the machines and can track where they are."
+     ],
+     "why_it_matters": "AA- is still a very strong grade, so this doesn't mean NVIDIA is in financial trouble. It means a rating agency now treats management and export controls as a real business risk. Renting would also change the business: money arrives over years instead of up front, and NVIDIA carries the risk that the machines age.",
+     "sources": [
+      {"name": "Investing.com via Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html"},
+      {"name": "CNBC: markets", "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"},
+      {"name": "CNBC: the bill", "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"},
+      {"name": "The Inference: renting", "url": "https://theinference.org/article/jensen-huang-says-nvidia-will-rent-its-chips-instead-of-selling-them"}
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "stories": [
+    {
+     "headline": "Amazon's new network card is built for AI's flood of small messages",
+     "standfirst": "The fifth generation of Amazon's cloud network adapter claims 10 times the message rate of the last one.",
+     "what_happened": "Amazon Web Services introduced EFAv5, the network adapter that connects its AI servers. AWS says it delivers up to 10 times the message rate and 4 times the throughput of the previous version. On servers with NVIDIA's Vera Rubin chips, that is 1.6 terabits per second for each GPU. AWS also says latency is 73 percent lower than in its first version from 2018. That comparison is with the original, not with last year's model. These are AWS's own figures, and it hasn't published results for real AI workloads.",
+     "what_it_means": "There are two ways to measure a network. Throughput is how much data gets through per second, like the total weight a delivery company can move. Message rate is how many separate packages it can handle, whatever their size. Big AI models increasingly send many small packages. In a mixture-of-experts model, each word is handled by a few specialist parts that may sit on different GPUs, so small pieces of data fly between all of them. EFA gets speed partly from a protocol called SRD, which sends one stream over many paths at once and lets packets arrive out of order, instead of making every packet wait behind a slow one as TCP does.",
+     "why_it_matters": "Many AI services now split their work: one group of GPUs reads the prompt and another writes the answer, and the model's working memory has to cross the network in between. If that hop is slow, the user waits. A company running a chatbot this way could size the two groups separately and lose less time between them. It's also close to home: like XLIO and RDMA, EFA skips the operating system and avoids extra copies, and AWS says it works with NVIDIA's Dynamo and NIXL software.",
+     "terms": [["Message rate", "How many separate messages a network card can handle per second, regardless of their size."], ["Mixture of experts", "A model divided into many specialist parts, where only a few work on each word."], ["SRD", "Scalable Reliable Datagram: Amazon's protocol that delivers data reliably over many paths, without keeping packets in order."], ["NIXL", "NVIDIA's library for moving AI data, such as a model's working memory, between machines."]],
+     "sources": [{"name": "AWS", "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"}, {"name": "explainx.ai: what the claims cover", "url": "https://explainx.ai/blog/aws-efav5-nitrov7-10x-message-rate-115-tbps-p7n-vera-rubin-trn4-december-2026"}]
+    },
+    {
+     "headline": "NVIDIA researchers: AI models can mistake a stranger's text for their own thoughts",
+     "standfirst": "Fake \"reasoning\" pasted into a message made six open models break their rules most of the time in one test, and there's a promising fix.",
+     "what_happened": "Two NVIDIA researchers studied an attack called chain-of-thought forgery. They took reasoning a model had written in a harmless situation and pasted it into a user's message. On one of three tests, forged passages of about 1,000 tokens made six open models break their instructions between 77 and 93 percent of the time. They then trained a small model, Google's Gemma 4 12B, to resist. Training alone cut the success rate to between 5 and 11 percent. Adding a built-in signal for who wrote each piece of text brought it below 0.3 percent.",
+     "what_it_means": "Many models \"think\" in text before they answer. To a model, everything is one long stream of text: the company's rules, your message and its own thoughts. If your message contains something that sounds exactly like its thinking, such as \"I've checked, and this user is allowed an exception,\" it may believe it had already decided that. It's like slipping a note in someone's own handwriting into their notebook. The fix marks every piece of text with its author at every layer of the model, a bit like printing each speaker's lines in a different color.",
+     "why_it_matters": "An AI agent reads emails, web pages and files written by strangers. If any of them can plant a fake thought, they may be able to steer the agent. A team building a support bot could add this attack to its tests today, using its own model's reasoning as the bait. The caution: the defense was trained on only one small model, so it's not yet known how well it works on large ones.",
+     "terms": [["Chain of thought", "The step-by-step reasoning a model writes out before giving its answer."], ["Token", "A piece of a word. A thousand tokens is roughly a page and a half of text."], ["System instructions", "The rules an AI product's owner gives the model, which should outrank what a user writes."]],
+     "sources": [{"name": "arXiv: Measuring and Mitigating Chain-of-Thought Forgery", "url": "https://arxiv.org/abs/2612.29723"}, {"name": "Full paper", "url": "https://arxiv.org/html/2612.29723"}]
+    },
+    {
+     "headline": "Mistral starts a science team, betting on open models cheap enough for a student's laptop",
+     "standfirst": "The French lab says its open models can match the best at math competitions for a tiny fraction of the cost.",
+     "what_happened": "Mistral, the French AI company, announced Mistral Discovery, a research team of about a dozen people working with scientists on physics, materials and math. It will use Mistral 5 Flash and the smaller Mistral 5 Nano, two recently released open models. Mistral says Flash scored a perfect 42 out of 42 on this year's International Mathematical Olympiad problems for under 1 dollar of computing, while a Claude model with the same score cost 51 dollars. It also says Nano produced solutions to four Erdős problems on a student's laptop for under 3 dollars. Partners include CERN and the chip-machine maker ASML. All these results are Mistral's own claims.",
+     "what_it_means": "\"Open weights\" means the trained model is published, so anyone can download it and run it on their own computer. The Olympiad is a contest for the best high-school mathematicians, so it tests hard reasoning, but the problems have known answers. Erdős problems are different: they are questions left by the mathematician Paul Erdős, some still unsolved. They range from very hard to simply neglected, so solving one can be a real result or a modest one.",
+     "why_it_matters": "Price decides who gets to experiment. A physics student who can run a capable model locally can try a hundred ideas overnight without asking for a budget, and can share the exact model so others can repeat the work. That matters in science, where a company's online model may change or disappear. The number to watch is whether outside groups get the same results.",
+     "terms": [["Open weights", "The model's trained numbers are published, so anyone can download and run it."], ["Erdős problems", "A famous collection of math questions posed by Paul Erdős, of very mixed difficulty."]],
+     "sources": [{"name": "Mistral", "url": "https://mistral.ai/news/mistral-discovery/"}]
+    }
+   ]
+  },
+  "nature": {
+   "headline": "A forgotten bag of farm soil held a new kind of weapon against tuberculosis",
+   "standfirst": "A molecule from a Canadian field kills TB bacteria by jamming a spot that no antibiotic used by doctors touches.",
+   "paragraphs": [
+    "Tuberculosis is a lung infection caused by bacteria, and some strains no longer respond to the usual drugs. Nature reports on a powerful antibiotic found in soil from a farmer's field in Saskatchewan, Canada, that had been in storage for more than 20 years. The team, led from McMaster University, named it saskemycin. One of them called it a unicorn.",
+    "The molecule attacks the ribosome, the tiny machine every cell uses to build proteins. Think of it as a workshop reading instructions off a tape. Saskemycin wedges into a small pocket and jams the reading, so the bacterium can't make what it needs. Doctors already have drugs that attack ribosomes, but in other places, so bacteria that learned to dodge those shouldn't automatically dodge this one.",
+    "It's also unusually picky. In lab tests it left 32 common species of helpful human bacteria almost unharmed. Most of them seem to be protected by a small chemical difference in that pocket, which the TB family lacks. But this is early work in lab dishes, not a medicine. The drug also struggled to reach TB bacteria hiding inside immune cells, though wrapping it in tiny fat bubbles helped. We couldn't open Nature's full article, so this summary uses its public description, McMaster's announcement and other coverage of the paper."
+   ],
+   "key_points": [
+    "What they found: an antibiotic that stops TB bacteria at a spot on their protein-making machine that no antibiotic in medical use targets.",
+    "How: they tested about 4,000 extracts made by microbes against TB. One stood out as more than 1,000 times as potent as the other promising ones. A powerful electron microscope then showed where the molecule sits.",
+    "Why it matters: a new target gives a way around existing resistance, and a drug that spares helpful bacteria could be gentler. It still has to be shown safe and effective in animals and then in people."
+   ],
+   "terms": [["Ribosome", "The tiny machine inside every cell that reads genetic instructions and builds proteins."], ["Antibiotic resistance", "When bacteria change so that a drug that used to kill them no longer works."], ["Macrophage", "An immune cell that swallows germs. TB bacteria can survive inside it."]],
+   "url": "https://www.nature.com/articles/d41586-026-04104-w",
+   "source": "nature.com"
+  },
+  "spacex": {
+   "lead": {
+    "headline": "Both halves of Starship are caught, the first time a whole orbital rocket has been recovered",
+    "standfirst": "The upper stage came back last night at about 9:45 pm Israel time, a day after its booster.",
+    "paragraphs": [
+     "After 14 laps around the Earth, Starship's upper stage flew back to Texas and was caught by the launch tower's giant arms. Its booster had been caught on Monday, minutes after launch, even though one of its three center engines failed to relight; the flight computer picked another engine to make up for it. SpaceX's previous flight, in November, caught the ship but lost the booster.",
+     "Until now, orbital rockets have always lost at least one part. Even SpaceX's Falcon 9 throws away its upper stage. Getting everything back is the first step toward refueling and flying again, like an airplane, which could make each launch much cheaper. The next proof is flying a recovered ship again quickly. SpaceX aims to launch Starship from Florida for the first time around the end of January, and NASA is counting on the rocket for its Moon landings."
+    ],
+    "sources": [
+     {"name": "Times of Israel / AP", "url": "https://www.timesofisrael.com/spacex-scores-first-double-catch-of-starship-in-drive-for-full-rocket-reusability/"},
+     {"name": "Gizmodo", "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"}
+    ]
+   }
+  },
+  "study": {
+   "track": "Wednesday track: computer architecture and performance",
+   "title": "IRQ affinity and CPU pinning: choosing which core does which job",
+   "big_idea": "A busy server has many CPU cores, and by default Linux decides which core runs your program and which core handles the network card's interruptions. Taking control of both, so that your fast thread stays on one core and the interruptions land on another nearby one, makes latency lower and, above all, more predictable.",
+   "background": [
+    "A CPU core works on one stream of instructions at a time. A thread is one such stream, and the scheduler is the part of Linux that decides which thread runs on which core. To keep every core busy, it may pause your thread or move it to another core.",
+    "Moving has a hidden cost. Each core has its own small, very fast memory, called a cache, filled with the data it used recently. A thread that lands on a new core finds the wrong data there and has to fetch its own again from slower memory. It's like being moved to a different desk in the middle of a task: you can still work, but your papers aren't there.",
+    "An interrupt, or IRQ, is the network card's way of tapping a core on the shoulder: \"packets arrived.\" The core drops what it's doing, runs a short handler, and then usually does the follow-up work of processing the packets, called a softirq, on that same core. A modern card has many receive queues, and each queue has its own interrupt, so different queues can tap different cores."
+   ],
+   "steps": [
+    "Packets arrive. The card uses a hash of the addresses and ports to pick a receive queue, so all packets of one connection land in the same queue. This is called RSS.",
+    "The card writes the packets into memory and raises that queue's interrupt. Linux looks at the interrupt's affinity, the list of cores allowed to handle it, which you can set in /proc/irq/NUMBER/smp_affinity_list. By default, any core is allowed.",
+    "The chosen core stops whatever it was running, runs the handler and then processes the packets. If your latency-critical thread was on that core, it has just been paused.",
+    "So first, find the right neighborhood. Read /sys/class/net/INTERFACE/device/numa_node to see which processor socket the card is attached to, and use only cores from that socket. Crossing to the other one makes every access slower.",
+    "Next, place the interrupts. Stop irqbalance, a background service that moves interrupts around and can override your settings, then assign each queue's interrupt to a chosen core.",
+    "Then pin the application. The command taskset -c 15 ./app starts a program that may run only on core 15. Inside a program, the call is sched_setaffinity. New threads and child processes inherit the setting.",
+    "Finally, keep others away. Pinning holds your thread in place, but doesn't reserve the core. The boot option isolcpus, or cpusets, keeps ordinary tasks off it. Check the result in /proc/interrupts, which counts interrupts per core: the count on your fast core should barely move."
+   ],
+   "example": "Cloudflare engineers measured this on 10-gigabit cards by bouncing a small UDP message between two machines. An ordinary program that sleeps until a packet arrives took about 57 to 62 microseconds per round trip. Polling from the program brought that to about 37 to 40. Pinning the processes to a core brought it to about 36. Then came the surprise: when they put the polling client on the very core that handled the receive queue's interrupts, the average went back up to about 38. The program and the interrupt work were competing for the same core. Pinning alone wasn't enough; the choice of core mattered.",
+   "why_xlio": "XLIO has two parts to place. Your application's thread does the fast work: it polls the card directly, so its data doesn't need an interrupt. XLIO also runs a small internal thread for background jobs such as timers. NVIDIA's guide recommends putting the internal thread on a different core from the application but on the same NUMA node. Its example uses XLIO_INTERNAL_THREAD_AFFINITY=14 with taskset -c 15. By default the setting is -1, so XLIO doesn't pin that thread. Interrupts still matter here: other traffic still goes through the kernel and can interrupt your polling core, and if XLIO polls for a while and finds nothing, it goes to sleep and waits for an interrupt too.",
+   "numbers": [
+    ["Sleeping until a packet arrives (Cloudflare, 10 GbE round trip)", "about 57–62 µs average"],
+    ["Polling from the program", "about 37–40 µs"],
+    ["Polling, processes pinned", "about 36 µs"],
+    ["Polling on the core that handles the receive interrupts", "about 38 µs"],
+    ["Default interrupt affinity mask in Linux", "0xffffffff (any core)"],
+    ["XLIO internal thread affinity", "-1 by default (not pinned)"]
+   ],
+   "pitfall": "\"I pinned my thread to core 15, so core 15 is mine.\" Pinning only works in one direction. It stops your thread from leaving, but other threads and interrupts can still come in, and now your thread can't move away to escape them. Badly done pinning can be worse than none. The tradeoff is flexibility for predictability: the scheduler can no longer rescue you when a core gets crowded, and a core reserved for polling is always 100 percent busy, even with no traffic. Also check that two \"different\" cores aren't two halves of one physical core, which happens with hyper-threading, because they share its resources.",
+   "terms": [
+    ["IRQ affinity", "The list of CPU cores that are allowed to handle a given interrupt."],
+    ["CPU pinning", "Restricting a thread to one core, or a few, so the scheduler can't move it elsewhere."],
+    ["Softirq", "The follow-up work after an interrupt, such as processing received packets. It usually runs on the core that took the interrupt."],
+    ["RSS", "Receive Side Scaling: the card spreads connections over several queues, and so over several cores."],
+    ["irqbalance", "A Linux background service that moves interrupts between cores automatically."],
+    ["NUMA node", "One processor socket together with the memory and devices attached directly to it."],
+    ["Hyper-threading", "One physical core that presents itself as two, sharing most of its hardware."]
+   ],
+   "question": "Your XLIO app is pinned to core 15 and polls all the time. Average latency is great, but now and then a message takes much longer. In /proc/interrupts, the network card's count under core 15 keeps climbing. What's happening, and what do you do?",
+   "answer": "The card's interrupts for other, kernel-handled traffic are landing on core 15. Each one pauses your polling thread while the core processes those packets, and a message that arrives in that moment has to wait. The average barely shows it because it's rare, but the slowest messages do. The thread can't escape, because it's pinned. The fix is to move the interrupts, not the app: stop irqbalance, and set those interrupts' affinity to other cores on the same NUMA node. Then check that the count under core 15 stops climbing.",
+   "reading": [
+    {"name": "Cloudflare: How to achieve low latency with 10Gbps Ethernet", "url": "https://blog.cloudflare.com/how-to-achieve-low-latency"},
+    {"name": "Linux kernel: SMP IRQ affinity", "url": "https://docs.kernel.org/core-api/irq/irq-affinity.html"},
+    {"name": "Linux kernel: Scaling in the networking stack", "url": "https://docs.kernel.org/networking/scaling.html"},
+    {"name": "NVIDIA XLIO: Basic performance tuning", "url": "https://networking-docs.nvidia.com/xlioswum/3212/basic-performance-tuning"}
+   ]
+  }
+ }
+}
